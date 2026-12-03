@@ -1,14 +1,15 @@
 # Lab Técnico ETEC — Central de projetos
 
-> Portfólio coletivo de cinco integrantes, com projetos técnicos em desenvolvimento e espaço reservado para o futuro TCC da ETEC.
+> Portfólio coletivo, documentação técnica e espaço de planejamento de projetos relevantes da equipe.
 
-O **Lab Técnico ETEC** reúne os projetos do grupo, apresenta seus integrantes e organiza documentação, decisões e resultados.
+O **Lab Técnico ETEC** reúne projetos, apresenta integrantes e organiza documentação, decisões e resultados. Esta central preserva trabalhos existentes e registra novas iniciativas sem confundir propostas com projetos já aprovados ou implementados.
 
 ## Navegação
 
 | Seção | Conteúdo |
 |---|---|
-| [Catálogo de projetos](catalogo/PROJETOS.md) | Estufa Inteligente, futuro TCC e novos projetos de grande porte |
+| [Catálogo de projetos](catalogo/PROJETOS.md) | Projetos técnicos, TCC futuro e iniciativas de grande porte |
+| [Ecossistema NSA 2.0 + Portal CPS](projetos/ecossistema-cps/README.md) | Visão, objetivos, funcionalidades, arquitetura, governança e roadmap |
 | [Equipe](equipe/README.md) | Perfis individuais e contas GitHub |
 | [Modelo de projeto](templates/README-PROJETO.md) | Padrão de apresentação para cada trabalho |
 | [Modelo de TCC](templates/README-TCC.md) | Estrutura acadêmica e técnica para o futuro TCC |
@@ -25,6 +26,14 @@ A equipe está desenvolvendo uma **estufa inteligente** utilizando **Arduino** e
 O tema ainda não foi definido e a ETEC ainda não anunciou o início dos TCCs. O grupo manterá uma página preparatória, sem apresentar o trabalho como iniciado ou aprovado.
 
 [Consultar página do TCC](projetos/tcc-etec/README.md).
+
+## Ecossistema NSA 2.0 + Portal CPS
+
+Iniciativa em fase de concepção e planejamento que propõe conectar gestão e acompanhamento escolar, portfólios, inovação, eventos, oportunidades, parcerias e memória institucional.
+
+**Importante:** os documentos representam uma proposta em elaboração. Não significam aprovação do CPS, parceria formalizada, autorização de integração, implantação ou uso de dados reais.
+
+[Explorar a documentação completa](projetos/ecossistema-cps/README.md).
 
 ## Equipe atual
 
