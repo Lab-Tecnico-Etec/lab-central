@@ -2,6 +2,12 @@
 
 Este documento separa decisões conceituais já expressas pelo proponente de recomendações e assuntos que exigem validação. A inclusão no repositório não significa aprovação pelo Centro Paula Souza ou por qualquer unidade.
 
+## Atualização de contexto acadêmico — 03/12/2026
+
+A equipe definiu o ecossistema NSA 2.0 + Portal CPS como **tema proposto para o TCC**: “Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS”. A proposta acadêmica está documentada em [projetos/tcc-etec/README.md](../tcc-etec/README.md).
+
+Essa escolha da equipe não equivale à aprovação formal da ETEC. Orientador, calendário, requisitos institucionais e escopo final ainda dependem de validação. A entrega acadêmica deve ser delimitada a um protótipo viável; a visão completa permanece como roadmap.
+
 ## Direções definidas para esta proposta
 
 | Tema | Direção registrada | Estado |
