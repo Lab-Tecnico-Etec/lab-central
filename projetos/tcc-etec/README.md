@@ -7,6 +7,7 @@
 - [Arquitetura técnica completa e diagramas](arquitetura/README.md)
 
 - [Requisitos iniciais e critérios de aceitação](requisitos-iniciais.md)
+- [Blueprint técnico do Portal CPS](../portal-cps/README.md)
 - [Visão completa do ecossistema](../ecossistema-cps/README.md)
 - [Catálogo de projetos da equipe](../../catalogo/PROJETOS.md)
 
@@ -85,7 +86,7 @@ Esses itens são ideias de evolução, não funcionalidades prometidas para a en
 ## 8. Repositórios e organização do código
 
 - **NSA 2.0 — protótipo existente:** [Lvc4br/NSA-teste](https://github.com/Lvc4br/NSA-teste). É uma base demonstrativa de interface; não é produção e ainda não representa o escopo completo descrito neste documento.
-- **Portal CPS:** repositório de implementação ainda não criado. Sua criação e estrutura deverão ocorrer quando o recorte funcional e as responsabilidades do grupo forem definidos.
+- **Portal CPS:** [blueprint técnico documentado](../portal-cps/README.md); repositório de implementação ainda não criado. Sua criação e estrutura deverão ocorrer quando o recorte funcional e as responsabilidades do grupo forem definidos.
 - **Documentação central:** este repositório `Lab-Tecnico-Etec/lab-central` mantém o tema, decisões, catálogo, requisitos e registros do TCC.
 
 O código de cada produto deverá permanecer separado quando isso facilitar o desenvolvimento, os testes e a manutenção. A documentação acadêmica e as decisões transversais permanecem centralizadas.
