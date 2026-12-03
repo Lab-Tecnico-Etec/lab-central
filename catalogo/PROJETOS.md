@@ -25,7 +25,9 @@ Este catálogo diferencia projetos técnicos em desenvolvimento, o tema proposto
 | Situação | Tema definido pela equipe; planejamento e validação acadêmica pendentes |
 | Aprovação formal da ETEC | Não confirmada |
 | Orientador e calendário | A definir conforme orientação da escola |
-| Implementação | [Protótipo NSA 2.0](https://github.com/Lvc4br/NSA-teste) existente; repositório próprio do Portal CPS ainda não criado; ecossistema completo ainda não implementado |
+| Implementação | [Protótipo NSA 2.0](https://github.com/Lvc4br/NSA-teste) existente; [blueprint técnico Portal CPS](../projetos/portal-cps/README.md) documentado; repositório próprio de código do Portal CPS ainda não criado; ecossistema completo ainda não implementado |
+
+**Documentação técnica:** [arquitetura e diagramas](../projetos/tcc-etec/arquitetura/README.md) e [blueprint do Portal CPS](../projetos/portal-cps/README.md).
 
 **Sobre:** concepção de um ecossistema com duas plataformas complementares: NSA 2.0 para gestão e acompanhamento escolar; Portal CPS para descoberta pública, portfólios, projetos, eventos, oportunidades e conexões. O trabalho investiga também a cultura de inovação, colaboração interdisciplinar e reconhecimento de projetos educacionais.
 
