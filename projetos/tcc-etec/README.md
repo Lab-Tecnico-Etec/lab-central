@@ -4,6 +4,8 @@
 
 ## Documentos de planejamento
 
+- [Arquitetura técnica completa e diagramas](arquitetura/README.md)
+
 - [Requisitos iniciais e critérios de aceitação](requisitos-iniciais.md)
 - [Visão completa do ecossistema](../ecossistema-cps/README.md)
 - [Catálogo de projetos da equipe](../../catalogo/PROJETOS.md)
