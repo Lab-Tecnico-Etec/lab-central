@@ -1,37 +1,48 @@
 # Lab Técnico ETEC — Central de projetos
 
-> Portfólio coletivo de cinco integrantes, com projetos técnicos em desenvolvimento e espaço reservado para o futuro TCC da ETEC.
+> Portfólio coletivo, documentação técnica e espaço de planejamento de projetos relevantes da equipe.
 
-O **Lab Técnico ETEC** reúne os projetos do grupo, apresenta seus integrantes e organiza documentação, decisões e resultados.
+O **Lab Técnico ETEC** reúne projetos, apresenta integrantes e organiza documentação, decisões e resultados. Esta central preserva trabalhos existentes e registra novas iniciativas sem confundir propostas com projetos já aprovados ou implementados.
 
 ## Navegação
 
 | Seção | Conteúdo |
 |---|---|
-| [Catálogo de projetos](catalogo/PROJETOS.md) | Estufa Inteligente, futuro TCC e novos projetos de grande porte |
+| [Catálogo de projetos](catalogo/PROJETOS.md) | Projetos técnicos, TCC e iniciativas de grande porte |
+| [Ecossistema NSA 2.0 + Portal CPS](projetos/ecossistema-cps/README.md) | Visão, objetivos, funcionalidades, arquitetura, governança e roadmap |
+| [TCC — NSA 2.0 + Portal CPS](projetos/tcc-etec/README.md) | Tema proposto, problema, objetivos, escopo e plano acadêmico |
 | [Equipe](equipe/README.md) | Perfis individuais e contas GitHub |
 | [Modelo de projeto](templates/README-PROJETO.md) | Padrão de apresentação para cada trabalho |
-| [Modelo de TCC](templates/README-TCC.md) | Estrutura acadêmica e técnica para o futuro TCC |
-| [Organização](docs/ORGANIZATION.md) | Estrutura, critérios e responsabilidades |
+| [Modelo de TCC](templates/README-TCC.md) | Estrutura acadêmica e técnica |
 
-## Projeto atual — Estufa Inteligente
+## Projeto técnico — Estufa Inteligente
 
-A equipe está desenvolvendo uma **estufa inteligente** utilizando **Arduino** e **Proteus**. A página do projeto reúne o escopo conhecido e será ampliada com requisitos, componentes, circuitos, código, testes e resultados conforme forem definidos.
+A equipe está desenvolvendo uma **estufa inteligente** utilizando **Arduino** e **Proteus**. Ela permanece documentada separadamente e não deve ser confundida com o TCC.
 
 [Consultar documentação da Estufa Inteligente](projetos/estufa-inteligente/README.md).
 
-## Futuro TCC da ETEC
+## Tema proposto para o TCC
 
-O tema ainda não foi definido e a ETEC ainda não anunciou o início dos TCCs. O grupo manterá uma página preparatória, sem apresentar o trabalho como iniciado ou aprovado.
+**Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS.**
 
-[Consultar página do TCC](projetos/tcc-etec/README.md).
+A proposta é conceber e desenvolver, dentro do escopo acadêmico viável, uma solução digital que una um ambiente de gestão e acompanhamento escolar (NSA 2.0) a um portal público de descoberta, divulgação e conexão (Portal CPS). O projeto também investiga como tecnologia, portfólios, eventos, oportunidades e colaboração podem fortalecer uma cultura de inovação nas Etecs e Fatecs.
 
-## Equipe atual
+[Consultar a proposta acadêmica do TCC](projetos/tcc-etec/README.md).
+
+**Situação:** tema definido pela equipe como proposta de TCC; aprovação formal, orientação, calendário e escopo final dependem da ETEC e do orientador.
+
+## Ecossistema NSA 2.0 + Portal CPS
+
+[Explorar a documentação conceitual completa](projetos/ecossistema-cps/README.md).
+
+A documentação representa uma proposta em elaboração. Não significa aprovação do CPS, parceria formalizada, autorização de integração, implantação ou uso de dados reais.
+
+## Equipe
 
 Luca, Fred, Bianca, Arthur e Higor. Consulte os [perfis individuais e contas GitHub](equipe/README.md).
 
 ## Preservação e autoria
 
-Os repositórios antigos de Sorveteria e Java permanecem preservados, mas não são apresentados como projetos atuais em destaque. Nenhum repositório ou histórico deve ser apagado apenas por estar fora do escopo.
+Os repositórios antigos de Sorveteria e Java permanecem preservados como trabalhos acadêmicos anteriores. Nenhum repositório ou histórico deve ser apagado apenas por estar fora do escopo atual.
 
 Só publique trabalhos e informações com autorização dos envolvidos e conforme as regras da escola. Registre contribuições reais, não inclua credenciais ou dados pessoais desnecessários e mantenha a documentação atualizada.

@@ -1,6 +1,6 @@
 # Catálogo de projetos
 
-Este catálogo apresenta os trabalhos de maior relevância desenvolvidos pelo grupo Lab Técnico ETEC. Ele diferencia o projeto técnico atualmente em desenvolvimento do futuro TCC, que ainda não foi definido nem teve início anunciado pela ETEC.
+Este catálogo diferencia projetos técnicos em desenvolvimento, o tema proposto para o TCC e iniciativas conceituais que dependem de validação.
 
 ## 1. Estufa Inteligente
 
@@ -11,42 +11,43 @@ Este catálogo apresenta os trabalhos de maior relevância desenvolvidos pelo gr
 | Equipe | Luca, Fred, Bianca, Arthur e Higor |
 | Situação | Em desenvolvimento |
 | Tecnologias/ferramentas informadas | Arduino e Proteus |
-| Repositório | A vincular |
 
-**Sobre:** projeto de desenvolvimento de uma estufa inteligente utilizando Arduino e o software Proteus. Requisitos, componentes, funcionalidades, simulações, testes e resultados serão documentados conforme forem definidos e validados.
+**Sobre:** projeto de desenvolvimento de uma estufa inteligente utilizando Arduino e Proteus. Requisitos, componentes, funcionalidades, simulações, testes e resultados serão documentados conforme forem definidos e validados.
 
-## 2. Trabalho de Conclusão de Curso — ETEC
+## 2. TCC — Ecossistema Digital NSA 2.0 + Portal CPS
 
 | Campo | Informação |
 |---|---|
-| Projeto | [TCC da ETEC](../projetos/tcc-etec/README.md) |
-| Categoria | Trabalho de Conclusão de Curso |
+| Projeto | [Proposta acadêmica do TCC](../projetos/tcc-etec/README.md) |
+| Título de trabalho | Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS |
+| Categoria | Trabalho de Conclusão de Curso — proposta |
 | Equipe | Lab Técnico ETEC |
-| Situação | Ainda não iniciado; tema não definido |
-| Início oficial | Aguardando comunicação da ETEC |
-| Repositório | A vincular futuramente |
+| Situação | Tema definido pela equipe; planejamento e validação acadêmica pendentes |
+| Aprovação formal da ETEC | Não confirmada |
+| Orientador e calendário | A definir conforme orientação da escola |
+| Implementação | Protótipo NSA existente; ecossistema completo ainda não implementado |
 
-**Sobre:** a equipe ainda não recebeu a definição do tema nem o anúncio oficial de início dos TCCs pela ETEC. Esta página é apenas um espaço de planejamento e documentação futura; não representa um trabalho já iniciado ou aprovado.
+**Sobre:** concepção de um ecossistema com duas plataformas complementares: NSA 2.0 para gestão e acompanhamento escolar; Portal CPS para descoberta pública, portfólios, projetos, eventos, oportunidades e conexões. O trabalho investiga também a cultura de inovação, colaboração interdisciplinar e reconhecimento de projetos educacionais.
 
-## 3. Projetos futuros de grande porte
+O TCC deverá delimitar uma entrega técnica realizável e avaliável. A visão completa do ecossistema será apresentada como visão de longo prazo; módulos fora do escopo implementado serão identificados como protótipos, especificações ou trabalhos futuros.
 
-Novos projetos de maior escopo poderão ser adicionados quando existirem informações verificadas, documentação e autorização de divulgação.
+## 3. Ecossistema CPS — visão ampliada
+
+| Campo | Informação |
+|---|---|
+| Iniciativa | [Ecossistema NSA 2.0 + Portal CPS](../projetos/ecossistema-cps/README.md) |
+| Categoria | Concepção e planejamento |
+| Situação | Documentação conceitual em elaboração |
+| Aprovação institucional | Não confirmada |
+| Parcerias | Nenhuma formalizada |
+| Implementação | Não declarada como sistema integrado |
+
+**Sobre:** visão ampliada que inclui CPS Showcase, CPS Conecta, CPS Eventos, CPS Oportunidades, CPS Descubra e Memorial CPS. Esses módulos são propostas conceituais; não devem ser descritos como serviços oficiais ou implantados.
+
+## 4. Projetos preservados
+
+Os repositórios [Web-Site-Sorveteria](https://github.com/Lab-Tecnico-Etec/Web-Site-Sorveteria) e [Projetos-Java](https://github.com/Lab-Tecnico-Etec/Projetos-Java) continuam preservados como trabalhos acadêmicos anteriores.
 
 ## Como adicionar um projeto
 
-Para cada novo registro, informe:
-
-- nome e descrição curta;
-- categoria e contexto;
-- objetivo e problema atendido;
-- integrantes e contribuição de cada pessoa;
-- tecnologias e principais funcionalidades;
-- situação real e período de desenvolvimento;
-- repositório, documentação e demonstração;
-- autorização de divulgação e créditos.
-
-Use o [modelo de apresentação de projeto](../templates/README-PROJETO.md) ou o [modelo de TCC](../templates/README-TCC.md).
-
-## Projetos preservados fora do catálogo
-
-Os repositórios [Web-Site-Sorveteria](https://github.com/Lab-Tecnico-Etec/Web-Site-Sorveteria) e [Projetos-Java](https://github.com/Lab-Tecnico-Etec/Projetos-Java) continuam preservados, mas não são classificados como projetos atuais em destaque nesta versão do catálogo.
+Registre nome, objetivo, problema, equipe, contribuições, tecnologias realmente utilizadas, estado real, evidências, documentação, repositório, autorização de divulgação e créditos. Use o [modelo de projeto](../templates/README-PROJETO.md) ou o [modelo de TCC](../templates/README-TCC.md).
