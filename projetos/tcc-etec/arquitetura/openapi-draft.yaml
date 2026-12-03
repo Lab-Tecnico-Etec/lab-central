@@ -1,0 +1,196 @@
+openapi: 3.1.0
+info:
+  title: NSA 2.0 API
+  version: 0.1.0-draft
+  description: >
+    Contrato inicial para o protótipo acadêmico. Não representa API implementada
+    nem autorizada pelo Centro Paula Souza. Use apenas dados sintéticos.
+servers:
+  - url: http://localhost:8000/api/v1
+    description: Ambiente local de desenvolvimento
+tags:
+  - name: Auth
+  - name: Profile
+  - name: Academic
+  - name: Requests
+  - name: Projects
+  - name: Public
+paths:
+  /auth/login:
+    post:
+      tags: [Auth]
+      summary: Iniciar sessão demonstrativa
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email: { type: string, format: email }
+                password: { type: string, minLength: 1 }
+      responses:
+        "200":
+          description: Sessão iniciada
+        "400":
+          description: Entrada inválida
+        "401":
+          description: Credenciais inválidas
+        "429":
+          description: Limite de tentativas excedido
+  /auth/refresh:
+    post:
+      tags: [Auth]
+      summary: Renovar sessão
+      responses:
+        "200": { description: Sessão renovada }
+        "401": { description: Sessão inválida ou revogada }
+  /auth/logout:
+    post:
+      tags: [Auth]
+      summary: Revogar sessão atual
+      responses:
+        "204": { description: Sessão encerrada }
+  /me:
+    get:
+      tags: [Profile]
+      summary: Consultar perfil e vínculos do usuário atual
+      responses:
+        "200": { description: Perfil atual }
+        "401": { description: Não autenticado }
+  /dashboard:
+    get:
+      tags: [Profile]
+      summary: Consultar resumo inicial do usuário atual
+      responses:
+        "200": { description: Resumo do painel }
+  /academic/records:
+    get:
+      tags: [Academic]
+      summary: Consultar registros acadêmicos no escopo autorizado
+      parameters:
+        - in: query
+          name: period
+          schema: { type: string }
+        - in: query
+          name: page
+          schema: { type: integer, minimum: 1, default: 1 }
+        - in: query
+          name: page_size
+          schema: { type: integer, minimum: 1, maximum: 100, default: 20 }
+      responses:
+        "200": { description: Lista paginada de registros permitidos }
+        "403": { description: Sem permissão }
+  /requests:
+    get:
+      tags: [Requests]
+      summary: Listar solicitações do usuário atual
+      responses:
+        "200": { description: Solicitações paginadas }
+    post:
+      tags: [Requests]
+      summary: Criar solicitação
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [type, description]
+              properties:
+                type: { type: string }
+                description: { type: string, maxLength: 2000 }
+      responses:
+        "201": { description: Solicitação criada }
+        "422": { description: Dados inválidos }
+  /requests/{requestId}:
+    get:
+      tags: [Requests]
+      summary: Consultar solicitação autorizada
+      parameters:
+        - in: path
+          name: requestId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        "200": { description: Solicitação }
+        "404": { description: Não encontrada ou não acessível }
+  /projects:
+    get:
+      tags: [Projects]
+      summary: Listar projetos do usuário atual
+      responses:
+        "200": { description: Projetos do autor }
+    post:
+      tags: [Projects]
+      summary: Criar rascunho de projeto
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [title, summary]
+              properties:
+                title: { type: string, minLength: 3, maxLength: 160 }
+                summary: { type: string, maxLength: 1000 }
+      responses:
+        "201": { description: Rascunho criado }
+  /projects/{projectId}/submit:
+    post:
+      tags: [Projects]
+      summary: Submeter projeto para revisão
+      parameters:
+        - in: path
+          name: projectId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        "202": { description: Enviado para fila editorial }
+        "409": { description: Estado não permite submissão }
+  /public/projects:
+    get:
+      tags: [Public]
+      summary: Listar apenas projetos aprovados e publicados
+      security: []
+      responses:
+        "200":
+          description: Conteúdo público allowlisted
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/PublicProject"
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    PublicProject:
+      type: object
+      additionalProperties: false
+      required: [id, slug, title, summary, authors]
+      properties:
+        id: { type: string, format: uuid }
+        slug: { type: string }
+        title: { type: string }
+        summary: { type: string }
+        authors:
+          type: array
+          items:
+            type: object
+            additionalProperties: false
+            required: [display_name]
+            properties:
+              display_name: { type: string }
+              contribution: { type: string }
+security:
+  - bearerAuth: []
