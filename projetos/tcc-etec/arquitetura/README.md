@@ -13,6 +13,8 @@
 - [Contratos de API e convenções](07-api-contratos.md)
 - [Decisões arquiteturais (ADRs)](08-decisoes-arquiteturais.md)
 - [Plano de testes e qualidade](09-testes-qualidade.md)
+- [Casos de uso](10-casos-de-uso.md)
+- [Contrato OpenAPI inicial](openapi-draft.yaml)
 
 ## Estado da arquitetura
 
