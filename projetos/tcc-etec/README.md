@@ -2,6 +2,12 @@
 
 > **Proposta de tema da equipe — aprovação acadêmica pendente.**
 
+## Documentos de planejamento
+
+- [Requisitos iniciais e critérios de aceitação](requisitos-iniciais.md)
+- [Visão completa do ecossistema](../ecossistema-cps/README.md)
+- [Catálogo de projetos da equipe](../../catalogo/PROJETOS.md)
+
 ## 1. Título de trabalho
 
 **Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS.**
