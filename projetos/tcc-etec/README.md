@@ -74,7 +74,15 @@ O recorte final deverá ser acordado com o orientador. Como ponto de partida:
 
 Esses itens são ideias de evolução, não funcionalidades prometidas para a entrega do TCC.
 
-## 8. Arquitetura e tecnologias de referência
+## 8. Repositórios e organização do código
+
+- **NSA 2.0 — protótipo existente:** [Lvc4br/NSA-teste](https://github.com/Lvc4br/NSA-teste). É uma base demonstrativa de interface; não é produção e ainda não representa o escopo completo descrito neste documento.
+- **Portal CPS:** repositório de implementação ainda não criado. Sua criação e estrutura deverão ocorrer quando o recorte funcional e as responsabilidades do grupo forem definidos.
+- **Documentação central:** este repositório `Lab-Tecnico-Etec/lab-central` mantém o tema, decisões, catálogo, requisitos e registros do TCC.
+
+O código de cada produto deverá permanecer separado quando isso facilitar o desenvolvimento, os testes e a manutenção. A documentação acadêmica e as decisões transversais permanecem centralizadas.
+
+## 9. Arquitetura e tecnologias de referência
 
 A arquitetura será validada durante o projeto e poderá ser simplificada para caber no prazo acadêmico.
 
@@ -91,7 +99,7 @@ A arquitetura será validada durante o projeto e poderá ser simplificada para c
 
 **Decisão de linguagem:** JavaScript no frontend e Python no backend. Não adotar TypeScript no escopo atual. Rust pode aparecer apenas na camada nativa do Tauri se essa etapa futura for implementada.
 
-## 9. Método de desenvolvimento e pesquisa
+## 10. Método de desenvolvimento e pesquisa
 
 1. Pesquisa bibliográfica e documental sobre sistemas escolares, UX, acessibilidade, privacidade e inovação educacional.
 2. Levantamento de requisitos com fontes autorizadas e identificação dos perfis de usuário.
@@ -103,7 +111,7 @@ A arquitetura será validada durante o projeto e poderá ser simplificada para c
 8. Avaliação dos resultados e registro das limitações.
 9. Elaboração da documentação e apresentação final.
 
-## 10. Critérios de avaliação propostos
+## 11. Critérios de avaliação propostos
 
 - requisitos e fluxos prioritários demonstrados;
 - navegação e responsividade nos cenários definidos;
@@ -115,13 +123,13 @@ A arquitetura será validada durante o projeto e poderá ser simplificada para c
 - clareza sobre o que está implementado, simulado e planejado;
 - avaliação de usabilidade com participantes autorizados, se aprovada pelo orientador.
 
-## 11. Governança, ética e proteção de dados
+## 12. Governança, ética e proteção de dados
 
 O protótipo deverá utilizar dados fictícios ou anonimizados. Não publicar notas, frequência, documentos, contatos ou identificadores de estudantes. Qualquer pesquisa com alunos, especialmente menores de idade, deverá seguir as orientações da ETEC e do orientador, com autorizações e salvaguardas adequadas.
 
 A proposta não presume autorização do Centro Paula Souza para integrar sistemas, usar marcas institucionalmente ou operar serviços oficiais. Parcerias mencionadas em documentos conceituais não são consideradas formalizadas.
 
-## 12. Entregáveis acadêmicos previstos
+## 13. Entregáveis acadêmicos previstos
 
 - documento de proposta e requisitos;
 - diagramas de arquitetura, casos de uso e dados;
@@ -132,11 +140,11 @@ A proposta não presume autorização do Centro Paula Souza para integrar sistem
 - relatório final conforme as normas da ETEC;
 - apresentação e demonstração.
 
-## 13. Equipe e orientação
+## 14. Equipe e orientação
 
 Equipe de trabalho prevista: Luca, Fred, Bianca, Arthur e Higor. A divisão de responsabilidades deverá ser acordada pelo grupo e registrada com base nas contribuições reais. Orientador, calendário e regras específicas dependem da definição oficial da ETEC.
 
-## 14. Situação e decisões pendentes
+## 15. Situação e decisões pendentes
 
 - [x] Tema escolhido pela equipe como proposta de TCC.
 - [ ] Validar o tema com o orientador e a ETEC.
