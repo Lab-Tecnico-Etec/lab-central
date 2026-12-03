@@ -1,6 +1,6 @@
 # Catálogo de projetos
 
-Este catálogo apresenta os trabalhos de maior relevância desenvolvidos pelo grupo Lab Técnico ETEC. Ele diferencia o projeto técnico atualmente em desenvolvimento do futuro TCC, que ainda não foi definido nem teve início anunciado pela ETEC.
+Este catálogo apresenta os trabalhos de maior relevância desenvolvidos pelo grupo Lab Técnico ETEC. Ele diferencia projetos técnicos em desenvolvimento, trabalhos futuros ainda não iniciados e iniciativas de planejamento.
 
 ## 1. Estufa Inteligente
 
@@ -28,7 +28,22 @@ Este catálogo apresenta os trabalhos de maior relevância desenvolvidos pelo gr
 
 **Sobre:** a equipe ainda não recebeu a definição do tema nem o anúncio oficial de início dos TCCs pela ETEC. Esta página é apenas um espaço de planejamento e documentação futura; não representa um trabalho já iniciado ou aprovado.
 
-## 3. Projetos futuros de grande porte
+## 3. Ecossistema NSA 2.0 + Portal CPS
+
+| Campo | Informação |
+|---|---|
+| Iniciativa | [Ecossistema NSA 2.0 + Portal CPS](../projetos/ecossistema-cps/README.md) |
+| Categoria | Concepção e planejamento de iniciativa de grande porte |
+| Situação | Documentação conceitual em elaboração |
+| Aprovação institucional | Não confirmada |
+| Parcerias | Nenhuma formalizada nesta documentação |
+| Implementação | Não declarada |
+
+**Sobre:** proposta que conecta o NSA 2.0, concebido como ambiente de gestão e acompanhamento escolar, a um Portal CPS público voltado à descoberta de cursos e unidades, portfólios, projetos, feiras, oportunidades, parcerias e memória institucional. Inclui propostas como CPS Showcase, CPS Conecta, CPS Eventos e Memorial CPS.
+
+A documentação diferencia decisões conceituais do proponente, recomendações técnicas e propostas que dependem de validação. Não representa endosso do Centro Paula Souza, autorização de uso de marca ou dados, nem parceria com organizações citadas como exemplos.
+
+## 4. Projetos futuros de grande porte
 
 Novos projetos de maior escopo poderão ser adicionados quando existirem informações verificadas, documentação e autorização de divulgação.
 
