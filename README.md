@@ -29,6 +29,8 @@ A proposta é conceber e desenvolver, dentro do escopo acadêmico viável, uma s
 
 [Consultar a proposta acadêmica do TCC](projetos/tcc-etec/README.md).
 
+**Protótipo NSA existente:** [Lvc4br/NSA-teste](https://github.com/Lvc4br/NSA-teste). O repositório próprio do Portal CPS ainda será criado após a definição do recorte de implementação.
+
 **Situação:** tema definido pela equipe como proposta de TCC; aprovação formal, orientação, calendário e escopo final dependem da ETEC e do orientador.
 
 ## Ecossistema NSA 2.0 + Portal CPS
