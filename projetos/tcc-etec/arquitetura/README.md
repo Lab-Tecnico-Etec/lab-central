@@ -1,0 +1,28 @@
+# Arquitetura técnica do TCC
+
+> Baseline arquitetural proposto para o TCC. Não representa infraestrutura implantada nem integração oficial com o CPS. Diagramas em Mermaid podem ser visualizados pelo GitHub.
+
+## Documentos
+
+- [Visão C4 — contexto e contêineres](01-visao-c4.md)
+- [Componentes e responsabilidades](02-componentes.md)
+- [Modelo de dados e ERD inicial](03-modelo-dados.md)
+- [Fluxos e sequências](04-fluxos-sequencia.md)
+- [Segurança, privacidade e permissões](05-seguranca-rbac.md)
+- [Implantação e ambientes](06-implantacao.md)
+- [Contratos de API e convenções](07-api-contratos.md)
+- [Decisões arquiteturais (ADRs)](08-decisoes-arquiteturais.md)
+- [Plano de testes e qualidade](09-testes-qualidade.md)
+
+## Estado da arquitetura
+
+A arquitetura está em nível de proposta técnica para orientar implementação e avaliação. Os modelos são iniciais, sujeitos a revisão após requisitos aprovados e protótipos. O primeiro incremento deve ser um monólito modular no backend, evitando microsserviços prematuros.
+
+## Regras invariáveis
+
+1. NSA e Portal CPS são aplicações distintas.
+2. O Portal não consulta diretamente o banco privado do NSA.
+3. Dados reais escolares não entram no protótipo sem autorização institucional, base legal e salvaguardas.
+4. Autorização é aplicada no backend; esconder botões no frontend não é segurança.
+5. Toda funcionalidade deve indicar se está implementada, simulada ou planejada.
+6. JavaScript no frontend; Python no backend. Não adotar TypeScript no escopo definido.
