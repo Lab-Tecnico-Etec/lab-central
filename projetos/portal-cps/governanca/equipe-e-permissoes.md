@@ -2,248 +2,262 @@
 
 **Projeto:** Portal CPS Web  
 **Organização:** Lab-Tecnico-Etec  
-**Documento:** Governança inicial da equipe  
-**Versão:** 1.1  
-**Estado:** Proposta operacional inicial — sujeita à confirmação dos integrantes e às regras da organização.
+**Versão:** 1.2  
+**Estado:** Proposta operacional inicial — depende da confirmação dos integrantes e da configuração efetiva das permissões.
 
-## 1. Objetivo
+## 1. Objetivo e limites
 
-Definir responsabilidades, limites de atuação, revisão e comunicação da equipe inicial do Portal CPS. A governança busca permitir colaboração sem sobreposição desnecessária, preservar a qualidade técnica e manter decisões rastreáveis.
+Este documento define responsabilidades, decisões, revisão e permissões recomendadas para a equipe inicial do Portal CPS. Ele organiza o trabalho acadêmico e não concede permissões automaticamente no GitHub. Também não representa aprovação da ETEC, parceria ou autorização institucional do Centro Paula Souza.
 
-Este documento organiza o trabalho acadêmico. Não concede, por si só, permissões técnicas no GitHub nem representa autorização institucional do Centro Paula Souza.
+## 2. Composição inicial consolidada
 
-## 2. Composição inicial
-
-| Integrante | Funções atribuídas | Responsabilidade central |
+| Integrante | Responsabilidades | Papel principal |
 |---|---|---|
-| Luca | Coordenação geral; banco de dados; revisão e validação | Direção do projeto, modelagem de dados quando necessária, integração e controle de qualidade |
-| Arthur | UI/UX e identidade visual; frontend | Experiência, identidade visual e implementação da interface |
-| Higor | Backend; API | Serviços, regras de negócio, contratos e integrações |
-| Fred | Documentação e pesquisa; apoio em UI/UX | Requisitos, fontes, documentação e pesquisa de experiência/usabilidade |
+| Luca | Coordenação geral; banco de dados; revisão e validação; documentação e pesquisa | Coordenação, arquitetura de dados, integração, qualidade e documentação de gestão/técnica |
+| Arthur | UI/UX; identidade visual; frontend | Liderança de design e implementação frontend |
+| Higor | Backend; API | Liderança de backend, serviços e contratos de API |
+| Fred | Documentação e pesquisa; apoio em UI/UX e identidade visual | Liderança de documentação/pesquisa e apoio à experiência do usuário |
+| Bianca | Frontend; backend | Desenvolvimento full-stack e colaboração nas duas frentes |
 
-As funções múltiplas foram atribuídas intencionalmente. Em UI/UX, Arthur é o responsável principal pela direção visual e pelo design system; Fred contribui com pesquisa de usuários, arquitetura da informação, conteúdo e validação de usabilidade. Luca acumula coordenação, banco de dados e revisão/validação, mas a revisão técnica deve incluir outro integrante da área sempre que possível. Mudanças de disponibilidade, interesse ou capacidade devem ser registradas e refletidas neste documento.
+### Como resolver as responsabilidades compartilhadas
 
-## 3. Responsabilidades e entregáveis
+- **UI/UX e identidade visual:** Arthur é o responsável principal por direção visual, sistema de design e decisões de interface. Fred contribui com pesquisa, arquitetura da informação, conteúdo, referências e avaliação de usabilidade.
+- **Frontend:** Arthur lidera padrões e integração visual. Bianca implementa funcionalidades e componentes em conjunto com Arthur.
+- **Backend:** Higor lidera arquitetura, regras de negócio e padrões de serviço. Bianca implementa funcionalidades backend em alinhamento com Higor.
+- **API:** Higor é responsável pelos contratos e decisões de API. Bianca pode implementar endpoints e integrações conforme as tarefas acordadas; Arthur consome os contratos no frontend.
+- **Documentação e pesquisa:** Fred lidera requisitos, pesquisa de referências e documentação funcional. Luca também contribui, especialmente com documentação técnica, decisões arquiteturais, acompanhamento, rastreabilidade e pesquisa necessária à coordenação. Responsáveis técnicos validam a precisão do que descreve suas áreas.
+- **Banco de dados:** Luca lidera modelagem e governança de dados quando o MVP realmente exigir banco próprio. Higor valida compatibilidade com backend, migrations e persistência.
+- **Revisão e validação:** Luca coordena o aceite geral, mas não deve ser o único revisor. Alterações devem receber revisão independente de alguém habilitado na área, preferencialmente diferente do autor.
 
-### 3.1 Luca — Coordenação geral, banco de dados, revisão e validação
+## 3. Responsabilidades e entregáveis por integrante
 
-**Responsabilidades**
-- Manter visão, escopo, prioridades e roadmap do Portal CPS.
-- Organizar tarefas, responsáveis, prazos e dependências.
-- Facilitar decisões entre as áreas e resolver bloqueios.
-- Coordenar arquitetura, integração frontend/backend e qualidade geral.
-- Revisar se as entregas atendem aos requisitos e critérios de aceite.
-- Coordenar releases e propor a promoção para publicação, respeitando as proteções do repositório.
-- Modelar o banco de dados quando a solução exigir persistência própria; definir convenções de schema, integridade, migrations e estratégia de backup para os ambientes do projeto.
-- Revisar entregas, critérios de aceite, documentação, testes e integração; registrar problemas e solicitar correções antes da promoção.
-- Manter comunicação com orientador e equipe sobre riscos, decisões e andamento do TCC.
-
-**Entregáveis**
-- Plano de trabalho e backlog priorizado.
-- Registro de decisões técnicas (ADRs).
-- Relatórios de andamento e riscos.
-- Plano de integração e critérios de release.
-- Modelo lógico/físico de dados, migrations e documentação do banco, caso o MVP realmente necessite de banco próprio.
-- Checklists de revisão, validação e aceite.
-
-**Limites**
-- A coordenação não substitui a autoria técnica da área responsável.
-- Mudanças de escopo que afetem o TCC devem ser discutidas com a equipe e, quando necessário, com o orientador.
-- A aprovação da equipe não substitui autorização institucional para uso de dados, marcas, sistemas ou canais oficiais.
-
-### 3.2 Arthur — UI/UX, identidade visual e frontend
+### 3.1 Luca — Coordenação, banco de dados, revisão/validação, documentação e pesquisa
 
 **Responsabilidades**
-- Pesquisar necessidades dos públicos e referências de experiência.
-- Definir fluxos, arquitetura de informação e protótipos.
-- Propor identidade visual, tipografia, cores, espaçamentos e componentes.
-- Documentar design tokens e padrões de interface.
-- Verificar consistência visual, responsividade e estados de interação.
-- Implementar a interface do Portal CPS em Next.js/JavaScript/CSS conforme a arquitetura aprovada.
-- Integrar componentes e páginas com as fontes de conteúdo e APIs definidas.
-- Trabalhar com Fred na pesquisa e validação de usabilidade.
+- Definir e acompanhar escopo, prioridades, roadmap, dependências e riscos.
+- Distribuir tarefas, facilitar decisões e remover bloqueios.
+- Coordenar arquitetura e integração entre frontend, backend, API e conteúdo.
+- Liderar a modelagem do banco de dados somente se houver requisito comprovado de persistência própria; avaliar integridade, migrations, backups e ambientes.
+- Coordenar critérios de aceite, revisão geral, testes integrados e preparação de releases.
+- Produzir e revisar documentação técnica, decisões arquiteturais, atas, relatórios e rastreabilidade.
+- Contribuir com pesquisa e levantamento de requisitos, em conjunto com Fred.
+- Comunicar decisões, riscos e andamento à equipe e ao orientador.
 
 **Entregáveis**
-- Mapa de navegação e fluxos prioritários.
-- Wireframes e protótipos das telas do MVP.
-- Guia visual e design tokens.
-- Especificação de componentes e estados.
-- Critérios de aceite visual e responsivo.
-- Componentes e páginas frontend implementados, com testes e instruções de execução.
-
-**Limites**
-- Não publicar identidade como marca oficial do CPS sem autorização.
-- Não utilizar imagens, logotipos ou trabalhos de terceiros sem verificar direitos e permissões.
-- Decisões visuais que alterem escopo ou arquitetura devem ser alinhadas com a coordenação e as áreas afetadas.
-
-### 3.3 Higor — Backend e API
-
-**Responsabilidades**
-- Avaliar se o MVP necessita de backend próprio ou se conteúdo versionado/CMS atende aos requisitos.
-- Projetar e implementar serviços de backend aprovados no escopo.
-- Definir validação, tratamento de erros, logs e configuração segura.
-- Projetar persistência e migrations quando houver banco de dados.
-- Projetar, documentar e implementar endpoints/contratos de API necessários ao escopo aprovado.
-- Definir autenticação/autorização somente se houver requisito legítimo para área administrativa ou conteúdo protegido.
-- Criar testes de unidade e integração da camada de serviços.
-- Participar de revisão de segurança, privacidade e desempenho.
-
-**Entregáveis**
-- Proposta de arquitetura backend e justificativa tecnológica.
-- Serviços e endpoints aprovados no backlog.
+- Backlog priorizado, plano de trabalho e registro de decisões.
 - Modelo de dados e migrations, se necessários.
-- Contratos de API, especificação OpenAPI quando aplicável e documentação técnica.
+- Critérios de aceite, checklists de validação e relatórios de integração.
+- Documentação técnica e de governança.
+
+**Limites**
+- A coordenação não substitui a autoria técnica de Arthur, Higor, Bianca ou Fred.
+- Não criar banco de dados apenas por conveniência: primeiro avaliar conteúdo versionado ou CMS.
+- Não aprovar sozinho uma alteração de sua própria autoria.
+
+### 3.2 Arthur — UI/UX, identidade visual e liderança frontend
+
+**Responsabilidades**
+- Definir fluxos, arquitetura da informação em conjunto com Fred, wireframes e protótipos.
+- Liderar identidade visual, tipografia, cores, espaçamentos, design tokens e componentes.
+- Definir padrões de responsividade, acessibilidade e estados de interação.
+- Liderar a implementação frontend em Next.js, JavaScript e CSS conforme arquitetura aprovada.
+- Implementar e revisar componentes/páginas com Bianca.
+- Alinhar consumo de API e conteúdo com Higor e Luca.
+
+**Entregáveis**
+- Protótipos e fluxos prioritários.
+- Guia visual, tokens e especificação de componentes.
+- Páginas e componentes frontend.
+- Critérios de aceite visual, responsivo e acessível.
+
+**Limites**
+- Não declarar identidade como marca oficial do CPS sem autorização.
+- Verificar direitos de imagens, logotipos e materiais de terceiros.
+- Alinhar mudanças de interface que alterem escopo ou contratos com os responsáveis.
+
+### 3.3 Higor — Liderança backend e API
+
+**Responsabilidades**
+- Avaliar a necessidade real de backend próprio e propor a solução adequada ao MVP.
+- Liderar arquitetura de serviços, regras de negócio, validação, erros, logs e configuração segura.
+- Liderar desenho, documentação e implementação dos contratos/endpoints de API.
+- Trabalhar com Bianca na implementação backend e com Arthur na integração frontend.
+- Validar persistência, migrations e integridade em conjunto com Luca.
+- Definir autenticação/autorização apenas quando houver requisito legítimo.
+- Criar testes unitários e de integração e orientar padrões de segurança.
+
+**Entregáveis**
+- Decisão arquitetural de backend e justificativa.
+- Serviços, endpoints e contratos aprovados.
+- Especificação OpenAPI quando aplicável.
 - Testes automatizados e instruções de execução.
 
 **Limites**
-- Não criar banco, autenticação ou API sem requisito validado.
-- Não acessar nem integrar sistemas oficiais do CPS/NSA sem autorização expressa.
+- Não criar API, autenticação ou banco sem requisito validado.
+- Não integrar sistemas oficiais sem autorização expressa.
 - Não armazenar dados pessoais reais de estudantes no protótipo.
-- Segredos e credenciais nunca devem ser commitados.
+- Nunca commitar segredos ou credenciais.
 
-### 3.4 Fred — Documentação, pesquisa e apoio em UI/UX
+### 3.4 Fred — Liderança de documentação e pesquisa; apoio em UI/UX
 
 **Responsabilidades**
-- Levantar requisitos e necessidades dos públicos.
-- Pesquisar referências, padrões e soluções existentes, registrando fontes e datas.
-- Manter documentação funcional e manuais compreensíveis.
-- Registrar decisões, premissas, pendências e riscos.
+- Liderar levantamento de requisitos, pesquisa de referências e análise de soluções.
+- Registrar fontes, datas, premissas e distinção entre fatos, hipóteses e propostas.
+- Produzir documentação funcional, histórias de usuário, manuais e relatórios.
 - Manter rastreabilidade entre requisitos, tarefas, testes e entregas.
-- Revisar clareza, consistência e atualização dos documentos.
-- Apoiar UI/UX com pesquisa de públicos, análise de referências, arquitetura da informação, redação de conteúdo e testes de usabilidade.
-- Consolidar feedback dos participantes e transformá-lo em achados e recomendações rastreáveis.
+- Apoiar UI/UX com pesquisa de públicos, arquitetura da informação, conteúdo e testes de usabilidade.
+- Trabalhar com Arthur para transformar achados de pesquisa em melhorias de experiência.
+- Trabalhar com Luca para manter documentos do projeto coerentes com decisões e escopo.
 
 **Entregáveis**
-- Documento de requisitos e histórias de usuário.
+- Requisitos e histórias de usuário.
 - Matriz de requisitos e critérios de aceite.
-- Pesquisa de referências e análise comparativa.
-- Manual de utilização e documentação de conteúdo.
-- Atas/resumos de decisões e registro de pendências.
-- Relatórios de pesquisa e achados de usabilidade para apoiar as decisões de Arthur.
+- Pesquisa de referências e fontes verificáveis.
+- Documentação funcional, manual e relatórios de usabilidade.
+- Registro de pendências e decisões.
 
 **Limites**
-- Pesquisas devem distinguir fatos confirmados, hipóteses e propostas.
-- Não apresentar parcerias, integrações ou autorizações como confirmadas sem evidência.
+- Não apresentar parceria, integração ou autorização como confirmada sem evidência.
 - Informações institucionais devem ter fonte verificável e data de consulta.
+- Mudanças técnicas devem ser validadas pelo responsável da área correspondente.
 
-## 4. Responsabilidades compartilhadas e lacunas atuais
+### 3.5 Bianca — Desenvolvimento frontend e backend (full-stack)
 
-A equipe inicial distribui várias especialidades entre os quatro integrantes. A matriz abaixo consolida a responsabilidade principal e o apoio:
+**Responsabilidades**
+- Implementar funcionalidades frontend em colaboração com Arthur e seguindo o sistema visual acordado.
+- Implementar funcionalidades backend em colaboração com Higor e seguindo a arquitetura e os contratos acordados.
+- Integrar telas, serviços e APIs conforme Issues atribuídas.
+- Criar e manter testes relacionados às próprias entregas.
+- Documentar decisões locais, limitações e instruções necessárias à manutenção.
+- Participar de revisões de código e comunicar riscos/dependências entre camadas.
+
+**Entregáveis**
+- Componentes, páginas e fluxos frontend.
+- Serviços, rotas ou integrações backend atribuídos.
+- Testes e documentação das funcionalidades implementadas.
+- Pull Requests pequenos, rastreáveis e com evidências de validação.
+
+**Limites**
+- Bianca atua nas duas frentes, mas decisões de padrão/arquitetura permanecem alinhadas com Arthur (frontend) e Higor (backend/API).
+- Não alterar contratos, schema ou arquitetura transversal sem discutir com os responsáveis e Luca.
+- Não aprovar sozinha PRs de sua própria autoria.
+
+## 4. Matriz de responsabilidades
+
+| Área | Liderança/responsável | Colaboração |
 |---|---|---|
 | Coordenação e planejamento | Luca | Toda a equipe |
-| UI/UX e identidade visual | Arthur | Fred em pesquisa/usabilidade; Luca em escopo |
-| Frontend | Arthur | Luca em integração; Higor em contratos de API |
-| Backend | Higor | Luca em revisão de integração |
-| API | Higor | Luca como consumidor/revisor dos contratos |
-| Banco de dados | Luca | Higor revisa impactos no backend e migrations |
-| Documentação e pesquisa | Fred | Responsáveis técnicos validam precisão |
-| Testes e qualidade | Compartilhado; Luca coordena | Autor não aprova sozinho a própria entrega |
-| Segurança e privacidade | Higor na implementação; Luca na governança e validação | Toda a equipe |
-| Conteúdo editorial | Fred pesquisa/documenta; Luca valida escopo | Arthur avalia apresentação e experiência |
-
-A equipe deve confirmar disponibilidade e capacidade antes de iniciar cada entrega. Como Luca acumula coordenação, banco e revisão, a validação não deve depender exclusivamente dele: mudanças de backend/API devem receber revisão técnica de Higor ou outro colaborador habilitado; mudanças de frontend/design devem receber revisão de Arthur/Fred conforme o tipo de alteração.
+| UI/UX e identidade visual | Arthur | Fred e Luca |
+| Frontend | Arthur | Bianca; Luca na integração |
+| Backend | Higor | Bianca; Luca na integração |
+| API | Higor | Bianca na implementação; Arthur no consumo; Luca na revisão de integração |
+| Banco de dados | Luca | Higor |
+| Documentação e pesquisa | Fred | Luca; responsáveis técnicos validam suas áreas |
+| Testes e qualidade | Compartilhado; Luca coordena | Autor testa; outro integrante revisa |
+| Segurança e privacidade | Higor na implementação; Luca na governança | Toda a equipe |
+| Conteúdo editorial | Fred na pesquisa/documentação | Luca valida escopo; Arthur apresentação |
 
 ## 5. Matriz de decisão
 
-| Tipo de decisão | Propõe | Consulta | Responsável pela validação |
-|---|---|---|---|
-| Prioridades e escopo | Luca ou qualquer integrante | Toda a equipe | Luca; orientador quando aplicável |
-| Identidade visual e UX | Arthur | Fred, Luca e frontend | Arthur pela direção visual; Fred pela pesquisa; Luca pelo escopo |
-| Implementação frontend | Arthur | Higor para contratos; Luca para integração | Arthur pela implementação; revisão independente no PR |
-| Arquitetura backend e API | Higor | Luca e áreas consumidoras | Higor pela implementação; revisão de integração por Luca |
-| Banco de dados | Luca | Higor e áreas consumidoras | Luca pela modelagem; Higor revisa compatibilidade com backend |
-| Requisitos, fontes e pesquisa de UX | Fred | Área relacionada | Luca valida aderência ao escopo; Arthur valida aplicação visual |
-| Revisão e validação geral | Luca | Responsável técnico da área e autor | Critérios de aceite, CI e revisão independente |
-| Release | Luca propõe | Responsáveis pelas áreas alteradas | Aprovação por PR, CI e regras de proteção |
+| Decisão | Propõe/lidera | Consulta obrigatória |
+|---|---|---|
+| Escopo, prioridades e roadmap | Luca | Toda a equipe; orientador quando aplicável |
+| Design system e experiência | Arthur | Fred, Bianca e Luca |
+| Padrões e arquitetura frontend | Arthur | Bianca e Luca |
+| Backend e regras de negócio | Higor | Bianca e Luca |
+| Contratos e endpoints de API | Higor | Bianca, Arthur e Luca |
+| Schema e migrations | Luca | Higor e Bianca |
+| Requisitos, pesquisa e documentação funcional | Fred | Luca e área relacionada |
+| Documentação técnica | Responsável técnico da área; Luca coordena | Fred revisa clareza e consistência |
+| Aceite geral e release | Luca coordena | Responsáveis pelas áreas alteradas; CI e revisão obrigatória |
 
-Decisões que afetem segurança, privacidade, dados pessoais, orçamento, autorização institucional ou escopo formal do TCC devem ser escaladas ao orientador ou responsável competente.
+Decisões que afetem privacidade, dados pessoais, segurança, orçamento, autorização institucional ou escopo formal do TCC devem ser escaladas ao orientador ou responsável competente.
 
-## 6. Modelo de branches e permissões
+## 6. Permissões recomendadas no GitHub
+
+As permissões abaixo são uma proposta de configuração, não uma descrição de acessos já concedidos.
+
+| Integrante | Acesso recomendado | Escopo de atuação |
+|---|---|---|
+| Luca | Write; Maintain/Admin somente se necessário e autorizado pelo owner | Coordenação, banco de dados, documentação, integração e revisão |
+| Arthur | Write | Frontend, UI/UX, identidade visual e documentação de design |
+| Higor | Write | Backend, API e documentação técnica dessas áreas |
+| Fred | Write | Documentação, pesquisa, conteúdo e apoio UI/UX |
+| Bianca | Write | Implementações frontend e backend atribuídas |
+
+**Princípios de permissão**
+- Usar menor privilégio necessário; não conceder Admin a todos.
+- Acesso Write não significa permissão para ignorar revisão ou proteção de branch.
+- Configurar regras de proteção/Rulesets para bloquear push direto em main, exigir Pull Request e CI.
+- Exigir ao menos uma aprovação de pessoa diferente do autor; para mudanças sensíveis, exigir revisão do responsável técnico da área.
+- CODEOWNERS pode sugerir revisores por pasta, mas só funciona como exigência quando combinado com regras de proteção compatíveis.
+- Se o plano/organização não permitir restrições por branch para cada pessoa, usar equipes, CODEOWNERS e revisão obrigatória, sem prometer isolamento técnico que o GitHub não oferece.
+- O owner da organização/repositório mantém a administração e configura os acessos reais.
+
+## 7. Branches e fluxo de trabalho
 
 Estrutura planejada:
-- `main`: publicação estável.
-- `desenvolvimento`: integração e validação.
-- `frontend/01` e `frontend/02`: frentes de frontend.
-- `backend/01` e `backend/02`: frentes de backend.
-- `banco-de-dados/01` e `banco-de-dados/02`: frentes de dados.
-- `api/01` e `api/02`: frentes de API.
+- main: publicação estável.
+- desenvolvimento: integração.
+- frontend/01 e frontend/02.
+- backend/01 e backend/02.
+- banco-de-dados/01 e banco-de-dados/02.
+- api/01 e api/02.
 
-As branches `01` e `02` são frentes/canais de trabalho, não versões semânticas do produto. Versões publicadas serão identificadas por tags e releases, por exemplo `v1.0.0`.
+As branches 01 e 02 representam frentes/ciclos de trabalho, não versões do produto. Releases devem usar tags, por exemplo v1.0.0.
 
-**Atribuição inicial sugerida (a configurar após criação do repositório)**
-- Arthur: escrita nas frentes de frontend e participação nas frentes de UI/UX/design.
-- Higor: escrita nas frentes de backend e API.
-- Fred: escrita na documentação e participação em tarefas de pesquisa, conteúdo e usabilidade; alterações de código conforme Issue acordada.
-- Luca: coordenação, escrita nas frentes de banco de dados e integração/revisão; acesso administrativo somente se concedido pela organização.
+Recomenda-se criar branches curtas por tarefa a partir da frente correspondente, por exemplo feature/frontend-showcase-card ou fix/api-validation, e integrar por Pull Request. Não fazer push direto em main; proteger também desenvolvimento.
 
-As permissões devem seguir o menor privilégio necessário. Revisão não significa permissão irrestrita de merge: as regras de proteção, revisores obrigatórios e permissões administrativas serão configurados separadamente.
-
-As permissões efetivas serão configuradas por equipe/Rulesets conforme os recursos disponíveis no plano GitHub. Não se deve presumir que a descrição de uma função configure automaticamente uma restrição técnica.
-
-## 7. Fluxo obrigatório de trabalho
-
-1. Registrar a tarefa em Issue com objetivo, contexto, responsável e critérios de aceite.
-2. Confirmar branch de trabalho e arquivos/áreas afetadas.
-3. Criar branch curta para a tarefa a partir da frente correspondente.
-4. Implementar em commits pequenos e descritivos.
-5. Executar testes e verificações aplicáveis.
-6. Abrir Pull Request para a branch de frente ou integração definida no fluxo.
-7. Solicitar revisão de alguém que não seja o autor da alteração.
-8. Resolver comentários e registrar evidências dos testes.
-9. Integrar em `desenvolvimento` após aprovação.
-10. Validar o conjunto integrado antes de propor promoção para `main`.
-11. Publicar somente após aprovação, CI verde e checklist de release.
-
-É proibido fazer push direto em `main`. Recomenda-se também proteger `desenvolvimento`. A regra de revisão deve ser configurada para que o autor não aprove o próprio PR.
+**Fluxo obrigatório**
+1. Criar Issue com contexto, responsável, dependências e critérios de aceite.
+2. Confirmar área e branch de destino.
+3. Criar branch de tarefa.
+4. Implementar em commits pequenos.
+5. Executar lint, testes e build aplicáveis.
+6. Abrir Pull Request vinculado à Issue.
+7. Solicitar revisão independente, preferencialmente do responsável técnico da área.
+8. Resolver comentários e registrar evidências.
+9. Integrar em desenvolvimento após aprovação e CI verde.
+10. Validar a integração e promover para main por PR/release aprovado.
 
 ## 8. Padrão de Issues e Pull Requests
 
-Toda Issue deve conter:
-- Contexto e problema.
-- Resultado esperado.
-- Critérios de aceite verificáveis.
-- Área responsável.
-- Dependências e riscos.
-- Indicação de documentação/testes necessários.
+Toda Issue deve registrar:
+- problema/contexto e resultado esperado;
+- responsável e área;
+- critérios de aceite verificáveis;
+- dependências, riscos e arquivos/partes afetadas;
+- testes e documentação esperados.
 
-Todo Pull Request deve conter:
-- Resumo da mudança.
-- Issue relacionada.
-- Área e branch de destino.
-- Como testar.
-- Resultado dos testes.
-- Capturas de tela quando houver alteração visual.
-- Alterações de documentação.
-- Riscos, migrações ou mudanças de contrato, quando aplicável.
+Todo Pull Request deve registrar:
+- resumo e Issue relacionada;
+- branch de origem e destino;
+- como testar e resultado dos testes;
+- capturas de tela para alterações visuais;
+- alterações de documentação, API ou banco;
+- riscos, migrações e impactos de compatibilidade.
 
 ## 9. Comunicação e acompanhamento
 
-- Manter decisões técnicas e de escopo registradas no GitHub.
-- Usar Issues/Projects para tarefas; evitar que mensagens de chat sejam a única fonte de requisitos.
-- Realizar reunião breve de acompanhamento em periodicidade acordada pela equipe.
-- Cada integrante informa: concluído, próximo passo e bloqueios.
-- Alterações de prioridade ou prazo devem ser comunicadas e registradas.
-- Evitar atribuir tarefas sem confirmar disponibilidade e entendimento.
+- Issues e Projects são a fonte oficial do trabalho; chat não deve ser a única fonte de requisitos.
+- Cada integrante informa entregas, próximo passo e bloqueios na periodicidade combinada.
+- Registrar decisões técnicas e mudanças de escopo.
+- Confirmar disponibilidade antes de atribuir tarefas e renegociar prazos quando necessário.
+- Revisar a distribuição de carga para evitar concentração de tarefas em Luca, Arthur ou Higor.
 
-## 10. Qualidade e segurança mínimas
+## 10. Qualidade, segurança e privacidade
 
-- Não usar dados pessoais reais de estudantes no ambiente de desenvolvimento.
-- Utilizar conteúdo fictício ou autorizado.
-- Não incluir tokens, senhas, chaves ou arquivos de ambiente com segredos no Git.
-- Revisar dependências e permissões antes de integrar.
-- Testar navegação, responsividade, acessibilidade e rotas principais.
-- Documentar migrations e alterações de API.
-- Não publicar conteúdo sem revisão editorial e verificação de direitos.
-- Tratar WCAG 2.2 AA como meta de acessibilidade do projeto.
-- Manter CI para lint, testes e build conforme as ferramentas adotadas.
+- Usar dados fictícios ou expressamente autorizados; não usar dados escolares privados no protótipo.
+- Não commitar senhas, tokens, chaves ou arquivos de ambiente com segredos.
+- Verificar licenças e autorizações de textos, imagens, logotipos e projetos publicados.
+- Testar rotas, responsividade, acessibilidade e estados de erro.
+- Manter testes, lint e build automatizados na CI.
+- Documentar mudanças de API e migrations.
+- Meta de acessibilidade: WCAG 2.2 AA, dentro do escopo e capacidade do projeto.
+- Não afirmar vínculo oficial, parceria ou integração institucional sem autorização verificável.
 
-## 11. Confirmação pela equipe
+## 11. Ratificação e revisão
 
-Antes de considerar esta governança ratificada, cada integrante deve confirmar:
-- entendimento da função;
-- disponibilidade e limites de atuação;
-- ferramentas e acessos necessários;
-- entregáveis que consegue assumir;
-- necessidades de treinamento ou apoio.
+Antes de considerar esta governança ratificada, cada integrante deve confirmar sua função, disponibilidade, entregáveis e acessos necessários. A equipe deve revisar a distribuição após o primeiro ciclo de trabalho e ajustar responsabilidades se houver sobrecarga ou mudança de disponibilidade.
 
-**Estado atual:** proposta revisada conforme a distribuição de funções informada. A governança será considerada confirmada após revisão e concordância da equipe e configuração efetiva das permissões no GitHub.
+**Estado atual:** composição consolidada conforme as funções informadas pelo coordenador. As permissões efetivas ainda precisam ser configuradas no GitHub; a concordância dos integrantes ainda precisa ser registrada.
