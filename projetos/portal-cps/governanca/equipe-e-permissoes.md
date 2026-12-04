@@ -2,7 +2,7 @@
 
 **Projeto:** Portal CPS Web  
 **Organização:** Lab-Tecnico-Etec  
-**Versão:** 1.2  
+**Versão:** 1.3  
 **Estado:** Proposta operacional inicial — depende da confirmação dos integrantes e da configuração efetiva das permissões.
 
 ## 1. Objetivo e limites
@@ -15,43 +15,44 @@ A equipe adota uma estrutura hierárquica com três níveis de responsabilidade.
 
 ```text
 Luca — Coordenação geral / responsável pelo projeto
-├── Higor — Liderança técnica: Backend e API
-│   └── Bianca — Desenvolvimento backend (em conjunto com Higor)
-├── Arthur — Liderança de produto/interface: UI/UX, identidade visual e Frontend
+├── Arthur — Chefe de Design: coordenação de design e decisões visuais
 │   ├── Bianca — Desenvolvimento frontend (em conjunto com Arthur)
 │   └── Fred — Apoio em pesquisa de usuários e usabilidade
-└── Fred — Documentação e pesquisa (alinhamento direto com Luca)
+└── Higor — Chefe de Backend e API: arquitetura, serviços e dependências técnicas do banco
+    ├── Bianca — Desenvolvimento backend (em conjunto com Higor)
+    └── Luca — Banco de dados e apoio técnico ao backend
 ```
 
-Bianca e Fred podem colaborar com mais de uma liderança. A orientação funcional depende da tarefa: Bianca segue os padrões de Arthur no frontend e de Higor no backend; Fred alinha documentação e pesquisa com Luca e apoia Arthur em UI/UX. Essa colaboração cruzada não altera a hierarquia geral nem cria subordinação exclusiva a uma única pessoa.
+Arthur é o chefe de Design: coordena a produção visual, organiza propostas e conduz as discussões de design com Luca e a equipe. As decisões de design devem considerar a discussão coletiva e o alinhamento com a direção geral do projeto; Luca mantém a responsabilidade final pelo escopo e coerência do produto. Higor é o chefe de Backend e API: coordena arquitetura, serviços e dependências técnicas que o backend possui em relação ao banco de dados. Luca lidera o banco de dados e trabalha com Higor para definir schema, persistência, migrations e integração. Bianca e Fred colaboram transversalmente: Bianca segue a orientação de Arthur no frontend e de Higor no backend; Fred alinha documentação e pesquisa com Luca e apoia Arthur em pesquisa de UX.
 
 | Integrante | Responsabilidades | Papel hierárquico |
 |---|---|---|
 | Luca | Coordenação geral; banco de dados; revisão e validação; documentação e pesquisa | Líder geral e responsável pelo projeto |
-| Higor | Backend; API | Liderança técnica, subordinada à coordenação geral |
-| Arthur | UI/UX; identidade visual; frontend | Liderança de produto/interface, subordinada à coordenação geral |
+| Higor | Backend; API; coordenação das dependências técnicas do banco para o backend | Chefe de Backend, subordinado à coordenação geral |
+| Arthur | Design, UI/UX, identidade visual e coordenação da frente de design; colaboração no frontend | Chefe de Design, subordinado à coordenação geral |
 | Bianca | Frontend; backend | Desenvolvimento, sob orientação técnica de Arthur ou Higor conforme a tarefa |
 | Fred | Documentação e pesquisa; apoio em UI/UX | Pesquisa/documentação, alinhamento com Luca e apoio a Arthur em UX |
 
 ### Como resolver as responsabilidades compartilhadas
 
-- **UI/UX e identidade visual:** Arthur é o responsável principal por direção visual, sistema de design e decisões de interface. Fred contribui com pesquisa, arquitetura da informação, conteúdo, referências e avaliação de usabilidade.
+- **Design, UI/UX e identidade visual:** Arthur é o chefe de Design. Coordena a produção visual, organiza alternativas e conduz as discussões com Luca e a equipe. Fred contribui com pesquisa, arquitetura da informação, conteúdo, referências e avaliação de usabilidade. A equipe pode discutir e propor; Luca responde pela coerência com a direção geral e pelo escopo do projeto.
 - **Frontend:** Arthur lidera padrões e integração visual. Bianca implementa funcionalidades e componentes em conjunto com Arthur.
 - **Backend:** Higor lidera arquitetura, regras de negócio e padrões de serviço. Bianca implementa funcionalidades backend em alinhamento com Higor.
 - **API:** Higor é responsável pelos contratos e decisões de API. Bianca pode implementar endpoints e integrações conforme as tarefas acordadas; Arthur consome os contratos no frontend.
 - **Documentação e pesquisa:** Fred lidera requisitos, pesquisa de referências e documentação funcional. Luca também contribui, especialmente com documentação técnica, decisões arquiteturais, acompanhamento, rastreabilidade e pesquisa necessária à coordenação. Responsáveis técnicos validam a precisão do que descreve suas áreas.
-- **Banco de dados:** Luca lidera modelagem e governança de dados quando o MVP realmente exigir banco próprio. Higor valida compatibilidade com backend, migrations e persistência.
+- **Banco de dados e dependências:** Luca lidera a modelagem e governança do banco, caso o MVP realmente exija banco próprio. Higor, como chefe de Backend, coordena e especifica as dependências do backend em relação ao banco (consultas, persistência, transações, migrations e contratos necessários). Schema e migrations devem ser discutidos e validados conjuntamente por Luca e Higor.
 - **Revisão e validação:** Luca coordena o aceite geral, mas não deve ser o único revisor. Alterações devem receber revisão independente de alguém habilitado na área, preferencialmente diferente do autor.
 
 ## 3. Responsabilidades e entregáveis por integrante
 
-### 3.1 Luca — Chefe do projeto e coordenação geral; banco de dados, revisão/validação, documentação e pesquisa
+### 3.1 Luca — Chefe do projeto e coordenação geral; banco de dados, apoio ao backend, revisão/validação, documentação e pesquisa
 
 **Responsabilidades**
 - Definir e acompanhar escopo, prioridades, roadmap, dependências e riscos.
 - Distribuir tarefas, facilitar decisões e remover bloqueios.
 - Coordenar arquitetura e integração entre frontend, backend, API e conteúdo.
-- Liderar a modelagem do banco de dados somente se houver requisito comprovado de persistência própria; avaliar integridade, migrations, backups e ambientes.
+- Liderar a modelagem e governança do banco de dados somente se houver requisito comprovado de persistência própria; avaliar integridade, schema, migrations, backups e ambientes.
+- Trabalhar diretamente com Higor na definição e implementação das dependências entre backend e banco de dados.
 - Coordenar critérios de aceite, revisão geral, testes integrados e preparação de releases.
 - Produzir e revisar documentação técnica, decisões arquiteturais, atas, relatórios e rastreabilidade.
 - Contribuir com pesquisa e levantamento de requisitos, em conjunto com Fred.
@@ -68,14 +69,16 @@ Bianca e Fred podem colaborar com mais de uma liderança. A orientação funcion
 - Não criar banco de dados apenas por conveniência: primeiro avaliar conteúdo versionado ou CMS.
 - Não aprovar sozinho uma alteração de sua própria autoria.
 
-### 3.2 Arthur — Liderança de UI/UX, identidade visual e frontend
+### 3.2 Arthur — Chefe de Design; UI/UX, identidade visual e coordenação da frente visual
 
 **Responsabilidades**
 - Definir fluxos, arquitetura da informação em conjunto com Fred, wireframes e protótipos.
 - Liderar identidade visual, tipografia, cores, espaçamentos, design tokens e componentes.
 - Definir padrões de responsividade, acessibilidade e estados de interação.
-- Liderar a implementação frontend em Next.js, JavaScript e CSS conforme arquitetura aprovada.
-- Implementar e revisar componentes/páginas com Bianca.
+- Coordenar a frente de design e a produção de propostas visuais.
+- Conduzir discussões de design com Luca e a equipe, apresentando alternativas, justificativas e impactos.
+- Colaborar na implementação frontend em Next.js, JavaScript e CSS conforme arquitetura aprovada.
+- Orientar e revisar componentes/páginas de Bianca no frontend.
 - Alinhar consumo de API e conteúdo com Higor e Luca.
 
 **Entregáveis**
@@ -89,14 +92,15 @@ Bianca e Fred podem colaborar com mais de uma liderança. A orientação funcion
 - Verificar direitos de imagens, logotipos e materiais de terceiros.
 - Alinhar mudanças de interface que alterem escopo ou contratos com os responsáveis.
 
-### 3.3 Higor — Liderança técnica de backend e API
+### 3.3 Higor — Chefe de Backend e API
 
 **Responsabilidades**
 - Avaliar a necessidade real de backend próprio e propor a solução adequada ao MVP.
 - Liderar arquitetura de serviços, regras de negócio, validação, erros, logs e configuração segura.
 - Liderar desenho, documentação e implementação dos contratos/endpoints de API.
 - Trabalhar com Bianca na implementação backend e com Arthur na integração frontend.
-- Validar persistência, migrations e integridade em conjunto com Luca.
+- Coordenar as dependências técnicas do backend em relação ao banco de dados, incluindo necessidades de persistência, consultas, transações, migrations e contratos.
+- Definir com Luca os requisitos de integração entre backend e banco; Luca lidera a modelagem e governança dos dados.
 - Definir autenticação/autorização apenas quando houver requisito legítimo.
 - Criar testes unitários e de integração e orientar padrões de segurança.
 
@@ -161,11 +165,11 @@ Bianca e Fred podem colaborar com mais de uma liderança. A orientação funcion
 | Área | Liderança/responsável | Colaboração |
 |---|---|---|
 | Coordenação e planejamento | Luca | Toda a equipe |
-| UI/UX e identidade visual | Arthur | Fred e Luca |
-| Frontend | Arthur | Bianca; Luca na integração |
-| Backend | Higor | Bianca; Luca na integração |
-| API | Higor | Bianca na implementação; Arthur no consumo; Luca na revisão de integração |
-| Banco de dados | Luca | Higor |
+| Design, UI/UX e identidade visual | Arthur (chefe de Design) | Luca e equipe discutem; Fred pesquisa UX; Bianca contribui conforme necessário |
+| Frontend | Arthur coordena a frente visual e frontend | Bianca implementa; Luca acompanha integração |
+| Backend | Higor (chefe de Backend) | Bianca implementa; Luca apoia tecnicamente |
+| API | Higor | Bianca na implementação; Arthur no consumo; Luca na integração |
+| Banco de dados | Luca | Higor coordena requisitos e dependências do backend; decisões de schema e persistência são alinhadas entre ambos |
 | Documentação e pesquisa | Fred | Luca; responsáveis técnicos validam suas áreas |
 | Testes e qualidade | Compartilhado; Luca coordena | Autor testa; outro integrante revisa |
 | Segurança e privacidade | Higor na implementação; Luca na governança | Toda a equipe |
@@ -176,11 +180,11 @@ Bianca e Fred podem colaborar com mais de uma liderança. A orientação funcion
 | Decisão | Propõe/lidera | Consulta obrigatória |
 |---|---|---|
 | Escopo, prioridades e roadmap | Luca | Toda a equipe; orientador quando aplicável |
-| Design system e experiência | Arthur | Fred, Bianca e Luca |
-| Padrões e arquitetura frontend | Arthur | Bianca e Luca |
+| Direção e propostas de Design | Arthur coordena e apresenta | Luca e equipe discutem; Luca valida alinhamento geral e escopo |
+| Padrões e arquitetura frontend | Arthur coordena | Bianca e Luca |
 | Backend e regras de negócio | Higor | Bianca e Luca |
 | Contratos e endpoints de API | Higor | Bianca, Arthur e Luca |
-| Schema e migrations | Luca | Higor e Bianca |
+| Schema, persistência e migrations | Luca lidera o banco; Higor define dependências do backend | Decisão técnica conjunta entre Luca e Higor |
 | Requisitos, pesquisa e documentação funcional | Fred | Luca e área relacionada |
 | Documentação técnica | Responsável técnico da área; Luca coordena | Fred revisa clareza e consistência |
 | Aceite geral e release | Luca coordena | Responsáveis pelas áreas alteradas; CI e revisão obrigatória |
@@ -274,4 +278,4 @@ Todo Pull Request deve registrar:
 
 Antes de considerar esta governança ratificada, cada integrante deve confirmar sua função, disponibilidade, entregáveis e acessos necessários. A equipe deve revisar a distribuição após o primeiro ciclo de trabalho e ajustar responsabilidades se houver sobrecarga ou mudança de disponibilidade.
 
-**Estado atual:** estrutura hierárquica consolidada conforme orientação do responsável pelo projeto: Luca na liderança geral; Higor e Arthur como lideranças de área; Bianca e Fred no nível de execução e apoio, com colaboração cruzada conforme as tarefas. As permissões efetivas ainda precisam ser configuradas no GitHub; a concordância dos integrantes ainda precisa ser registrada.
+**Estado atual:** estrutura hierárquica consolidada conforme orientação do responsável pelo projeto: Luca na liderança geral; Arthur como chefe de Design e Higor como chefe de Backend/API; Bianca e Fred no nível de execução e apoio, com colaboração cruzada conforme as tarefas. Luca lidera o banco de dados e trabalha com Higor nas dependências do backend em relação ao banco. As permissões efetivas ainda precisam ser configuradas no GitHub; a concordância dos integrantes ainda precisa ser registrada.
