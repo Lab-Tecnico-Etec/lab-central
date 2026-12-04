@@ -2,14 +2,14 @@
 
 **Projeto:** Portal CPS Web  
 **Documento:** Governança operacional  
-**Versão:** 1.0  
-**Estado:** Proposta inicial para validação da equipe e do orientador
+**Versão:** 1.1  
+**Estado:** Proposta inicial para validação da equipe e do orientador; repositório de implementação criado.
 
 ## 1. Objetivo e alcance
 
-Este documento transforma a governança da equipe em um processo repetível para planejar, executar, revisar e concluir entregas do Portal CPS. Aplica-se ao trabalho acadêmico e ao futuro repositório de implementação.
+Este documento transforma a governança da equipe em um processo repetível para planejar, executar, revisar e concluir entregas do Portal CPS. Aplica-se ao trabalho acadêmico no repositório [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web) e à documentação central em `lab-central`.
 
-Ele não concede permissões no GitHub, não representa aprovação institucional e não autoriza uso de marcas, dados, sistemas ou trabalhos reais do Centro Paula Souza. Até que existam autorizações, demonstrações devem usar dados fictícios ou materiais expressamente autorizados.
+O repositório de implementação existe e possui as branches `main` e `desenvolvimento`. A configuração efetiva de proteção, permissões individuais, CI e revisão obrigatória ainda precisa ser confirmada/configurada. Este documento não concede permissões no GitHub, não representa aprovação institucional e não autoriza uso de marcas, dados, sistemas ou trabalhos reais do Centro Paula Souza. Até que existam autorizações, demonstrações devem usar dados fictícios ou materiais expressamente autorizados.
 
 O processo deve ser proporcional ao MVP: documentação suficiente para coordenar o trabalho, sem criar burocracia que atrase a implementação.
 
@@ -65,15 +65,16 @@ flowchart TD
 1. Registrar a necessidade como Issue, com contexto e resultado esperado.
 2. Fazer triagem: área, prioridade, responsável, dependências, risco e tamanho.
 3. Confirmar que a Issue está pronta para execução.
-4. Criar branch curta a partir da branch de trabalho acordada.
+4. Criar branch curta a partir de `desenvolvimento` (ou da branch indicada na Issue).
 5. Implementar em commits pequenos e manter a Issue atualizada.
 6. Executar verificações locais e anexar evidências.
 7. Abrir PR vinculado à Issue e preencher o modelo de PR.
 8. Passar CI e revisão independente; resolver comentários.
-9. Integrar na branch de desenvolvimento conforme as regras do repositório.
+9. Integrar em `desenvolvimento` após aprovação.
 10. Validar integração e critérios de aceite.
-11. Fechar a Issue somente quando a entrega estiver concluída ou explicitamente cancelada.
-12. Promover para publicação por processo separado, após validação e autorização aplicável.
+11. Promover alterações de `desenvolvimento` para `main` por PR de release, após validação.
+12. Fechar a Issue somente quando a entrega estiver concluída ou explicitamente cancelada.
+13. Promover para publicação por processo separado, após validação e autorização aplicável.
 
 ## 5. Definição de Pronto — entrada no desenvolvimento
 
@@ -149,16 +150,16 @@ O autor do PR não aprova o próprio trabalho. Em equipe pequena, se não houver
 
 ## 9. Padrão de branches e Pull Requests
 
-Enquanto o repositório de implementação não for criado, esta é a convenção recomendada:
+O repositório de implementação já possui as branches `main` e `desenvolvimento`. A convenção da equipe é:
 
-- `main`: versão estável/publicável.
-- `desenvolvimento`: integração contínua das entregas aceitas.
+- `main`: referência estável/publicável; alterações chegam por PR de release a partir de `desenvolvimento`.
+- `desenvolvimento`: integração das entregas aceitas; recebe PRs de branches de tarefa.
 - Branch curta por Issue, por exemplo `feat/showcase-list`, `fix/mobile-navigation`, `docs/editorial-flow`.
 - Não usar branches permanentes por pessoa; organizar por área via labels, responsáveis e Projects.
-- Não fazer push direto em `main`.
+- Não fazer push direto em `main`; até que a proteção seja ativada, isso é regra de processo, não bloqueio técnico do GitHub.
 - PR deve ter destino explícito, Issue vinculada, resumo, testes, evidências visuais quando aplicável e impactos em conteúdo/API/banco.
 
-A estratégia deve ser adaptada às regras realmente disponíveis no plano e na organização GitHub. Este documento não afirma que proteção de branches ou permissões já estejam configuradas.
+As regras de proteção, revisores obrigatórios e permissões individuais ainda precisam ser verificadas na configuração do GitHub; este documento não afirma que estejam ativas.
 
 ## 10. Labels recomendadas
 
@@ -223,4 +224,4 @@ Os marcos são uma sequência sugerida, não prazos prometidos. Estimar datas so
 
 Revisar o fluxo após o primeiro ciclo real de desenvolvimento. A equipe pode simplificar etapas que não agreguem valor e reforçar controles onde surgirem falhas. Alterações de governança devem ser registradas com versão, justificativa, responsável e data.
 
-**Próxima ação:** validar este fluxo com Arthur, Higor, Bianca, Fred e o orientador; em seguida, converter os primeiros itens P0 do MVP em Issues pequenas e testáveis.
+**Próxima ação:** validar este fluxo com Arthur, Higor, Bianca, Fred e o orientador; iniciar a Issue de direção visual e converter os primeiros itens P0 do MVP em Issues pequenas e testáveis.
