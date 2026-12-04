@@ -3,7 +3,7 @@
 **Projeto:** Portal CPS Web  
 **Organização:** Lab-Tecnico-Etec  
 **Documento:** Governança inicial da equipe  
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Estado:** Proposta operacional inicial — sujeita à confirmação dos integrantes e às regras da organização.
 
 ## 1. Objetivo
@@ -14,18 +14,18 @@ Este documento organiza o trabalho acadêmico. Não concede, por si só, permiss
 
 ## 2. Composição inicial
 
-| Integrante | Função principal | Responsabilidade central |
+| Integrante | Funções atribuídas | Responsabilidade central |
 |---|---|---|
-| Luca | Coordenação / responsável geral | Planejamento, priorização, integração, acompanhamento e qualidade global |
-| Arthur | UI/UX e identidade visual | Pesquisa de experiência, protótipos, interface visual e design system |
-| Higor | Backend | Arquitetura e implementação dos serviços de backend, persistência e integrações técnicas |
-| Fred | Documentação e pesquisa | Levantamento de requisitos, pesquisa, documentação, referências e rastreabilidade |
+| Luca | Coordenação geral; banco de dados; revisão e validação | Direção do projeto, modelagem de dados quando necessária, integração e controle de qualidade |
+| Arthur | UI/UX e identidade visual; frontend | Experiência, identidade visual e implementação da interface |
+| Higor | Backend; API | Serviços, regras de negócio, contratos e integrações |
+| Fred | Documentação e pesquisa; apoio em UI/UX | Requisitos, fontes, documentação e pesquisa de experiência/usabilidade |
 
-A atribuição de funções é inicial. Mudanças de disponibilidade, interesse ou capacidade devem ser registradas em reunião e refletidas neste documento.
+As funções múltiplas foram atribuídas intencionalmente. Em UI/UX, Arthur é o responsável principal pela direção visual e pelo design system; Fred contribui com pesquisa de usuários, arquitetura da informação, conteúdo e validação de usabilidade. Luca acumula coordenação, banco de dados e revisão/validação, mas a revisão técnica deve incluir outro integrante da área sempre que possível. Mudanças de disponibilidade, interesse ou capacidade devem ser registradas e refletidas neste documento.
 
 ## 3. Responsabilidades e entregáveis
 
-### 3.1 Luca — Coordenação / responsável geral
+### 3.1 Luca — Coordenação geral, banco de dados, revisão e validação
 
 **Responsabilidades**
 - Manter visão, escopo, prioridades e roadmap do Portal CPS.
@@ -33,7 +33,9 @@ A atribuição de funções é inicial. Mudanças de disponibilidade, interesse 
 - Facilitar decisões entre as áreas e resolver bloqueios.
 - Coordenar arquitetura, integração frontend/backend e qualidade geral.
 - Revisar se as entregas atendem aos requisitos e critérios de aceite.
-- Coordenar releases e autorizar a proposta de promoção para publicação, respeitando as proteções do repositório.
+- Coordenar releases e propor a promoção para publicação, respeitando as proteções do repositório.
+- Modelar o banco de dados quando a solução exigir persistência própria; definir convenções de schema, integridade, migrations e estratégia de backup para os ambientes do projeto.
+- Revisar entregas, critérios de aceite, documentação, testes e integração; registrar problemas e solicitar correções antes da promoção.
 - Manter comunicação com orientador e equipe sobre riscos, decisões e andamento do TCC.
 
 **Entregáveis**
@@ -41,13 +43,15 @@ A atribuição de funções é inicial. Mudanças de disponibilidade, interesse 
 - Registro de decisões técnicas (ADRs).
 - Relatórios de andamento e riscos.
 - Plano de integração e critérios de release.
+- Modelo lógico/físico de dados, migrations e documentação do banco, caso o MVP realmente necessite de banco próprio.
+- Checklists de revisão, validação e aceite.
 
 **Limites**
 - A coordenação não substitui a autoria técnica da área responsável.
 - Mudanças de escopo que afetem o TCC devem ser discutidas com a equipe e, quando necessário, com o orientador.
 - A aprovação da equipe não substitui autorização institucional para uso de dados, marcas, sistemas ou canais oficiais.
 
-### 3.2 Arthur — UI/UX e identidade visual
+### 3.2 Arthur — UI/UX, identidade visual e frontend
 
 **Responsabilidades**
 - Pesquisar necessidades dos públicos e referências de experiência.
@@ -55,7 +59,9 @@ A atribuição de funções é inicial. Mudanças de disponibilidade, interesse 
 - Propor identidade visual, tipografia, cores, espaçamentos e componentes.
 - Documentar design tokens e padrões de interface.
 - Verificar consistência visual, responsividade e estados de interação.
-- Trabalhar com frontend para garantir implementação fiel e acessível.
+- Implementar a interface do Portal CPS em Next.js/JavaScript/CSS conforme a arquitetura aprovada.
+- Integrar componentes e páginas com as fontes de conteúdo e APIs definidas.
+- Trabalhar com Fred na pesquisa e validação de usabilidade.
 
 **Entregáveis**
 - Mapa de navegação e fluxos prioritários.
@@ -63,20 +69,22 @@ A atribuição de funções é inicial. Mudanças de disponibilidade, interesse 
 - Guia visual e design tokens.
 - Especificação de componentes e estados.
 - Critérios de aceite visual e responsivo.
+- Componentes e páginas frontend implementados, com testes e instruções de execução.
 
 **Limites**
 - Não publicar identidade como marca oficial do CPS sem autorização.
 - Não utilizar imagens, logotipos ou trabalhos de terceiros sem verificar direitos e permissões.
 - Decisões visuais que alterem escopo ou arquitetura devem ser alinhadas com a coordenação e as áreas afetadas.
 
-### 3.3 Higor — Backend
+### 3.3 Higor — Backend e API
 
 **Responsabilidades**
 - Avaliar se o MVP necessita de backend próprio ou se conteúdo versionado/CMS atende aos requisitos.
 - Projetar e implementar serviços de backend aprovados no escopo.
 - Definir validação, tratamento de erros, logs e configuração segura.
 - Projetar persistência e migrations quando houver banco de dados.
-- Documentar contratos de API e integrações.
+- Projetar, documentar e implementar endpoints/contratos de API necessários ao escopo aprovado.
+- Definir autenticação/autorização somente se houver requisito legítimo para área administrativa ou conteúdo protegido.
 - Criar testes de unidade e integração da camada de serviços.
 - Participar de revisão de segurança, privacidade e desempenho.
 
@@ -84,7 +92,7 @@ A atribuição de funções é inicial. Mudanças de disponibilidade, interesse 
 - Proposta de arquitetura backend e justificativa tecnológica.
 - Serviços e endpoints aprovados no backlog.
 - Modelo de dados e migrations, se necessários.
-- Contratos de API e documentação técnica.
+- Contratos de API, especificação OpenAPI quando aplicável e documentação técnica.
 - Testes automatizados e instruções de execução.
 
 **Limites**
@@ -93,7 +101,7 @@ A atribuição de funções é inicial. Mudanças de disponibilidade, interesse 
 - Não armazenar dados pessoais reais de estudantes no protótipo.
 - Segredos e credenciais nunca devem ser commitados.
 
-### 3.4 Fred — Documentação e pesquisa
+### 3.4 Fred — Documentação, pesquisa e apoio em UI/UX
 
 **Responsabilidades**
 - Levantar requisitos e necessidades dos públicos.
@@ -102,6 +110,8 @@ A atribuição de funções é inicial. Mudanças de disponibilidade, interesse 
 - Registrar decisões, premissas, pendências e riscos.
 - Manter rastreabilidade entre requisitos, tarefas, testes e entregas.
 - Revisar clareza, consistência e atualização dos documentos.
+- Apoiar UI/UX com pesquisa de públicos, análise de referências, arquitetura da informação, redação de conteúdo e testes de usabilidade.
+- Consolidar feedback dos participantes e transformá-lo em achados e recomendações rastreáveis.
 
 **Entregáveis**
 - Documento de requisitos e histórias de usuário.
@@ -109,6 +119,7 @@ A atribuição de funções é inicial. Mudanças de disponibilidade, interesse 
 - Pesquisa de referências e análise comparativa.
 - Manual de utilização e documentação de conteúdo.
 - Atas/resumos de decisões e registro de pendências.
+- Relatórios de pesquisa e achados de usabilidade para apoiar as decisões de Arthur.
 
 **Limites**
 - Pesquisas devem distinguir fatos confirmados, hipóteses e propostas.
@@ -121,29 +132,33 @@ A equipe inicial não possui uma pessoa exclusiva para cada especialidade. Porta
 
 | Área | Responsável inicial | Apoio / validação |
 |---|---|---|
+| Área | Responsável principal | Apoio / validação |
+|---|---|---|
 | Coordenação e planejamento | Luca | Toda a equipe |
-| UI/UX e identidade visual | Arthur | Luca |
-| Backend | Higor | Luca |
-| Pesquisa e documentação | Fred | Toda a equipe |
-| Frontend | A definir conforme tarefas e competências | Arthur (especificação visual), Luca (integração) |
-| Banco de dados | Higor, somente se necessário | Luca revisa impactos |
-| API | Higor, somente se necessária | Luca revisa contratos |
-| Testes e qualidade | Responsabilidade compartilhada | Luca coordena critérios |
-| Segurança e privacidade | Higor na implementação; Luca na governança | Toda a equipe |
-| Conteúdo editorial | Fred pesquisa/documenta; coordenação valida | Arthur avalia apresentação |
+| UI/UX e identidade visual | Arthur | Fred em pesquisa/usabilidade; Luca em escopo |
+| Frontend | Arthur | Luca em integração; Higor em contratos de API |
+| Backend | Higor | Luca em revisão de integração |
+| API | Higor | Luca como consumidor/revisor dos contratos |
+| Banco de dados | Luca | Higor revisa impactos no backend e migrations |
+| Documentação e pesquisa | Fred | Responsáveis técnicos validam precisão |
+| Testes e qualidade | Compartilhado; Luca coordena | Autor não aprova sozinho a própria entrega |
+| Segurança e privacidade | Higor na implementação; Luca na governança e validação | Toda a equipe |
+| Conteúdo editorial | Fred pesquisa/documenta; Luca valida escopo | Arthur avalia apresentação e experiência |
 
-A atribuição inicial não presume que alguém tenha experiência ou disponibilidade ilimitada. A equipe deve confirmar a divisão antes de iniciar cada entrega. Se o frontend exigir capacidade dedicada, será necessário redistribuir tarefas ou incorporar outro integrante.
+A equipe deve confirmar disponibilidade e capacidade antes de iniciar cada entrega. Como Luca acumula coordenação, banco e revisão, a validação não deve depender exclusivamente dele: mudanças de backend/API devem receber revisão técnica de Higor ou outro colaborador habilitado; mudanças de frontend/design devem receber revisão de Arthur/Fred conforme o tipo de alteração.
 
 ## 5. Matriz de decisão
 
 | Tipo de decisão | Propõe | Consulta | Responsável pela validação |
 |---|---|---|---|
 | Prioridades e escopo | Luca ou qualquer integrante | Toda a equipe | Luca; orientador quando aplicável |
-| Identidade visual e UX | Arthur | Luca e frontend | Arthur pela consistência; Luca pelo escopo |
-| Arquitetura backend | Higor | Luca e áreas afetadas | Higor pela implementação; Luca pela integração |
-| Requisitos e fontes | Fred | Área relacionada | Luca valida aderência ao escopo |
-| Contratos de API | Higor | Luca e consumidores | Higor + revisão de integração |
-| Release | Luca | Responsáveis pelas áreas alteradas | Aprovação por PR e verificações obrigatórias |
+| Identidade visual e UX | Arthur | Fred, Luca e frontend | Arthur pela direção visual; Fred pela pesquisa; Luca pelo escopo |
+| Implementação frontend | Arthur | Higor para contratos; Luca para integração | Arthur pela implementação; revisão independente no PR |
+| Arquitetura backend e API | Higor | Luca e áreas consumidoras | Higor pela implementação; revisão de integração por Luca |
+| Banco de dados | Luca | Higor e áreas consumidoras | Luca pela modelagem; Higor revisa compatibilidade com backend |
+| Requisitos, fontes e pesquisa de UX | Fred | Área relacionada | Luca valida aderência ao escopo; Arthur valida aplicação visual |
+| Revisão e validação geral | Luca | Responsável técnico da área e autor | Critérios de aceite, CI e revisão independente |
+| Release | Luca propõe | Responsáveis pelas áreas alteradas | Aprovação por PR, CI e regras de proteção |
 
 Decisões que afetem segurança, privacidade, dados pessoais, orçamento, autorização institucional ou escopo formal do TCC devem ser escaladas ao orientador ou responsável competente.
 
@@ -159,11 +174,13 @@ Estrutura planejada:
 
 As branches `01` e `02` são frentes/canais de trabalho, não versões semânticas do produto. Versões publicadas serão identificadas por tags e releases, por exemplo `v1.0.0`.
 
-**Atribuição inicial sugerida**
-- Arthur: acesso de escrita às frentes de frontend/design quando criadas.
-- Higor: acesso de escrita às frentes de backend, banco de dados e API quando criadas.
-- Fred: acesso de escrita à documentação; alterações de código apenas por tarefa acordada.
-- Luca: coordenação, integração e revisão; acesso administrativo somente se concedido pela organização.
+**Atribuição inicial sugerida (a configurar após criação do repositório)**
+- Arthur: escrita nas frentes de frontend e participação nas frentes de UI/UX/design.
+- Higor: escrita nas frentes de backend e API.
+- Fred: escrita na documentação e participação em tarefas de pesquisa, conteúdo e usabilidade; alterações de código conforme Issue acordada.
+- Luca: coordenação, escrita nas frentes de banco de dados e integração/revisão; acesso administrativo somente se concedido pela organização.
+
+As permissões devem seguir o menor privilégio necessário. Revisão não significa permissão irrestrita de merge: as regras de proteção, revisores obrigatórios e permissões administrativas serão configurados separadamente.
 
 As permissões efetivas serão configuradas por equipe/Rulesets conforme os recursos disponíveis no plano GitHub. Não se deve presumir que a descrição de uma função configure automaticamente uma restrição técnica.
 
@@ -233,4 +250,4 @@ Antes de considerar esta governança ratificada, cada integrante deve confirmar:
 - entregáveis que consegue assumir;
 - necessidades de treinamento ou apoio.
 
-**Estado atual:** proposta inicial. A governança será considerada confirmada após revisão e concordância da equipe e configuração efetiva das permissões no GitHub.
+**Estado atual:** proposta revisada conforme a distribuição de funções informada. A governança será considerada confirmada após revisão e concordância da equipe e configuração efetiva das permissões no GitHub.
