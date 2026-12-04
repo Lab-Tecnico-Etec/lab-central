@@ -2,7 +2,7 @@
 
 **Projeto:** Portal CPS Web  
 **Organização:** Lab-Tecnico-Etec  
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Estado:** Proposta operacional inicial — depende da confirmação dos integrantes e da configuração efetiva das permissões.
 
 ## 1. Objetivo e limites
@@ -43,7 +43,51 @@ Arthur é o chefe de Design: coordena a produção visual, organiza propostas e 
 - **Banco de dados e dependências:** Luca lidera a modelagem e governança do banco, caso o MVP realmente exija banco próprio. Higor, como chefe de Backend, coordena e especifica as dependências do backend em relação ao banco (consultas, persistência, transações, migrations e contratos necessários). Bianca possui conhecimentos em Banco de Dados e pode colaborar na modelagem, consultas, implementação, testes e migrations conforme as tarefas atribuídas e sua experiência demonstrada. Schema e migrations devem ser alinhados entre Luca e Higor, com participação de Bianca nas entregas relacionadas.
 - **Revisão e validação:** Luca coordena o aceite geral, mas não deve ser o único revisor. Alterações devem receber revisão independente de alguém habilitado na área, preferencialmente diferente do autor.
 
-## 3. Responsabilidades e entregáveis por integrante
+
+## 2.1 Modelo de liderança e tomada de decisão
+
+A equipe adota **liderança estratégica central, liderança técnica distribuída e deliberação colaborativa**.
+
+- **Luca — líder geral e principal responsável estratégico:** mantém a visão do produto, idealiza e propõe soluções, conecta as disciplinas, acompanha todas as frentes, ajuda tecnicamente os integrantes e decide prioridades, escopo, arquitetura transversal e direção geral. Sua abrangência técnica permite contribuir em diferentes áreas, sem retirar a autonomia operacional dos responsáveis.
+- **Arthur — chefe de Design:** organiza e coordena a frente de design. Reúne propostas, conduz discussões de UI/UX e identidade visual com Luca e a equipe e transforma decisões acordadas em diretrizes e entregas de design.
+- **Higor — chefe de Backend:** coordena a frente de backend e API, orienta decisões técnicas dessa área e identifica/coordena as dependências do backend em relação ao banco de dados, em alinhamento com Luca.
+- **Bianca e Fred — integrantes de execução multidisciplinar:** contribuem nas áreas em que possuem conhecimento, recebem tarefas e orientação conforme a frente e podem apresentar propostas diretamente à equipe.
+
+### Como funcionam as votações
+
+A votação é um mecanismo de consulta, participação e comparação de propostas; não significa que todas as decisões tenham autoridade idêntica nem substitui a responsabilidade de cada função.
+
+1. Qualquer integrante pode propor ideias e apresentar argumentos.
+2. A equipe discute alternativas, impactos, custos, riscos e benefícios.
+3. A votação registra preferência e ajuda a identificar consenso.
+4. O chefe da área recomenda a solução técnica ou visual de sua especialidade.
+5. Luca toma ou ratifica a decisão final quando houver impacto estratégico, conflito entre áreas, alteração de escopo, prioridade, prazo, arquitetura transversal ou compromisso externo.
+6. Decisões operacionais dentro de uma área podem ser tomadas pela liderança responsável, desde que respeitem o escopo, os padrões e as decisões gerais já aprovadas.
+7. Questões de segurança, privacidade, orçamento, autorização institucional ou exigências acadêmicas devem respeitar os responsáveis legais/institucionais e o orientador; a hierarquia interna não substitui essas autorizações.
+
+A autoridade de Luca não deve ser entendida como poder para ignorar evidências técnicas. Decisões devem registrar justificativa, alternativas consideradas e responsáveis pela execução. Quando a decisão afetar diretamente uma especialidade, a liderança daquela área deve ser ouvida e seus riscos documentados.
+
+## 2.2 Mapa inicial de competências informado pela coordenação
+
+O quadro abaixo registra conhecimentos declarados pelo coordenador para apoiar distribuição de tarefas, mentoria e revisão. É um inventário inicial de autodeclaração, não uma certificação nem uma avaliação independente de proficiência. A equipe deve validar níveis, experiência prática e interesse de cada integrante antes de atribuir tarefas críticas.
+
+| Integrante | Conhecimentos informados |
+|---|---|
+| Luca | React, JavaScript, Java, C#, C++, Python, SQL, hospedagem, aplicações, web, executáveis, CSS, HTML, Three.js, bibliotecas, documentação, GitHub/Git, 3D, animação, desenho, apresentação técnica, Docker, banco de dados em geral, backend, frontend, API e IA em nível avançado geral |
+| Higor | Python, Lua, backend JavaScript, frontend, C++, hardware, SQL, programação orientada a objetos, apresentação técnica, API e IA em nível médio |
+| Arthur | Design UI/UX, frontend, backend, CSS, hardware, SQL, animação 3D, API e IA em nível médio geral |
+| Bianca | Banco de dados, backend em nível introdutório/superficial, frontend, SQL, C++ básico, apresentação, schema de banco de dados e IA em nível médio |
+| Fred | Administração, marketing, backend, Python, frontend, design de projetos, C++ em nível básico-alto, SQL, API básica e IA aplicada a design em nível médio |
+
+### Aplicação do mapa de competências
+
+- Usar o mapa para distribuir tarefas e formar duplas, não para limitar a atuação de ninguém.
+- Tarefas críticas devem considerar experiência demonstrada, testes, revisão e disponibilidade, não apenas a lista de tecnologias.
+- Luca pode atuar como mentor e integrador entre áreas; deve delegar entregas para evitar concentração de conhecimento e gargalos.
+- Bianca pode colaborar em banco de dados; Luca lidera essa frente e Higor coordena as dependências do backend.
+- Atualizar o mapa quando os integrantes demonstrarem novas competências ou desejarem aprofundar uma área.
+
+## 4. Responsabilidades e entregáveis por integrante
 
 ### 3.1 Luca — Chefe do projeto e coordenação geral; banco de dados, apoio ao backend, revisão/validação, documentação e pesquisa
 
@@ -162,7 +206,7 @@ Arthur é o chefe de Design: coordena a produção visual, organiza propostas e 
 - A participação em Banco de Dados não altera a liderança de Luca sobre essa frente nem a responsabilidade de Higor por coordenar as dependências do backend.
 - Não aprovar sozinha PRs de sua própria autoria.
 
-## 4. Matriz de responsabilidades
+## 5. Matriz de responsabilidades
 
 | Área | Liderança/responsável | Colaboração |
 |---|---|---|
@@ -177,7 +221,7 @@ Arthur é o chefe de Design: coordena a produção visual, organiza propostas e 
 | Segurança e privacidade | Higor na implementação; Luca na governança | Toda a equipe |
 | Conteúdo editorial | Fred na pesquisa/documentação | Luca valida escopo; Arthur apresentação |
 
-## 5. Matriz de decisão
+## 6. Matriz de decisão
 
 | Decisão | Propõe/lidera | Consulta obrigatória |
 |---|---|---|
@@ -193,7 +237,7 @@ Arthur é o chefe de Design: coordena a produção visual, organiza propostas e 
 
 Decisões que afetem privacidade, dados pessoais, segurança, orçamento, autorização institucional ou escopo formal do TCC devem ser escaladas ao orientador ou responsável competente.
 
-## 6. Permissões recomendadas no GitHub
+## 7. Permissões recomendadas no GitHub
 
 As permissões abaixo são uma proposta de configuração, não uma descrição de acessos já concedidos.
 
@@ -214,7 +258,7 @@ As permissões abaixo são uma proposta de configuração, não uma descrição 
 - Se o plano/organização não permitir restrições por branch para cada pessoa, usar equipes, CODEOWNERS e revisão obrigatória, sem prometer isolamento técnico que o GitHub não oferece.
 - O owner da organização/repositório mantém a administração e configura os acessos reais.
 
-## 7. Branches e fluxo de trabalho
+## 8. Branches e fluxo de trabalho
 
 Estrutura planejada:
 - main: publicação estável.
@@ -240,7 +284,7 @@ Recomenda-se criar branches curtas por tarefa a partir da frente correspondente,
 9. Integrar em desenvolvimento após aprovação e CI verde.
 10. Validar a integração e promover para main por PR/release aprovado.
 
-## 8. Padrão de Issues e Pull Requests
+## 9. Padrão de Issues e Pull Requests
 
 Toda Issue deve registrar:
 - problema/contexto e resultado esperado;
@@ -257,7 +301,7 @@ Todo Pull Request deve registrar:
 - alterações de documentação, API ou banco;
 - riscos, migrações e impactos de compatibilidade.
 
-## 9. Comunicação e acompanhamento
+## 10. Comunicação e acompanhamento
 
 - Issues e Projects são a fonte oficial do trabalho; chat não deve ser a única fonte de requisitos.
 - Cada integrante informa entregas, próximo passo e bloqueios na periodicidade combinada.
@@ -265,7 +309,7 @@ Todo Pull Request deve registrar:
 - Confirmar disponibilidade antes de atribuir tarefas e renegociar prazos quando necessário.
 - Revisar a distribuição de carga entre as lideranças e os integrantes de execução, evitando concentração excessiva em Luca, Arthur ou Higor.
 
-## 10. Qualidade, segurança e privacidade
+## 11. Qualidade, segurança e privacidade
 
 - Usar dados fictícios ou expressamente autorizados; não usar dados escolares privados no protótipo.
 - Não commitar senhas, tokens, chaves ou arquivos de ambiente com segredos.
@@ -276,8 +320,8 @@ Todo Pull Request deve registrar:
 - Meta de acessibilidade: WCAG 2.2 AA, dentro do escopo e capacidade do projeto.
 - Não afirmar vínculo oficial, parceria ou integração institucional sem autorização verificável.
 
-## 11. Ratificação e revisão
+## 12. Ratificação e revisão
 
 Antes de considerar esta governança ratificada, cada integrante deve confirmar sua função, disponibilidade, entregáveis e acessos necessários. A equipe deve revisar a distribuição após o primeiro ciclo de trabalho e ajustar responsabilidades se houver sobrecarga ou mudança de disponibilidade.
 
-**Estado atual:** estrutura hierárquica consolidada conforme orientação do responsável pelo projeto: Luca na liderança geral; Arthur como chefe de Design e Higor como chefe de Backend/API; Bianca e Fred no nível de execução e apoio, com colaboração cruzada conforme as tarefas. Luca lidera o banco de dados, Bianca colabora tecnicamente nessa frente e Higor coordena as dependências do backend em relação ao banco. As permissões efetivas ainda precisam ser configuradas no GitHub; a concordância dos integrantes ainda precisa ser registrada.
+**Estado atual:** modelo de liderança estratégica central, liderança técnica distribuída e deliberação colaborativa registrado conforme orientação do responsável pelo projeto. Estrutura hierárquica consolidada: Luca na liderança geral; Arthur como chefe de Design e Higor como chefe de Backend/API; Bianca e Fred no nível de execução e apoio, com colaboração cruzada conforme as tarefas. Luca lidera o banco de dados, Bianca colabora tecnicamente nessa frente e Higor coordena as dependências do backend em relação ao banco. As permissões efetivas ainda precisam ser configuradas no GitHub; a concordância dos integrantes ainda precisa ser registrada.
