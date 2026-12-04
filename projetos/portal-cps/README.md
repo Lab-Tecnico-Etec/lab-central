@@ -122,6 +122,10 @@ portal-cps/
 - Nenhuma informação privada do NSA é exposta.
 - Build e testes são reproduzíveis.
 
+## Governança da equipe
+
+A composição inicial, responsabilidades, matriz de decisão, proposta de permissões, fluxo de Issues/Pull Requests e critérios de qualidade estão documentados em [Governança da equipe — Portal CPS](./governanca/equipe-e-permissoes.md).
+
 ## Pendências para criação do repositório
 
 - Criar `Lab-Tecnico-Etec/Portal-CPS` (ou nome aprovado pela equipe).
