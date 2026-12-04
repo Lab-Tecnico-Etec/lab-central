@@ -31,7 +31,7 @@ A proposta é conceber e desenvolver, dentro do escopo acadêmico viável, uma s
 
 [Consultar arquitetura técnica e diagramas](projetos/tcc-etec/arquitetura/README.md) · [Blueprint técnico do Portal CPS](projetos/portal-cps/README.md).
 
-**Protótipo NSA existente:** [Lvc4br/NSA-teste](https://github.com/Lvc4br/NSA-teste). O Portal CPS já possui blueprint técnico nesta central; o repositório próprio de código ainda precisa ser criado.
+**Protótipo NSA existente:** [Lvc4br/NSA-teste](https://github.com/Lvc4br/NSA-teste). O Portal CPS possui blueprint técnico nesta central e repositório próprio de código em preparação do MVP: [Lab-Tecnico-Etec/Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web). O novo NSA 2.0 permanece documentado como produto separado; seu repositório de implementação deve ser tratado separadamente do protótipo existente.
 
 **Situação:** tema definido pela equipe como proposta de TCC; aprovação formal, orientação, calendário e escopo final dependem da ETEC e do orientador.
 
