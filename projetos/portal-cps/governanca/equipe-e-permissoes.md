@@ -356,3 +356,20 @@ Todo Pull Request deve registrar:
 Antes de considerar esta governança ratificada, cada integrante deve confirmar sua função, disponibilidade, entregáveis e acessos necessários. A equipe deve revisar a distribuição após o primeiro ciclo de trabalho e ajustar responsabilidades se houver sobrecarga ou mudança de disponibilidade.
 
 **Estado atual:** modelo de liderança estratégica central, liderança técnica distribuída e deliberação colaborativa registrado conforme orientação do responsável pelo projeto. Estrutura hierárquica consolidada: Luca na liderança geral; Arthur como chefe de Design e Higor como chefe de Backend/API; Bianca e Fred no nível de execução e apoio, com colaboração cruzada conforme as tarefas. Luca lidera o banco de dados, Bianca colabora tecnicamente nessa frente e Higor coordena as dependências do backend em relação ao banco. As permissões efetivas ainda precisam ser configuradas no GitHub; a concordância dos integrantes ainda precisa ser registrada.
+
+
+---
+
+## 13. Atualização da composição da equipe — referência vigente
+
+A matriz central vigente está em [equipe/matriz-de-responsabilidades.md](../../../equipe/matriz-de-responsabilidades.md). Em caso de divergência, a matriz central prevalece até que esta governança seja revisada integralmente.
+
+- **Luca:** direção geral e liderança estratégica; arquitetura transversal, integração, mentoria e decisões estratégicas; atuação multidisciplinar em web, desktop, mobile, frontend, backend, banco de dados, APIs, infraestrutura, documentação, Git, 3D, animação, apresentações técnicas e IA avançada.
+- **Higor:** chefe de Backend; Python, Lua, JavaScript backend, C++, hardware, SQL, POO, APIs e IA; coordena as dependências do backend em relação ao banco.
+- **Arthur:** chefe de Design; UI/UX, identidade visual, frontend, CSS, backend, hardware, SQL, 3D e animação.
+- **Bianca:** desenvolvimento multidisciplinar; banco de dados, schema, SQL, frontend, backend básico e C++ básico; colabora em apresentações e validação técnica.
+- **Fred:** pesquisa e apoio multidisciplinar; administração, marketing, Python, backend, frontend, design de projetos, C++, SQL, API básica, documentação, apresentações e design com IA.
+
+A atuação é transversal: os responsáveis de área coordenam padrões e revisão, mas não detêm exclusividade de execução. Luca responde pela coordenação e integração geral; Higor lidera backend e APIs; Arthur lidera design; Bianca contribui especialmente com desenvolvimento e dados; Fred concentra pesquisa e documentação. As competências são informações fornecidas pela coordenação e devem ser tratadas como mapa inicial, não como certificação ou avaliação independente de proficiência.
+
+Esta atualização não altera automaticamente permissões técnicas no GitHub, não autoriza acesso a dados pessoais ou sistemas institucionais e não substitui a confirmação dos integrantes, orientação docente ou aprovações institucionais aplicáveis.
