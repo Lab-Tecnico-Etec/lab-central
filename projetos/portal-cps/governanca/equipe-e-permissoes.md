@@ -9,15 +9,29 @@
 
 Este documento define responsabilidades, decisões, revisão e permissões recomendadas para a equipe inicial do Portal CPS. Ele organiza o trabalho acadêmico e não concede permissões automaticamente no GitHub. Também não representa aprovação da ETEC, parceria ou autorização institucional do Centro Paula Souza.
 
-## 2. Composição inicial consolidada
+## 2. Estrutura hierárquica e composição da equipe
 
-| Integrante | Responsabilidades | Papel principal |
+A equipe adota uma estrutura hierárquica com três níveis de responsabilidade. Luca é o responsável geral e líder do projeto. Higor e Arthur respondem diretamente à coordenação e lideram suas respectivas áreas. Bianca e Fred atuam no nível de execução e apoio, recebendo orientação conforme a frente de trabalho.
+
+```text
+Luca — Coordenação geral / responsável pelo projeto
+├── Higor — Liderança técnica: Backend e API
+│   └── Bianca — Desenvolvimento backend (em conjunto com Higor)
+├── Arthur — Liderança de produto/interface: UI/UX, identidade visual e Frontend
+│   ├── Bianca — Desenvolvimento frontend (em conjunto com Arthur)
+│   └── Fred — Apoio em pesquisa de usuários e usabilidade
+└── Fred — Documentação e pesquisa (alinhamento direto com Luca)
+```
+
+Bianca e Fred podem colaborar com mais de uma liderança. A orientação funcional depende da tarefa: Bianca segue os padrões de Arthur no frontend e de Higor no backend; Fred alinha documentação e pesquisa com Luca e apoia Arthur em UI/UX. Essa colaboração cruzada não altera a hierarquia geral nem cria subordinação exclusiva a uma única pessoa.
+
+| Integrante | Responsabilidades | Papel hierárquico |
 |---|---|---|
-| Luca | Coordenação geral; banco de dados; revisão e validação; documentação e pesquisa | Coordenação, arquitetura de dados, integração, qualidade e documentação de gestão/técnica |
-| Arthur | UI/UX; identidade visual; frontend | Liderança de design e implementação frontend |
-| Higor | Backend; API | Liderança de backend, serviços e contratos de API |
-| Fred | Documentação e pesquisa; apoio em UI/UX e identidade visual | Liderança de documentação/pesquisa e apoio à experiência do usuário |
-| Bianca | Frontend; backend | Desenvolvimento full-stack e colaboração nas duas frentes |
+| Luca | Coordenação geral; banco de dados; revisão e validação; documentação e pesquisa | Líder geral e responsável pelo projeto |
+| Higor | Backend; API | Liderança técnica, subordinada à coordenação geral |
+| Arthur | UI/UX; identidade visual; frontend | Liderança de produto/interface, subordinada à coordenação geral |
+| Bianca | Frontend; backend | Desenvolvimento, sob orientação técnica de Arthur ou Higor conforme a tarefa |
+| Fred | Documentação e pesquisa; apoio em UI/UX | Pesquisa/documentação, alinhamento com Luca e apoio a Arthur em UX |
 
 ### Como resolver as responsabilidades compartilhadas
 
@@ -31,7 +45,7 @@ Este documento define responsabilidades, decisões, revisão e permissões recom
 
 ## 3. Responsabilidades e entregáveis por integrante
 
-### 3.1 Luca — Coordenação, banco de dados, revisão/validação, documentação e pesquisa
+### 3.1 Luca — Chefe do projeto e coordenação geral; banco de dados, revisão/validação, documentação e pesquisa
 
 **Responsabilidades**
 - Definir e acompanhar escopo, prioridades, roadmap, dependências e riscos.
@@ -54,7 +68,7 @@ Este documento define responsabilidades, decisões, revisão e permissões recom
 - Não criar banco de dados apenas por conveniência: primeiro avaliar conteúdo versionado ou CMS.
 - Não aprovar sozinho uma alteração de sua própria autoria.
 
-### 3.2 Arthur — UI/UX, identidade visual e liderança frontend
+### 3.2 Arthur — Liderança de UI/UX, identidade visual e frontend
 
 **Responsabilidades**
 - Definir fluxos, arquitetura da informação em conjunto com Fred, wireframes e protótipos.
@@ -75,7 +89,7 @@ Este documento define responsabilidades, decisões, revisão e permissões recom
 - Verificar direitos de imagens, logotipos e materiais de terceiros.
 - Alinhar mudanças de interface que alterem escopo ou contratos com os responsáveis.
 
-### 3.3 Higor — Liderança backend e API
+### 3.3 Higor — Liderança técnica de backend e API
 
 **Responsabilidades**
 - Avaliar a necessidade real de backend próprio e propor a solução adequada ao MVP.
@@ -98,7 +112,7 @@ Este documento define responsabilidades, decisões, revisão e permissões recom
 - Não armazenar dados pessoais reais de estudantes no protótipo.
 - Nunca commitar segredos ou credenciais.
 
-### 3.4 Fred — Liderança de documentação e pesquisa; apoio em UI/UX
+### 3.4 Fred — Documentação e pesquisa; apoio em UI/UX
 
 **Responsabilidades**
 - Liderar levantamento de requisitos, pesquisa de referências e análise de soluções.
@@ -121,7 +135,7 @@ Este documento define responsabilidades, decisões, revisão e permissões recom
 - Informações institucionais devem ter fonte verificável e data de consulta.
 - Mudanças técnicas devem ser validadas pelo responsável da área correspondente.
 
-### 3.5 Bianca — Desenvolvimento frontend e backend (full-stack)
+### 3.5 Bianca — Desenvolvimento frontend e backend (full-stack), sob orientação das lideranças de área
 
 **Responsabilidades**
 - Implementar funcionalidades frontend em colaboração com Arthur e seguindo o sistema visual acordado.
@@ -179,11 +193,11 @@ As permissões abaixo são uma proposta de configuração, não uma descrição 
 
 | Integrante | Acesso recomendado | Escopo de atuação |
 |---|---|---|
-| Luca | Write; Maintain/Admin somente se necessário e autorizado pelo owner | Coordenação, banco de dados, documentação, integração e revisão |
-| Arthur | Write | Frontend, UI/UX, identidade visual e documentação de design |
-| Higor | Write | Backend, API e documentação técnica dessas áreas |
-| Fred | Write | Documentação, pesquisa, conteúdo e apoio UI/UX |
-| Bianca | Write | Implementações frontend e backend atribuídas |
+| Luca | Maintain; Admin somente se necessário e autorizado pelo owner | Liderança geral, coordenação, banco de dados, documentação, integração e validação |
+| Arthur | Write | Liderança de frontend, UI/UX e identidade visual |
+| Higor | Write | Liderança de backend e API |
+| Bianca | Write | Implementações frontend e backend atribuídas pelas lideranças |
+| Fred | Write ou Triage, conforme necessidade de edição | Documentação, pesquisa, conteúdo e apoio UI/UX |
 
 **Princípios de permissão**
 - Usar menor privilégio necessário; não conceder Admin a todos.
@@ -243,7 +257,7 @@ Todo Pull Request deve registrar:
 - Cada integrante informa entregas, próximo passo e bloqueios na periodicidade combinada.
 - Registrar decisões técnicas e mudanças de escopo.
 - Confirmar disponibilidade antes de atribuir tarefas e renegociar prazos quando necessário.
-- Revisar a distribuição de carga para evitar concentração de tarefas em Luca, Arthur ou Higor.
+- Revisar a distribuição de carga entre as lideranças e os integrantes de execução, evitando concentração excessiva em Luca, Arthur ou Higor.
 
 ## 10. Qualidade, segurança e privacidade
 
@@ -260,4 +274,4 @@ Todo Pull Request deve registrar:
 
 Antes de considerar esta governança ratificada, cada integrante deve confirmar sua função, disponibilidade, entregáveis e acessos necessários. A equipe deve revisar a distribuição após o primeiro ciclo de trabalho e ajustar responsabilidades se houver sobrecarga ou mudança de disponibilidade.
 
-**Estado atual:** composição consolidada conforme as funções informadas pelo coordenador. As permissões efetivas ainda precisam ser configuradas no GitHub; a concordância dos integrantes ainda precisa ser registrada.
+**Estado atual:** estrutura hierárquica consolidada conforme orientação do responsável pelo projeto: Luca na liderança geral; Higor e Arthur como lideranças de área; Bianca e Fred no nível de execução e apoio, com colaboração cruzada conforme as tarefas. As permissões efetivas ainda precisam ser configuradas no GitHub; a concordância dos integrantes ainda precisa ser registrada.
