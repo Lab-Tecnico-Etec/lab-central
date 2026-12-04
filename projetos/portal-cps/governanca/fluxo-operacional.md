@@ -224,4 +224,4 @@ Os marcos são uma sequência sugerida, não prazos prometidos. Estimar datas so
 
 Revisar o fluxo após o primeiro ciclo real de desenvolvimento. A equipe pode simplificar etapas que não agreguem valor e reforçar controles onde surgirem falhas. Alterações de governança devem ser registradas com versão, justificativa, responsável e data.
 
-**Próxima ação:** validar este fluxo com Arthur, Higor, Bianca, Fred e o orientador; iniciar a Issue de direção visual e converter os primeiros itens P0 do MVP em Issues pequenas e testáveis.
+**Próxima ação:** validar este fluxo com Arthur, Higor, Bianca, Fred e o orientador; acompanhar a Issue #1 e o PR #2 da frente de Design e converter os primeiros itens P0 do MVP em Issues pequenas e testáveis.
