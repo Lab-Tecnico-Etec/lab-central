@@ -124,7 +124,7 @@ portal-cps/
 
 ## Governança da equipe
 
-A composição inicial, responsabilidades, matriz de decisão e proposta de permissões estão documentadas em [Governança da equipe — Portal CPS](./governanca/equipe-e-permissoes.md). O processo de planejamento, execução, revisão, aceite e acompanhamento está em [Fluxo operacional e gestão de entregas](./governanca/fluxo-operacional.md).
+A composição inicial, responsabilidades, matriz de decisão e proposta de permissões estão documentadas em [Governança da equipe — Portal CPS](./governanca/equipe-e-permissoes.md). O processo de planejamento, execução, revisão, aceite e acompanhamento está em [Fluxo operacional e gestão de entregas](./governanca/fluxo-operacional.md). As instruções práticas para os integrantes estão no [Manual de uso da equipe](./governanca/manual-de-uso.md).
 
 ## Pendências para criação do repositório
 
