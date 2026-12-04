@@ -1,6 +1,6 @@
 # Manual de uso da equipe — Portal CPS
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Público:** integrantes da equipe Portal CPS  
 **Objetivo:** explicar de forma prática como a equipe organiza tarefas, trabalha no GitHub, colabora no design e entrega funcionalidades.
 
@@ -23,7 +23,8 @@ Funcionalidades maiores, como ranking, Memorial, oportunidades reais, integraç�
 | Local | Para que serve |
 |---|---|
 | Repositório `lab-central` | Governança, planejamento, decisões e documentação do projeto |
-| Repositório `Portal-CPS-Web` | Código-fonte, interface, componentes, protótipos implementados, testes e documentação técnica da aplicação |
+| Repositório [`Portal-CPS-Web`](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web) | Código-fonte, interface, componentes, protótipos implementados, testes e documentação técnica da aplicação |
+| [Brief de Design para Arthur](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/blob/main/docs/design/brief-design-arthur.md) | Objetivo, entregáveis e critérios de aceite para a primeira proposta visual |
 | GitHub Issues | Registrar tarefas, bugs, dúvidas e propostas |
 | GitHub Pull Requests (PRs) | Apresentar alterações para revisão antes de integrar |
 | GitHub Projects (se habilitado) | Visualizar o andamento do trabalho |
@@ -41,14 +42,14 @@ Todos podem sugerir melhorias e questionar decisões com argumentos. A votação
 
 ## 4. Como começar
 
-1. Entre na organização e confirme que consegue acessar os repositórios necessários.
-2. Leia este manual e a [governança da equipe](./equipe-e-permissoes.md).
-3. Leia o [fluxo operacional](./fluxo-operacional.md) para entender o ciclo de tarefas.
+1. Acesse a organização e confirme que consegue visualizar o repositório [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web).
+2. Leia este manual e a [governança da equipe](https://github.com/Lab-Tecnico-Etec/lab-central/blob/main/projetos/portal-cps/governanca/equipe-e-permissoes.md).
+3. Leia o [fluxo operacional](https://github.com/Lab-Tecnico-Etec/lab-central/blob/main/projetos/portal-cps/governanca/fluxo-operacional.md) para entender o ciclo de tarefas.
 4. Confirme com Luca e a liderança da sua área quais tarefas estão prontas.
-5. Configure Git, Node.js e o editor indicado no README do repositório de implementação quando ele estiver disponível.
+5. Configure Git, Node.js e o editor conforme o README do repositório [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web).
 6. Não faça alterações diretamente na branch `main`.
 
-Se não conseguir acessar um repositório, abrir Issue ou executar o projeto, avise a coordenação com a mensagem de erro e o que já tentou. Não compartilhe senhas, tokens ou chaves.
+Se não conseguir acessar o repositório, abrir Issue ou executar o projeto, avise a coordenação com a mensagem de erro e o que já tentou. Não compartilhe senhas, tokens ou chaves.
 
 ## 5. Como escolher e pegar uma tarefa
 
@@ -68,16 +69,16 @@ Prioridades:
 
 ## 6. Como trabalhar com Git e GitHub
 
-O fluxo padrão é:
+O repositório possui as branches `main` e `desenvolvimento`. O fluxo padrão é:
 
-1. Atualize sua cópia local da branch de integração indicada pela equipe.
+1. Atualize sua cópia local da branch `desenvolvimento`.
 2. Crie uma branch curta para a tarefa.
 3. Faça alterações pequenas e relacionadas à Issue.
-4. Execute lint, testes e build aplicáveis.
+4. Execute lint, testes e build aplicáveis (as verificações serão ativadas junto da fundação técnica).
 5. Envie a branch ao GitHub.
-6. Abra um Pull Request e vincule a Issue.
+6. Abra um Pull Request direcionado a `desenvolvimento` e vincule a Issue.
 7. Aguarde revisão, responda aos comentários e corrija o necessário.
-8. Depois da aprovação e CI verde, a alteração poderá ser integrada por quem tiver permissão.
+8. Depois da aprovação e das verificações aplicáveis, a alteração poderá ser integrada.
 
 Exemplos de nomes de branch:
 
@@ -86,17 +87,17 @@ Exemplos de nomes de branch:
 - `fix/mobile-menu`
 - `docs/design-guidelines`
 
-Exemplo de comandos (ajustar o nome da branch e do repositório às instruções atuais):
+Exemplo de comandos:
 
 ```bash
-git clone <URL-DO-REPOSITORIO>
-cd <PASTA-DO-REPOSITORIO>
+git clone https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web.git
+cd Portal-CPS-Web
 git checkout desenvolvimento
-git pull
+git pull origin desenvolvimento
 git checkout -b feat/nome-da-tarefa
 # faça as alterações
 git status
-git add .
+git add <arquivos>
 git commit -m "feat: descreve a alteração"
 git push -u origin feat/nome-da-tarefa
 ```
@@ -105,7 +106,7 @@ Não use `git add .` sem conferir `git status`; nunca envie arquivos `.env`, tok
 
 ## 7. Como Arthur e a equipe devem trabalhar no Design
 
-Arthur coordena a direção visual e organiza as propostas de design. O trabalho de design deve ser compartilhável e revisável.
+Arthur coordena a direção visual e organiza as propostas de design. O trabalho de design deve ser compartilhável e revisável. O [brief de Design](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/blob/main/docs/design/brief-design-arthur.md) contém o escopo e os critérios iniciais.
 
 Para cada tela ou componente:
 1. Identificar o público e o objetivo da tela.
