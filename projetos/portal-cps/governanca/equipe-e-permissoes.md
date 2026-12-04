@@ -2,7 +2,7 @@
 
 **Projeto:** Portal CPS Web  
 **Organização:** Lab-Tecnico-Etec  
-**Versão:** 1.6  
+**Versão:** 1.7  
 **Estado:** Proposta operacional inicial — depende da confirmação dos integrantes e da configuração efetiva das permissões.
 
 ## 1. Objetivo e limites
@@ -87,7 +87,38 @@ O quadro abaixo registra conhecimentos declarados pelo coordenador para apoiar d
 - Bianca pode colaborar em banco de dados; Luca lidera essa frente e Higor coordena as dependências do backend.
 - Atualizar o mapa quando os integrantes demonstrarem novas competências ou desejarem aprofundar uma área.
 
-## 4. Responsabilidades e entregáveis por integrante
+### 2.3 Critérios para avaliar proficiência por competência
+
+Os conhecimentos listados na seção 2.2 são autodeclarados. Para evitar transformar uma lista de tecnologias em uma classificação imprecisa, a proficiência deve ser avaliada **separadamente para cada competência**, com base em evidências práticas. Os níveis abaixo são uma régua comum para futuras avaliações; nenhum nível individual é atribuído automaticamente por este documento.
+
+| Nível | Descrição operacional | Evidências recomendadas |
+|---|---|---|
+| **1 — Fundamental** | Reconhece conceitos e consegue explicar o propósito da tecnologia, mas ainda precisa de orientação frequente para executar tarefas. | Exercício guiado, explicação de conceitos e pequenas alterações acompanhadas. |
+| **2 — Básico aplicado** | Realiza tarefas simples e delimitadas com documentação e revisão. | Pequena funcionalidade, consulta, componente ou script funcional, com revisão. |
+| **3 — Intermediário** | Resolve tarefas comuns com autonomia, testa o resultado e identifica problemas recorrentes. | Entrega integrada, testes, tratamento de erros e justificativa das decisões. |
+| **4 — Avançado** | Projeta soluções, avalia alternativas e riscos, orienta outras pessoas e mantém a qualidade em cenários mais complexos. | Entrega complexa em produção ou ambiente equivalente, decisões técnicas documentadas, revisão/mentoria e manutenção demonstrável. |
+
+**Como aplicar**
+- Avaliar cada tecnologia ou competência individualmente; não atribuir um único nível geral à pessoa.
+- Registrar nível como **a validar** até existir evidência suficiente.
+- Considerar projetos, exercícios, Pull Requests, testes, documentação, demonstrações e capacidade de explicar decisões.
+- Diferenciar conhecimento teórico, prática recente e experiência de manutenção.
+- Permitir que o integrante conteste ou complemente a avaliação com novas evidências.
+- Reavaliar quando houver novas entregas ou mudança relevante de experiência.
+- Não usar os níveis isoladamente para distribuir autoridade, excluir alguém de uma área ou fazer comparações pessoais; eles servem para planejar tarefas, apoio e desenvolvimento.
+
+### 2.4 Desenvolvimento da equipe e compartilhamento de conhecimento
+
+A governança deve ampliar a capacidade coletiva, e não criar dependência permanente de uma única pessoa. A liderança geral e as chefias de área devem criar condições para que os demais integrantes aprendam, assumam responsabilidades progressivas e consigam manter as entregas.
+
+- Sempre que viável, tarefas importantes devem ter documentação suficiente e pelo menos uma segunda pessoa capaz de compreender sua manutenção.
+- Revisões de código e sessões curtas de compartilhamento devem explicar o motivo das decisões, não apenas apontar correções.
+- Integrantes podem solicitar acompanhamento ou propor atuação em outra área, desde que respeitados os critérios de segurança, revisão e qualidade.
+- A pessoa responsável pela área continua respondendo pelos padrões e pela integração, mas deve delegar tarefas compatíveis com a experiência demonstrada.
+- O coordenador deve acompanhar a distribuição de carga e evitar que a abrangência de sua atuação se transforme em gargalo.
+- O progresso deve ser reconhecido por entregas, evolução demonstrável, colaboração, documentação e capacidade de ajudar a equipe — não por competição individual ou quantidade bruta de commits.
+
+## 3. Responsabilidades e entregáveis por integrante
 
 ### 3.1 Luca — Chefe do projeto e coordenação geral; banco de dados, apoio ao backend, revisão/validação, documentação e pesquisa
 
