@@ -2,7 +2,7 @@
 
 **Projeto:** Portal CPS Web  
 **Organização:** Lab-Tecnico-Etec  
-**Versão:** 1.5  
+**Versão:** 1.6  
 **Estado:** Proposta operacional inicial — depende da confirmação dos integrantes e da configuração efetiva das permissões.
 
 ## 1. Objetivo e limites
