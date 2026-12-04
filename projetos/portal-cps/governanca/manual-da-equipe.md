@@ -28,6 +28,8 @@ Funcionalidades maiores, como ranking, Memorial, oportunidades reais, integraç�
 | GitHub Issues | Registrar tarefas, bugs, dúvidas e propostas |
 | GitHub Pull Requests (PRs) | Apresentar alterações para revisão antes de integrar |
 | GitHub Projects (se habilitado) | Visualizar o andamento do trabalho |
+| [Issue #1 — direção visual inicial](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/issues/1) | Tarefa principal da frente de Design; acompanhar entregáveis e dúvidas |
+| [PR #2 — brief inicial](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/pull/2) | Proposta inicial de design em revisão; não considerar integrada até o merge |
 | Chat da equipe | Conversas rápidas; decisões importantes devem ser registradas no GitHub |
 
 ## 3. Quem faz o quê
