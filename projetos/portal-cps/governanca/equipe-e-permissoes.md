@@ -128,11 +128,7 @@ As funções múltiplas foram atribuídas intencionalmente. Em UI/UX, Arthur é 
 
 ## 4. Responsabilidades compartilhadas e lacunas atuais
 
-A equipe inicial não possui uma pessoa exclusiva para cada especialidade. Portanto:
-
-| Área | Responsável inicial | Apoio / validação |
-|---|---|---|
-| Área | Responsável principal | Apoio / validação |
+A equipe inicial distribui várias especialidades entre os quatro integrantes. A matriz abaixo consolida a responsabilidade principal e o apoio:
 |---|---|---|
 | Coordenação e planejamento | Luca | Toda a equipe |
 | UI/UX e identidade visual | Arthur | Fred em pesquisa/usabilidade; Luca em escopo |
