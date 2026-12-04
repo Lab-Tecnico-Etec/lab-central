@@ -1,6 +1,6 @@
 # Portal CPS — blueprint técnico
 
-> Documento de arquitetura para o futuro repositório de implementação. O repositório próprio ainda não foi criado; este blueprint não é uma aplicação executável.
+> Documento de arquitetura e escopo do repositório de implementação [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web). O repositório foi criado e está público; sua implementação ainda está em preparação. Este blueprint não é uma aplicação executável.
 
 ## Propósito
 
@@ -10,9 +10,9 @@ Portal público complementar ao NSA 2.0. Seu foco é descoberta, comunicação, 
 
 **MVP acadêmico**
 1. Home pública responsiva.
-2. Página institucional de apresentação do conceito.
+2. Página de apresentação do conceito.
 3. Vitrine Showcase com projetos demonstrativos.
-4. Página de detalhe do projeto, com autoria e créditos autorizados.
+4. Página de detalhe do projeto, com autoria e créditos fictícios ou autorizados.
 5. Fluxo editorial simples com rascunho, revisão e publicação (pode começar com conteúdo versionado em arquivos).
 
 **Fora do MVP:** diretório institucional real, processos seletivos oficiais, autenticação CPS, integração com sistemas oficiais, oportunidades reais, ranking, Memorial, CMS multiusuário e parcerias empresariais.
@@ -20,24 +20,25 @@ Portal público complementar ao NSA 2.0. Seu foco é descoberta, comunicação, 
 ## Arquitetura proposta
 
 - Next.js + JavaScript.
-- CSS / design tokens compartilhados em documentação; não acoplar o Portal ao código privado do NSA.
-- Conteúdo inicial versionado (MD/JSON) ou CMS existente, a decidir após levantamento.
-- Publicação estática/ISR conforme necessidades de conteúdo e hosting.
+- CSS / design tokens documentados; não acoplar o Portal ao código privado do NSA.
+- Conteúdo inicial versionado (MD/JSON); avaliar CMS somente quando houver necessidade concreta.
+- Publicação estática/ISR conforme necessidades de conteúdo e hospedagem.
 - API pública própria/BFF somente quando houver necessidade demonstrada.
 - Sem acesso direto ao PostgreSQL do NSA.
 
 ```mermaid
 flowchart TB
   visitor[Visitante] --> next[Next.js Portal CPS]
-  next --> pages[Home / Descubra / Showcase]
+  next --> pages[Home / Showcase]
   pages --> content[Camada de conteúdo]
-  content --> cms[CMS ou arquivos versionados]
-  content --> publicapi[API pública allowlisted]
+  content --> files[Arquivos versionados]
+  content --> cms[CMS futuro, se necessário]
+  content --> publicapi[API pública allowlisted, se necessária]
   publicapi --> projection[Projeção pública aprovada]
   projection -. futuro, contrato formal .-> nsa[NSA API]
 ```
 
-## Rotas candidatas
+## Rotas do MVP
 
 | Rota | Conteúdo | Prioridade |
 |---|---|---|
@@ -99,36 +100,46 @@ Toda publicação deve ter autor identificado, revisão, autorização/consentim
 ## Organização inicial sugerida
 
 ```text
-portal-cps/
-  app/
-  components/
-  features/
-    showcase/
-    discovery/
-  content/
-  lib/
-  public/
-  tests/
-  README.md
+app/
+components/
+features/
+  showcase/
+content/
+lib/
+public/
+tests/
+README.md
 ```
 
 ## Critérios de aceite do MVP
 
 - Páginas públicas abrem sem login.
-- Showcase lista e detalha projetos fictícios autorizados.
+- Showcase lista e detalha projetos fictícios ou autorizados.
 - Conteúdo em rascunho nunca aparece na área pública.
 - Autoria, créditos, alt text e licença aparecem corretamente.
 - Layout funciona em mobile e desktop.
 - Nenhuma informação privada do NSA é exposta.
 - Build e testes são reproduzíveis.
 
+## Repositório de implementação
+
+- Código: [Lab-Tecnico-Etec/Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web) — público.
+- Branch padrão observada: `main`.
+- Branch de integração criada: `desenvolvimento`.
+- README e brief de design inicial estão no repositório.
+- A existência de branches não significa que regras de proteção, CI ou permissões de equipe já estejam configuradas.
+
 ## Governança da equipe
 
-A composição inicial, responsabilidades, matriz de decisão e proposta de permissões estão documentadas em [Governança da equipe — Portal CPS](./governanca/equipe-e-permissoes.md). O processo de planejamento, execução, revisão, aceite e acompanhamento está em [Fluxo operacional e gestão de entregas](./governanca/fluxo-operacional.md). O guia prático para os integrantes está no [Manual de uso da equipe](./governanca/manual-da-equipe.md). As instruções práticas para os integrantes estão no [Manual de uso da equipe](./governanca/manual-de-uso.md).
+- [Governança da equipe e responsabilidades](./governanca/equipe-e-permissoes.md)
+- [Fluxo operacional e gestão de entregas](./governanca/fluxo-operacional.md)
+- [Manual de uso da equipe](./governanca/manual-da-equipe.md)
 
-## Pendências para criação do repositório
+## Pendências de configuração
 
-- Criar `Lab-Tecnico-Etec/Portal-CPS` (ou nome aprovado pela equipe).
-- Definir owner, permissões, branch protection e CODEOWNERS.
-- Escolher CMS ou conteúdo versionado.
-- Definir CI, hosting e domínio somente após avaliar custo e autorização.
+- Confirmar o username GitHub do Arthur e convidá-lo com permissão adequada.
+- Confirmar o acesso de Higor, Bianca e Fred conforme a participação aprovada.
+- Configurar proteção de `main` e regras de PR compatíveis com o plano da organização.
+- Criar CI com lint, testes e build após a fundação técnica.
+- Decidir CMS, hospedagem e domínio somente quando houver necessidade e autorização.
+- Validar a proposta com equipe e orientador.
