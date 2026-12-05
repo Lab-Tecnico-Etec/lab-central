@@ -1,0 +1,51 @@
+name: "Relatar problema"
+description: "Registrar um defeito reproduzível."
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: resumo
+    attributes:
+      label: Resumo do problema
+    validations:
+      required: true
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Como reproduzir
+      placeholder: "1. Acesse...\n2. Clique...\n3. Observe..."
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamento esperado
+    validations:
+      required: true
+  - type: textarea
+    id: atual
+    attributes:
+      label: Comportamento observado
+    validations:
+      required: true
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: Impacto
+      options:
+        - Bloqueador
+        - Alto
+        - Médio
+        - Baixo
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      placeholder: "Navegador, sistema, versão, branch ou commit"
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: Evidências
+      description: Inclua logs ou imagens sem expor senhas, tokens ou dados pessoais.
