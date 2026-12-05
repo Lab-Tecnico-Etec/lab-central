@@ -1,197 +1,78 @@
-# Manual de uso da equipe — Portal CPS
+# Manual rápido de uso — Portal CPS
 
-**Público:** integrantes da equipe Portal CPS  
-**Versão:** 1.0  
-**Objetivo:** orientar como acessar o projeto, organizar tarefas, colaborar no design e desenvolvimento e entregar mudanças com segurança.
+Este documento é um guia resumido. Para o procedimento completo, consulte o [Manual da equipe](./manual-da-equipe.md).
 
-> Este é um projeto acadêmico/prototípico independente. Não representa produto oficial, parceria ou autorização do Centro Paula Souza. Até que haja autorização, use apenas conteúdo demonstrativo, dados fictícios e identidade visual própria/provisória. Não publique dados pessoais, materiais internos, logotipos ou trabalhos de terceiros sem permissão.
+> O Portal CPS é um projeto acadêmico independente. Não representa produto oficial, parceria ou autorização do Centro Paula Souza. Use dados fictícios até obter as autorizações necessárias.
 
-## 1. Onde encontrar cada informação
+## Repositório e arquitetura
 
-| Recurso | Para que serve |
-|---|---|
-| Repositório central `Lab-Tecnico-Etec/lab-central` | Documentos de planejamento, arquitetura e governança |
-| Repositório de implementação `Portal-CPS-Web` | Código-fonte, componentes, páginas, testes e documentação técnica (a criar) |
-| GitHub Issues | Registrar tarefas, bugs, dúvidas e decisões necessárias |
-| GitHub Projects | Acompanhar o andamento do trabalho |
-| Pull Requests (PRs) | Revisar e integrar alterações no código |
-| Figma ou ferramenta acordada | Protótipos, fluxos, componentes e comentários de design |
-| Chat da equipe | Comunicação rápida; decisões importantes devem ser registradas no GitHub |
+- Código: https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web
+- Monorepo: frontend React + Vite + JavaScript + CSS; backend Python + FastAPI; SQLAlchemy + Alembic.
+- Branch principal estável: main.
+- Branch de integração: desenvolvimento.
+- Branches iniciais: team/arthur-design, team/higor-backend e team/luca-integration.
+- PR #5: https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/pull/5
+- Roadmap de funcionalidades completas: https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/issues/6
 
-Documentos de referência:
-- [Blueprint técnico](../README.md)
-- [Governança da equipe](./equipe-e-permissoes.md)
-- [Fluxo operacional](./fluxo-operacional.md)
+## Responsabilidades
 
-## 2. Quem faz o quê
+- Luca: coordenação geral, arquitetura transversal, integração e banco.
+- Arthur: UI/UX, design e revisão visual.
+- Higor: backend, APIs e regras de negócio.
+- Bianca: implementação multidisciplinar conforme atribuição.
+- Fred: pesquisa, requisitos e documentação.
 
-- **Luca — coordenação geral:** define prioridades e escopo, integra as áreas, acompanha o projeto e lidera Banco de Dados se houver necessidade comprovada.
-- **Arthur — chefe de Design:** coordena UI/UX, identidade visual, protótipos e decisões visuais; organiza as propostas e trabalha com Luca e a equipe.
-- **Higor — chefe de Backend/API:** coordena arquitetura backend, serviços, contratos e dependências do backend com o banco.
-- **Bianca — desenvolvimento multidisciplinar:** contribui em frontend, backend e tarefas de banco conforme atribuição e experiência demonstrada.
-- **Fred — pesquisa e documentação:** organiza requisitos, fontes, documentação e pesquisa; apoia Arthur em UX e conteúdo.
+## Instalação
 
-A votação serve para ouvir a equipe e comparar ideias. Decisões estratégicas, de escopo ou que afetem várias áreas são ratificadas por Luca após ouvir os responsáveis. Arthur e Higor têm autonomia operacional em suas áreas dentro do escopo aprovado.
+Requisitos: Git, Node.js 20+, Python 3.11+.
 
-## 3. Como começar
-
-1. Confirme com Luca que você está incluído na equipe e qual é sua frente de trabalho.
-2. Acesse o repositório de implementação quando ele for criado.
-3. Leia o README e este manual antes de alterar arquivos.
-4. Configure Git e GitHub na máquina.
-5. Clone o repositório e abra a pasta no editor.
-6. Consulte as Issues disponíveis e confirme a tarefa com a liderança da área.
-7. Não comece uma tarefa sem entender o resultado esperado e os critérios de aceite.
-
-### Comandos básicos
-
-Substitua o endereço abaixo pelo endereço real do repositório após sua criação:
+Frontend:
 
 ```bash
-git clone https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web.git
-cd Portal-CPS-Web
-git status
-git pull
+cd frontend
+npm install
+npm run dev
+npm run lint
+npm run build
 ```
 
-Se o repositório for criado como privado, o GitHub solicitará autenticação de uma conta autorizada.
+Backend (Windows PowerShell):
 
-## 4. Como escolher e iniciar uma tarefa
-
-1. Abra a aba **Issues** do repositório.
-2. Leia o título, descrição, critérios de aceite, responsável, prioridade e dependências.
-3. Se algo estiver ambíguo, pergunte antes de implementar e registre a resposta na Issue.
-4. Confirme com a liderança da área quem executará e quem revisará.
-5. Mova o cartão no Project para **Em andamento**, se o quadro estiver configurado.
-6. Crie uma branch curta para a tarefa.
-
-Exemplos:
-- `feat/home-hero`
-- `feat/showcase-card`
-- `fix/mobile-menu`
-- `design/showcase-layout`
-- `docs/contribution-guide`
-
-Não trabalhe diretamente em `main`.
-
-## 5. Como colaborar no design com Arthur
-
-Arthur coordena a frente de Design. Para colaborar:
-
-1. Consulte o briefing e os objetivos da página/componente na Issue.
-2. Antes de desenhar, identifique público, necessidade, conteúdo, ação principal e dispositivos prioritários.
-3. Crie alternativas quando houver decisões importantes; explique vantagens, limitações e referências.
-4. Registre no arquivo/Figma o nome da página, estado, versão e responsável.
-5. Use comentários para dúvidas e decisões; decisões finais relevantes devem ser resumidas na Issue.
-6. Peça revisão de Arthur e alinhamento de Luca quando a proposta alterar escopo, navegação ou direção geral do produto.
-7. Após aprovação, entregue especificações úteis ao frontend: dimensões flexíveis, espaçamentos, tipografia, cores/tokens, estados, responsividade, comportamento e assets autorizados.
-
-### Checklist de um design pronto para implementação
-
-- [ ] Objetivo e público da tela estão claros.
-- [ ] Hierarquia visual e ação principal estão definidas.
-- [ ] Estados normal, hover, foco, ativo, carregando, vazio e erro foram considerados quando aplicáveis.
-- [ ] Versões mobile e desktop foram avaliadas.
-- [ ] Contraste, teclado, foco visível e leitura foram considerados.
-- [ ] Textos e imagens são demonstrativos ou autorizados.
-- [ ] Ícones, fontes e imagens têm licença/uso permitido.
-- [ ] Componentes reutilizáveis e tokens foram identificados.
-- [ ] Arthur revisou a proposta; Luca foi consultado quando necessário.
-
-**Importante:** não copiar a marca oficial do CPS nem sugerir que o protótipo é um site institucional. Até autorização formal, criar identidade visual provisória e claramente independente.
-
-## 6. Como fazer uma alteração no código
-
-Exemplo de fluxo:
-
-```bash
-git switch desenvolvimento
-git pull
-git switch -c feat/nome-da-tarefa
-
-# faça as alterações e teste
-
-git status
-git add .
-git commit -m "feat: descreve a alteração"
-git push -u origin feat/nome-da-tarefa
+```powershell
+cd backend
+py -3 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+alembic upgrade head
+python -c "from app.database import SessionLocal; from app.seed import seed_demo_data; db=SessionLocal(); seed_demo_data(db); db.close()"
+uvicorn app.main:app --reload
 ```
 
-Depois:
-1. Abra um Pull Request no GitHub.
-2. Vincule a Issue correspondente.
-3. Explique o que mudou e por quê.
-4. Informe como testar e quais verificações executou.
-5. Anexe capturas de tela para mudanças visuais.
-6. Solicite revisão da liderança da área e de outra pessoa quando aplicável.
-7. Corrija os comentários antes do merge.
+Backend (Linux/macOS): use python3 -m venv .venv e source .venv/bin/activate, depois repita pip install, alembic upgrade head, seed e uvicorn.
 
-Os nomes das branches devem seguir a configuração real do repositório. Se a branch `desenvolvimento` ainda não existir, não a crie por conta própria sem alinhar com Luca.
+## Fluxo de trabalho
 
-## 7. Como revisar um Pull Request
+1. Leia a Issue e os critérios de aceite.
+2. Crie uma branch curta por tarefa a partir de desenvolvimento.
+3. Implemente e execute os testes aplicáveis.
+4. Abra PR para desenvolvimento, vinculando a Issue.
+5. Aguarde revisão e CI.
+6. Integre somente após aprovação.
 
-Ao revisar:
-- Verifique se a alteração corresponde à Issue.
-- Confira se os critérios de aceite foram atendidos.
-- Leia o código e procure regressões, duplicação, riscos e falta de testes.
-- Rode os testes aplicáveis ou confira as evidências.
-- Em interface, avalie responsividade, acessibilidade e consistência visual.
-- Em backend/API, confira validação, erros, segurança e compatibilidade dos contratos.
-- Em banco, confira integridade, migrations e impacto nos dados.
-- Registre comentários objetivos e sugestões acionáveis.
+Não faça push direto em main. Até a proteção do GitHub ser ativada, isso é uma regra de processo, não um bloqueio técnico.
 
-Não aprove o próprio PR. Não faça merge de PR com CI quebrada ou pendências críticas sem uma exceção explicitamente justificada e registrada.
+## Estado da implementação
 
-## 8. Como comunicar progresso
+A primeira fatia pública inclui Home, Showcase, detalhes, unidades, eventos, oportunidades, páginas informativas Conecta/Memorial, API de leitura, banco próprio e CI. Ainda faltam autenticação, RBAC, painel editorial, submissões, moderação, testes de interface, implantação e validação institucional. A Issue #6 acompanha o roadmap.
 
-Em cada atualização, informe:
-- **Concluído:** o que foi entregue.
-- **Próximo passo:** o que pretende fazer.
-- **Bloqueio:** o que impede continuar.
-- **Ajuda necessária:** quem precisa responder ou revisar.
+## Segurança e autorização
 
-Se uma tarefa ficar maior do que o previsto, avise a liderança e proponha dividir em Issues menores. Não esconda bloqueios nem altere o escopo silenciosamente.
+- Não comite segredos, tokens ou arquivos .env com credenciais.
+- Não use nomes, imagens, projetos ou dados reais sem autorização.
+- Não use marcas institucionais nem alegue integração oficial sem aprovação.
+- Não exponha rascunhos ou dados pessoais em endpoints públicos.
+- Memorial requer consentimento, curadoria, correção e retirada; não deve ranquear pessoas.
 
-## 9. Segurança e cuidado com arquivos
+## Ajuda
 
-Nunca:
-- Commite senhas, tokens, chaves privadas ou arquivos `.env` com segredos.
-- Coloque dados reais de alunos, professores ou funcionários sem autorização e base legítima.
-- Publique fotos, portfólios ou trabalhos sem autorização e licença verificadas.
-- Inclua documentos internos ou informações institucionais não públicas.
-- Faça push direto em `main`.
-- Altere configurações críticas ou dependências sem registrar o motivo.
-
-Use `.env.example` apenas com nomes de variáveis e valores fictícios, nunca com credenciais reais.
-
-## 10. Quando uma tarefa pode ser considerada concluída
-
-A tarefa só está concluída quando:
-- Critérios de aceite foram atendidos.
-- Código/design foi revisado.
-- Testes e verificações aplicáveis passaram.
-- Documentação foi atualizada.
-- PR foi integrado pelo fluxo acordado.
-- Evidências e limitações foram registradas na Issue.
-
-Uma tarefa integrada não significa que já está publicada para o público. Publicação depende de validação, autorização e decisão de release.
-
-## 11. Dúvidas e decisões
-
-- Dúvida de Design: procure Arthur.
-- Dúvida de Backend/API: procure Higor.
-- Dúvida de Banco de Dados: alinhe com Luca; Higor participa quando afetar backend.
-- Dúvida de requisitos, fontes e documentação: procure Fred.
-- Dúvida de prioridade, escopo, conflito entre áreas ou compromisso externo: procure Luca.
-- Risco de privacidade, autorização institucional ou direitos autorais: pause a publicação/atividade afetada e escale a questão.
-
-## 12. Checklist rápido antes de começar
-
-- [ ] Li a Issue e entendi o resultado esperado.
-- [ ] Sei quem é responsável e quem revisará.
-- [ ] Confirmei dependências e branch de destino.
-- [ ] Tenho acesso ao repositório e às ferramentas necessárias.
-- [ ] Sei como validar a entrega.
-- [ ] Não preciso usar dados ou materiais sem autorização.
-
-**Regra de ouro:** se não está claro o que precisa ser entregue, pergunte antes; se uma decisão muda o projeto, registre; se uma entrega não foi revisada e testada, ainda não está pronta.
+Dúvidas de design: Arthur. Backend/API: Higor. Banco e integração: Luca. Pesquisa/documentação: Fred. Escopo, prioridade ou conflito transversal: Luca.
