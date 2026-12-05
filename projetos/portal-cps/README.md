@@ -1,145 +1,83 @@
 # Portal CPS — blueprint técnico
 
-> Documento de arquitetura e escopo do repositório de implementação [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web). O repositório foi criado e está público; sua implementação ainda está em preparação. Este blueprint não é uma aplicação executável.
+> Documento de arquitetura e escopo do repositório [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web). Projeto acadêmico independente; não representa produto oficial, parceria, integração ou aprovação do Centro Paula Souza.
 
 ## Propósito
 
-Portal público complementar ao NSA 2.0. Seu foco é descoberta, comunicação, portfólios, projetos, eventos e oportunidades. Não é sistema de gestão escolar e não deve expor dados privados do NSA.
+Plataforma pública para descoberta e apresentação de projetos, portfólios, unidades, eventos, oportunidades e iniciativas de inovação. O Portal é um produto separado do NSA 2.0: banco, autenticação, permissões, contratos e responsabilidades independentes. Não acessa o banco do NSA diretamente.
 
-## Escopo inicial sugerido
+## Estado atual
 
-**MVP acadêmico**
-1. Home pública responsiva.
-2. Página de apresentação do conceito.
-3. Vitrine Showcase com projetos demonstrativos.
-4. Página de detalhe do projeto, com autoria e créditos fictícios ou autorizados.
-5. Fluxo editorial simples com rascunho, revisão e publicação (pode começar com conteúdo versionado em arquivos).
+- Monorepo público existente.
+- Branches main, desenvolvimento e branches de trabalho individuais.
+- React + Vite + JavaScript + CSS no frontend.
+- Python + FastAPI no backend.
+- SQLAlchemy + Alembic com SQLite local e PostgreSQL configurável por DATABASE_URL.
+- Primeiras rotas públicas para Showcase, unidades, eventos e oportunidades.
+- CI com lint/build do frontend, migrações e testes do backend.
+- PR #5 em revisão: https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/pull/5
+- CI do PR #5 passou na última execução consultada; integração ainda depende de revisão e merge.
 
-**Fora do MVP:** diretório institucional real, processos seletivos oficiais, autenticação CPS, integração com sistemas oficiais, oportunidades reais, ranking, Memorial, CMS multiusuário e parcerias empresariais.
+## Arquitetura atual
 
-## Arquitetura proposta
-
-- Next.js + JavaScript.
-- CSS / design tokens documentados; não acoplar o Portal ao código privado do NSA.
-- Conteúdo inicial versionado (MD/JSON); avaliar CMS somente quando houver necessidade concreta.
-- Publicação estática/ISR conforme necessidades de conteúdo e hospedagem.
-- API pública própria/BFF somente quando houver necessidade demonstrada.
-- Sem acesso direto ao PostgreSQL do NSA.
+- frontend/: React + Vite + JavaScript + CSS.
+- backend/: FastAPI, SQLAlchemy, Alembic e endpoints HTTP.
+- docs/: arquitetura, decisões, governança e documentos comerciais.
+- SQLite no desenvolvimento local; PostgreSQL configurável para hospedagem.
+- O frontend consome a API HTTP; nunca acessa o banco diretamente.
+- Dados atuais são fictícios/demonstrativos. A API pública é somente leitura.
+- Ainda não existe painel editorial, autenticação, gestão de permissões ou integração institucional.
 
 ```mermaid
 flowchart TB
-  visitor[Visitante] --> next[Next.js Portal CPS]
-  next --> pages[Home / Showcase]
-  pages --> content[Camada de conteúdo]
-  content --> files[Arquivos versionados]
-  content --> cms[CMS futuro, se necessário]
-  content --> publicapi[API pública allowlisted, se necessária]
-  publicapi --> projection[Projeção pública aprovada]
-  projection -. futuro, contrato formal .-> nsa[NSA API]
+  visitor[Visitante] --> frontend[React + Vite]
+  frontend --> api[FastAPI]
+  api --> db[(Portal DB: SQLite local / PostgreSQL)]
+  editorial[Fluxo editorial futuro] -. após autenticação .-> api
+  api -. sem acesso direto .-> nsa[NSA 2.0 - sistema separado]
 ```
 
-## Rotas do MVP
+## Rotas previstas
 
-| Rota | Conteúdo | Prioridade |
-|---|---|---|
-| / | Apresentação e destaques | MVP |
-| /showcase | Listagem de projetos | MVP |
-| /showcase/[slug] | Detalhe e créditos do projeto | MVP |
-| /descubra | Explorar cursos/unidades | Futuro |
-| /eventos | Agenda e eventos | Futuro |
-| /oportunidades | Programas e oportunidades | Futuro |
-| /conecta | Desafios e organizações parceiras | Futuro |
-| /memorial | Histórias e legado | Futuro |
+| Rota | Estado |
+|---|---|
+| / | Home inicial |
+| /showcase | Listagem e filtro de projetos |
+| /showcase/:slug | Detalhe de projeto |
+| /descubra | Listagem demonstrativa de unidades |
+| /eventos | Agenda demonstrativa |
+| /oportunidades | Listagem demonstrativa |
+| /conecta | Página de participação; submissões futuras |
+| /memorial | Regras editoriais; sem perfis pessoais publicados |
 
-## Modelo de conteúdo
+## Modelo de conteúdo e segurança
 
-```json
-{
-  "slug": "projeto-demonstrativo",
-  "title": "Projeto demonstrativo",
-  "summary": "Resumo público.",
-  "description": "Descrição detalhada.",
-  "status": "published",
-  "authors": [
-    { "displayName": "Nome autorizado", "contribution": "Design e prototipagem" }
-  ],
-  "media": [
-    { "src": "/images/projeto.webp", "alt": "Descrição da imagem", "license": "CC BY 4.0" }
-  ],
-  "publishedAt": "2026-12-03T12:00:00Z"
-}
-```
+Entidades iniciais: Project, Unit, Event e Opportunity. A evolução pode incluir categorias, cursos, perfis institucionais, submissões e Memorial, após requisitos e autorizações.
 
-Não inserir nomes, imagens, vídeos ou trabalhos reais sem autorização e verificação dos direitos aplicáveis. Não usar dados escolares privados como conteúdo editorial.
+Não inserir nomes, imagens, vídeos, projetos ou dados reais sem autorização e verificação de direitos. Memorial deve ser curado, com consentimento, créditos, direito de correção/resposta e retirada; não deve ser um ranking de pessoas. A API pública deve expor apenas conteúdo publicado e aprovado.
 
-## Fluxo editorial
+## Próximos marcos
 
-```mermaid
-stateDiagram-v2
-  [*] --> Draft
-  Draft --> Submitted
-  Submitted --> InReview
-  InReview --> ChangesRequested
-  ChangesRequested --> Draft
-  InReview --> Approved
-  Approved --> Published
-  Published --> Unpublished
-  Published --> Archived
-```
+1. Revisar e integrar PR #5 em desenvolvimento.
+2. Instalação e validação nos computadores da equipe.
+3. Revisão visual com Arthur e validação de API/banco com Higor e Luca.
+4. Completar testes de interface, acessibilidade, paginação, filtros e estados de erro.
+5. Implementar autenticação editorial, RBAC, auditoria e painel de publicação antes de permitir escrita.
+6. Completar cursos/unidades, Conecta, Memorial e fluxos de submissão.
+7. Implantar ambiente de homologação, backup, monitoramento, segurança e política de privacidade.
+8. Validar com orientador e obter autorizações institucionais antes de qualquer uso de dados/marcas reais.
 
-Toda publicação deve ter autor identificado, revisão, autorização/consentimento quando aplicável, licença dos materiais e histórico de alterações.
+## Qualidade
 
-## Acessibilidade e qualidade
+Meta WCAG 2.2 AA, navegação por teclado, foco visível, headings semânticos, texto alternativo, contraste, testes unitários/integrados e Playwright nas rotas principais. CI atual executa ESLint/build e migrações/testes do backend.
 
-- Meta WCAG 2.2 AA.
-- Navegação por teclado, foco visível, headings semânticos, alt text e contraste.
-- SEO técnico e metadados por página.
-- Testes unitários, componentes e Playwright para rotas principais.
-- Não declarar selo institucional ou vínculo oficial sem autorização.
+## Documentação
 
-## Organização inicial sugerida
+- [Governança da equipe](./governanca/equipe-e-permissoes.md)
+- [Fluxo operacional](./governanca/fluxo-operacional.md)
+- [Manual da equipe](./governanca/manual-da-equipe.md)
+- [Manual de uso](./governanca/manual-de-uso.md)
 
-```text
-app/
-components/
-features/
-  showcase/
-content/
-lib/
-public/
-tests/
-README.md
-```
+## Limites institucionais
 
-## Critérios de aceite do MVP
-
-- Páginas públicas abrem sem login.
-- Showcase lista e detalha projetos fictícios ou autorizados.
-- Conteúdo em rascunho nunca aparece na área pública.
-- Autoria, créditos, alt text e licença aparecem corretamente.
-- Layout funciona em mobile e desktop.
-- Nenhuma informação privada do NSA é exposta.
-- Build e testes são reproduzíveis.
-
-## Repositório de implementação
-
-- Código: [Lab-Tecnico-Etec/Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web) — público.
-- Branch padrão observada: `main`.
-- Branch de integração criada: `desenvolvimento`.
-- README e brief de design inicial estão no repositório.
-- A existência de branches não significa que regras de proteção, CI ou permissões de equipe já estejam configuradas.
-
-## Governança da equipe
-
-- [Governança da equipe e responsabilidades](./governanca/equipe-e-permissoes.md)
-- [Fluxo operacional e gestão de entregas](./governanca/fluxo-operacional.md)
-- [Manual de uso da equipe](./governanca/manual-da-equipe.md)
-
-## Pendências de configuração
-
-- Confirmar o username GitHub do Arthur e convidá-lo com permissão adequada.
-- Confirmar o acesso de Higor, Bianca e Fred conforme a participação aprovada.
-- Configurar proteção de `main` e regras de PR compatíveis com o plano da organização.
-- Criar CI com lint, testes e build após a fundação técnica.
-- Decidir CMS, hospedagem e domínio somente quando houver necessidade e autorização.
-- Validar a proposta com equipe e orientador.
+Este projeto é uma proposta acadêmica independente. Não é um produto oficial CPS/ETEC/FATEC. Marcas, sistemas, dados e conteúdo institucional só podem ser usados com autorização apropriada. Não presumir contratação, parceria ou aprovação.
