@@ -53,9 +53,9 @@ Os produtos são complementares, mas independentes: NSA concentra informações 
 | Validação / testes | Pydantic, Pytest, HTTPX | Contratos e testes de API |
 | CI | GitHub Actions | Lint/build, migrações e testes |
 
-**Implementado na branch feat/mvp-completo:** API pública, autenticação inicial, papéis editoriais, criação/edição de projetos em rascunho, revisão/publicação e auditoria inicial. A CI dessa fatia passou no [PR #12](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/pull/12).
+**Implementado na branch feat/mvp-completo:** API pública, autenticação inicial, papéis editoriais, painel web inicial em /admin, CRUD editorial de projetos/unidades/cursos/eventos/oportunidades, revisão/publicação, auditoria inicial, submissões com moderação e retirada por token. A CI da versão consultada passou na [execução registrada](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/actions/runs/47468953275).
 
-**Ainda em desenvolvimento:** painel administrativo visual, fluxos editoriais para todos os tipos de conteúdo, submissões externas e moderação, reforço de autenticação, testes E2E, auditoria de acessibilidade e preparação de produção. O PR #12 permanece em revisão e não foi integrado.
+**Ainda em desenvolvimento:** revisão de segurança do fluxo de autenticação, rotação/revogação de sessões, testes E2E, auditoria de acessibilidade, operações de produção, homologação PostgreSQL e validação institucional. O PR #12 permanece em revisão e não foi integrado.
 
 ## 3. Arquitetura-alvo proposta para o NSA 2.0
 
@@ -94,12 +94,12 @@ Não marcar Canva, Figma, Oracle Cloud, Vercel, Docker ou serviços externos com
 
 | Capacidade | NSA 2.0 | Portal CPS |
 |---|---|---|
-| Interface web | Protótipo | MVP público em desenvolvimento |
+| Interface web | Protótipo | MVP público e painel editorial inicial em desenvolvimento |
 | API própria | Não implementada | Implementada, expansão em andamento |
 | Banco real | Não implementado | SQLite local / PostgreSQL configurável |
 | Autenticação real | Não implementada | Primeira versão no PR #12 |
 | RBAC | Não implementado | Papéis iniciais no PR #12 |
-| Fluxo editorial | Não aplicável ao protótipo | Projetos em primeira versão |
+| Fluxo editorial | Não aplicável ao protótipo | Projetos, unidades, cursos, eventos e oportunidades em primeira versão |
 | Testes | Node test runner | Pytest + ESLint/build |
 | CI | GitHub Actions | GitHub Actions |
 | Produção / dados reais | Não preparado/autorizado | Não preparado/autorizado |
