@@ -1,22 +1,22 @@
 # Estufa Inteligente
 
-<sub>Projeto atual da equipe · Em desenvolvimento</sub>
+<sub>Projeto concluído · Publicação dos dados pendente</sub>
 
 ## Visão geral
 
-A equipe está desenvolvendo uma **estufa inteligente** como projeto técnico. O trabalho utiliza **Arduino** e o software **Proteus** como ferramentas do desenvolvimento e da simulação.
+A equipe concluiu o projeto técnico de uma **estufa inteligente**, utilizando **Arduino** e o software **Proteus**. Esta documentação está preparada para receber os dados e materiais finais do projeto.
 
-Esta página documenta a evolução do projeto. Os detalhes de funcionamento, componentes, sensores, atuadores, lógica de controle, resultados e divisão de tarefas serão acrescentados conforme forem definidos e testados pela equipe.
+Esta página documenta a evolução do projeto. Os detalhes de funcionamento, componentes, sensores, atuadores, lógica de controle, resultados, arquivos e evidências serão inseridos a partir dos materiais reais produzidos pela equipe.
 
 ## Ficha do projeto
 
 | Campo | Informação |
 |---|---|
 | Nome de trabalho | Estufa Inteligente |
-| Categoria | Projeto técnico em desenvolvimento |
+| Categoria | Projeto técnico concluído |
 | Equipe | [Luca, Fred, Bianca, Arthur e Higor](../../equipe/README.md) |
 | Tecnologias/ferramentas informadas | Arduino e Proteus |
-| Situação | Em desenvolvimento |
+| Situação | **Pronta — falta apenas inserir/publicar os dados do projeto** |
 | Repositório de código | A vincular |
 | Demonstração | A cadastrar |
 
@@ -41,20 +41,13 @@ Desenvolver uma estufa com recursos de automação e controle utilizando Arduino
 
 As responsabilidades individuais ainda não foram discriminadas. Não atribua tarefas específicas sem validação dos integrantes.
 
-## Diário de desenvolvimento
+## Pendência de publicação dos dados
 
-Use esta seção para registrar decisões, protótipos, testes, alterações de circuito e marcos reais do projeto.
-
-- [ ] Definir requisitos e comportamento esperado da estufa.
-- [ ] Registrar componentes eletrônicos e sensores escolhidos.
-- [ ] Documentar o circuito no Proteus.
-- [ ] Registrar código e testes do Arduino.
-- [ ] Documentar montagem física, quando aplicável.
-- [ ] Registrar resultados e limitações.
+O projeto está marcado como pronto. A única pendência registrada nesta etapa é reunir e inserir na documentação os dados e materiais já produzidos pela equipe, como código, circuito/simulação, componentes utilizados, registros de testes, resultados e imagens autorizadas. Não preencher informações técnicas por suposição.
 
 ## Relação com o TCC
 
-A Estufa Inteligente é o projeto atual informado pela equipe. **Ela não está sendo apresentada como TCC.** O tema do TCC ainda não foi definido e a ETEC ainda não anunciou o início dos trabalhos. Quando houver orientação oficial, o TCC terá sua própria página e documentação em [TCC da ETEC](../tcc-etec/README.md).
+A Estufa Inteligente é um projeto técnico concluído informado pela equipe. **Ela não está sendo apresentada como TCC.** O tema do TCC ainda não foi definido e a ETEC ainda não anunciou o início dos trabalhos. Quando houver orientação oficial, o TCC terá sua própria página e documentação em [TCC da ETEC](../tcc-etec/README.md).
 
 ## Histórico e próximos passos
 
