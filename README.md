@@ -15,6 +15,14 @@ O **Lab Técnico ETEC** reúne projetos, apresenta integrantes e organiza docume
 | [Equipe](equipe/README.md) | Perfis individuais e contas GitHub |
 | [Modelo de projeto](templates/README-PROJETO.md) | Padrão de apresentação para cada trabalho |
 | [Modelo de TCC](templates/README-TCC.md) | Estrutura acadêmica e técnica |
+| [Manual operacional da equipe](docs/governanca/manual-operacional-equipe.md) | Fluxo de trabalho, papéis, branches, revisão e ferramentas |
+| [Modelos de Issues e Pull Requests](.github/ISSUE_TEMPLATE/) | Padrões para tarefas, bugs e propostas |
+
+## Repositórios principais
+
+- [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web): implementação do protótipo web do Portal CPS.
+- [lab-central](https://github.com/Lab-Tecnico-Etec/lab-central): documentação, governança e visão integrada da organização.
+- [NSA-teste](https://github.com/Lvc4br/NSA-teste): protótipo anterior do NSA; a estrutura definitiva do NSA 2.0 deve permanecer em repositório próprio.
 
 ## Projeto técnico — Estufa Inteligente
 
@@ -31,8 +39,6 @@ A proposta é conceber e desenvolver, dentro do escopo acadêmico viável, uma s
 [Consultar a proposta acadêmica do TCC](projetos/tcc-etec/README.md).
 
 [Consultar arquitetura técnica e diagramas](projetos/tcc-etec/arquitetura/README.md) · [Blueprint técnico do Portal CPS](projetos/portal-cps/README.md).
-
-**Protótipo NSA existente:** [Lvc4br/NSA-teste](https://github.com/Lvc4br/NSA-teste). O Portal CPS já possui blueprint técnico nesta central; o repositório próprio de código ainda precisa ser criado.
 
 **Situação:** tema definido pela equipe como proposta de TCC; aprovação formal, orientação, calendário e escopo final dependem da ETEC e do orientador.
 

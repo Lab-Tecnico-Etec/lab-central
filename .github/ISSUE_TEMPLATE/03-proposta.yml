@@ -1,0 +1,37 @@
+name: "Proposta / decisão"
+description: "Apresentar uma ideia que exige avaliação de impacto."
+title: "[PROPOSTA] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema ou oportunidade
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+    validations:
+      required: true
+  - type: textarea
+    id: beneficios
+    attributes:
+      label: Benefícios esperados
+  - type: textarea
+    id: custos
+    attributes:
+      label: Custos, esforço e dependências
+  - type: textarea
+    id: riscos
+    attributes:
+      label: Riscos, privacidade e segurança
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+  - type: textarea
+    id: validacao
+    attributes:
+      label: Como avaliar o resultado?
