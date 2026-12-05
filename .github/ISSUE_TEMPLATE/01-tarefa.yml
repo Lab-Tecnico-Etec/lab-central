@@ -1,0 +1,52 @@
+name: "Tarefa"
+description: "Planejar uma atividade, melhoria ou entrega."
+title: "[TAREFA] "
+labels: ["task"]
+body:
+  - type: markdown
+    attributes:
+      value: "Descreva uma entrega objetiva. Divida atividades grandes em tarefas menores."
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: O que precisa ser entregue e por quê?
+    validations:
+      required: true
+  - type: textarea
+    id: escopo
+    attributes:
+      label: Escopo e critérios de aceite
+      description: Liste o que está incluído e como validar a conclusão.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Etapas sugeridas
+      placeholder: "- [ ] ..."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Produto / planejamento
+        - UX / UI / Canva
+        - Frontend
+        - Backend / API
+        - Banco de dados
+        - Infraestrutura / DevOps
+        - Testes / qualidade
+        - Documentação
+        - Pesquisa
+    validations:
+      required: true
+  - type: textarea
+    id: dependencias
+    attributes:
+      label: Dependências, riscos e observações
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: Referências
+      description: Links, arquivos, protótipos ou decisões relacionadas.
