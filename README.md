@@ -18,7 +18,7 @@ O **Lab Técnico ETEC** reúne projetos, apresenta integrantes e organiza docume
 
 ## Projeto técnico — Estufa Inteligente
 
-A equipe está desenvolvendo uma **estufa inteligente** utilizando **Arduino** e **Proteus**. Ela permanece documentada separadamente e não deve ser confundida com o TCC.
+A **Estufa Inteligente** está concluída. Falta apenas publicar/inserir os dados e materiais do projeto na documentação. Ela permanece documentada separadamente e não deve ser confundida com o TCC.
 
 [Consultar documentação da Estufa Inteligente](projetos/estufa-inteligente/README.md).
 
