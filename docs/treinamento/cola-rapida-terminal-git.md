@@ -38,15 +38,24 @@ git diff --cached
 git commit -m "tipo: descrição objetiva"
 ```
 
-## 5. Enviar branch
+## 5. Enviar branch e criar PR só pelo terminal
 
 ```bash
 git push -u origin NOME-DA-MINHA-BRANCH
+
+# Portal CPS
+gh pr create --base desenvolvimento --head NOME-DA-MINHA-BRANCH --title "tipo: resumo" --body "O que mudou e como testar."
+
+# lab-central (use main como base)
+gh pr create --base main --head NOME-DA-MINHA-BRANCH --title "docs: resumo" --body "O que mudou e como validar."
+
+# Acompanhar PRs e CI
+gh pr status
+gh pr view NUMERO
+gh pr checks NUMERO
 ```
 
-Depois abrir PR no GitHub:
-- Portal CPS: destino `desenvolvimento`.
-- lab-central: destino `main`.
+Antes disso, autentique o GitHub CLI uma vez com `gh auth login` e confirme com `gh auth status`. Não execute merge sem autorização.
 
 ## 6. Diagnóstico rápido
 
