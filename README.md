@@ -11,6 +11,7 @@ O **Lab Técnico ETEC** reúne projetos, apresenta integrantes e organiza docume
 | [Catálogo de projetos](catalogo/PROJETOS.md) | Projetos técnicos, TCC e iniciativas de grande porte |
 | [Ecossistema NSA 2.0 + Portal CPS](projetos/ecossistema-cps/README.md) | Visão, objetivos, funcionalidades, arquitetura, governança e roadmap |
 | [TCC — NSA 2.0 + Portal CPS](projetos/tcc-etec/README.md) | Tema proposto, problema, objetivos, escopo e plano acadêmico |
+| [Painel tecnológico do TCC](projetos/tcc-etec/painel-tecnologias.md) | Linguagens, frameworks, ferramentas e maturidade dos dois projetos |
 | [Equipe](equipe/README.md) | Perfis individuais e contas GitHub |
 | [Modelo de projeto](templates/README-PROJETO.md) | Padrão de apresentação para cada trabalho |
 | [Modelo de TCC](templates/README-TCC.md) | Estrutura acadêmica e técnica |
