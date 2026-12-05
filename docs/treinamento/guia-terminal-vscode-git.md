@@ -16,7 +16,7 @@ Este guia padroniza o trabalho da equipe nos repositórios Portal-CPS-Web, NSA e
 
 ## 2. Preparação única de cada computador
 
-Instalar Git e Visual Studio Code. Abrir o VS Code e usar **Terminal → Novo Terminal**.
+Instalar Git, Visual Studio Code e GitHub CLI (`gh`). Abrir o VS Code e usar **Terminal → Novo Terminal**. A instalação do GitHub CLI é pré-requisito para criar e acompanhar PRs sem sair do terminal.
 
 Verificar instalação:
 
@@ -39,7 +39,14 @@ Conferir:
 git config --global --list
 ```
 
-Autenticar no GitHub pelo fluxo solicitado pelo Git ao clonar/enviar. Nunca compartilhar senha, token ou código de autenticação com colegas.
+Autenticar uma vez pelo terminal:
+
+```bash
+gh auth login
+gh auth status
+```
+
+Escolher GitHub.com e seguir o fluxo de autenticação apresentado pelo CLI. Nunca compartilhar senha, token ou código de autenticação com colegas.
 
 ## 3. Clonar o repositório
 
@@ -157,12 +164,27 @@ git push -u origin feat/filtro-de-cursos
 
 Troque o nome pelo nome real da sua branch. O comando envia a branch, não integra o trabalho em `main` nem em `desenvolvimento`.
 
-Depois, abra o GitHub no navegador e crie um Pull Request:
-- Portal-CPS-Web: base `desenvolvimento`.
-- lab-central: base `main`.
-- Compare/head: sua branch `feat/*`, `fix/*`, `docs/*` ou `test/*`.
+Criar o Pull Request pelo próprio terminal. Exemplo para o Portal:
 
-Descreva o que mudou, como testar, resultados dos testes e riscos conhecidos. Solicite revisão ao responsável da área. Não marque como concluído antes da revisão e integração.
+```bash
+gh pr create --base desenvolvimento --head feat/filtro-de-cursos --title "feat: adicionar filtro de cursos" --body "O que mudou: filtro de cursos. Como testar: executar os testes do projeto e validar a listagem."
+```
+
+Para o repositório central, trocar a base para `main` e usar a branch correta:
+
+```bash
+gh pr create --base main --head docs/minha-tarefa --title "docs: atualizar manual" --body "O que mudou: atualização da documentação. Como validar: revisar o arquivo alterado."
+```
+
+Acompanhar PRs e verificações sem sair do terminal:
+
+```bash
+gh pr status
+gh pr view --json number,title,state,url,baseRefName,headRefName
+gh pr checks
+```
+
+Descreva o que mudou, como testar, resultados dos testes e riscos conhecidos. Solicite revisão ao responsável da área. Não marque como concluído antes da revisão e integração. Não execute merge sem autorização explícita.
 
 ## 9. Atualizar a própria branch durante uma tarefa longa
 
@@ -210,7 +232,21 @@ Se não souber resolver, pare e peça ajuda mantendo a branch intacta.
 | Push pede autenticação | Siga o login oficial do GitHub; nunca envie token em chat ou arquivo. |
 | Não sabe em qual branch está | Execute `git branch --show-current` e `git status`. |
 
-## 11. Comandos permitidos no treinamento inicial
+## 11. Pull Requests pelo terminal (GitHub CLI)
+
+O GitHub CLI permite abrir e acompanhar PRs dentro do terminal integrado do VS Code. É necessário ter o programa `gh` instalado e autenticado. Comandos úteis:
+
+```bash
+gh auth status
+gh pr status
+gh pr list
+gh pr view NUMERO
+gh pr checks NUMERO
+```
+
+Criar PR com `gh pr create`, informando explicitamente `--base`, `--head`, `--title` e `--body`. Não usar `gh pr merge` sem autorização do responsável pela integração.
+
+## 12. Comandos permitidos no treinamento inicial
 
 Comandos de consulta:
 ```bash
@@ -237,7 +273,7 @@ git commit -m "tipo: descrição"
 git push -u origin NOME_DA_BRANCH
 ```
 
-## 12. Comandos proibidos para iniciantes
+## 13. Comandos proibidos para iniciantes
 
 Não executar por conta própria:
 
@@ -253,7 +289,7 @@ Não executar por conta própria:
 
 Esses comandos podem descartar trabalho ou reescrever histórico. Só o responsável técnico pode orientar seu uso, após avaliar o estado do repositório.
 
-## 13. O que nunca deve entrar no Git
+## 14. O que nunca deve entrar no Git
 
 - Senhas, tokens, chaves privadas e credenciais.
 - Arquivos `.env` com valores reais.
@@ -264,7 +300,7 @@ Esses comandos podem descartar trabalho ou reescrever histórico. Só o respons�
 
 Se um segredo for enviado por engano, avisar imediatamente o responsável. Apagar o arquivo em um commit posterior não invalida o segredo exposto; a credencial deve ser revogada/rotacionada.
 
-## 14. Critério de entrega
+## 15. Critério de entrega
 
 Uma tarefa só está entregue quando:
 - [ ] Código/documentação está na branch correta.
