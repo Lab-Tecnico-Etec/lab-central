@@ -2,14 +2,14 @@
 
 **Projeto:** Portal CPS Web  
 **Documento:** Governança operacional  
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Estado:** Proposta inicial para validação da equipe e do orientador; repositório de implementação criado.
 
 ## 1. Objetivo e alcance
 
 Este documento transforma a governança da equipe em um processo repetível para planejar, executar, revisar e concluir entregas do Portal CPS. Aplica-se ao trabalho acadêmico no repositório [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web) e à documentação central em `lab-central`.
 
-O repositório de implementação existe e possui as branches `main` e `desenvolvimento`. A configuração efetiva de proteção, permissões individuais, CI e revisão obrigatória ainda precisa ser confirmada/configurada. Este documento não concede permissões no GitHub, não representa aprovação institucional e não autoriza uso de marcas, dados, sistemas ou trabalhos reais do Centro Paula Souza. Até que existam autorizações, demonstrações devem usar dados fictícios ou materiais expressamente autorizados.
+O repositório de implementação existe e possui as branches `main`, `desenvolvimento` e branches de trabalho individuais para Arthur, Higor e Luca. O monorepo React + Vite + JavaScript + CSS / Python + FastAPI foi iniciado. A branch `feat/mvp-portal-publico-db` contém Home, Showcase, detalhe, unidades, eventos, oportunidades, áreas Conecta/Memorial, API de leitura, SQLAlchemy, Alembic, SQLite local/PostgreSQL configurável e CI. O PR #5 está aberto em rascunho e a última execução do CI passou. A equipe ainda precisa revisar, instalar e validar localmente. Regras de proteção de `main` e permissões individuais ainda não estão configuradas. Este documento não concede permissões no GitHub, não representa aprovação institucional e não autoriza uso de marcas, dados, sistemas ou trabalhos reais do Centro Paula Souza. Até que existam autorizações, demonstrações devem usar dados fictícios ou materiais expressamente autorizados.
 
 O processo deve ser proporcional ao MVP: documentação suficiente para coordenar o trabalho, sem criar burocracia que atrase a implementação.
 
@@ -123,15 +123,16 @@ A prioridade é proposta pela pessoa responsável pela Issue e ratificada por Lu
 
 ### Escopo de MVP que orienta a priorização
 
-P0 do produto acadêmico:
+P0/P1 do MVP em implementação:
 - Home pública responsiva.
-- Apresentação clara do conceito, sem alegar oficialidade.
-- Showcase com projetos demonstrativos.
-- Página de detalhe com autoria/créditos demonstrativos ou autorizados.
-- Conteúdo em rascunho separado do conteúdo público.
-- Testes básicos, acessibilidade e build reproduzível.
+- Showcase com busca/listagem e página de detalhe.
+- Diretório demonstrativo de unidades.
+- Listagens demonstrativas de eventos e oportunidades.
+- Áreas Conecta e Memorial com regras de participação/curadoria; sem publicar dados pessoais reais.
+- API pública de leitura, banco relacional próprio do Portal e migrations.
+- Testes, acessibilidade, responsividade e build reproduzível.
 
-Não puxar para o MVP sem decisão formal: autenticação CPS, integração com sistemas oficiais, diretório institucional real, ranking, Memorial, oportunidades reais, CMS multiusuário ou banco de dados próprio. Essas ideias permanecem como evolução futura.
+Ainda fora da entrega funcional atual: painel editorial, autenticação, RBAC, submissão de conteúdo, moderação, ranking, integração com sistemas oficiais, diretório institucional real e dados reais. Esses itens exigem requisitos, segurança, autorização e Issues específicas.
 
 ## 8. Fluxo por área e revisão
 
@@ -212,9 +213,9 @@ Não usar quantidade de commits, linhas de código ou velocidade individual como
 | Marco | Resultado verificável | Condição para avançar |
 |---|---|---|
 | M0 — Preparação | Escopo do MVP, papéis, backlog inicial e critérios de aceite revisados | Coordenação e equipe validam o plano; orientador valida o enquadramento acadêmico |
-| M1 — Fundação | Repositório de implementação, estrutura Next.js/JavaScript, lint, testes e CI | Build reproduzível e fluxo de PR testado |
-| M2 — Experiência base | Layout global, navegação, Home e responsividade | Revisão de Design e testes básicos |
-| M3 — Showcase | Listagem, detalhe e conteúdo demonstrativo | Conteúdo, créditos e estados de rascunho/publicação verificados |
+| M1 — Fundação | Monorepo React/Vite + FastAPI, SQLAlchemy/Alembic, lint, testes e CI | Migração, testes, lint e build aprovados; instalação local validada pela equipe |
+| M2 — Experiência base | Layout global, navegação, Home, Showcase, detalhe e responsividade | Revisão de Design e testes básicos |
+| M3 — Descoberta pública | Showcase, detalhe, unidades, eventos, oportunidades, Conecta e Memorial | Conteúdo demonstrativo, créditos, filtros e avisos de autorização verificados |
 | M4 — Qualidade | Acessibilidade, SEO, testes de rotas, segurança e documentação | Checklist de aceite do MVP atendido |
 | M5 — Demonstração acadêmica | Demonstração, relatório, limitações e próximos passos | Aprovação do orientador e autorizações necessárias para qualquer divulgação |
 
