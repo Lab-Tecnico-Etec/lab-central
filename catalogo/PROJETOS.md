@@ -9,10 +9,10 @@ Este catálogo diferencia projetos técnicos em desenvolvimento, o tema proposto
 | Projeto | [Estufa Inteligente](../projetos/estufa-inteligente/README.md) |
 | Categoria | Projeto técnico |
 | Equipe | Luca, Fred, Bianca, Arthur e Higor |
-| Situação | Em desenvolvimento |
+| Situação | **Pronta — falta apenas inserir/publicar os dados do projeto** |
 | Tecnologias/ferramentas informadas | Arduino e Proteus |
 
-**Sobre:** projeto de desenvolvimento de uma estufa inteligente utilizando Arduino e Proteus. Requisitos, componentes, funcionalidades, simulações, testes e resultados serão documentados conforme forem definidos e validados.
+**Sobre:** projeto de estufa inteligente concluído, desenvolvido com Arduino e Proteus. A estrutura de documentação está preparada; resta inserir/publicar os dados, arquivos e evidências já produzidos pela equipe.
 
 ## 2. TCC — Ecossistema Digital NSA 2.0 + Portal CPS
 
