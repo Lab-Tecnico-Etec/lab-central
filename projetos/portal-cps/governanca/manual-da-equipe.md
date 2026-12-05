@@ -1,6 +1,6 @@
 # Manual de uso da equipe — Portal CPS
 
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Público:** integrantes da equipe Portal CPS  
 **Objetivo:** explicar de forma prática como a equipe organiza tarefas, trabalha no GitHub, colabora no design e entrega funcionalidades.
 
@@ -8,15 +8,7 @@
 
 ## 1. O que é o Portal CPS
 
-O Portal CPS é uma proposta de plataforma pública para apresentar projetos, portfólios, iniciativas e oportunidades ligadas ao ambiente de ensino técnico e inovação. A primeira versão será um MVP acadêmico, com conteúdo demonstrativo e foco em:
-
-- Página inicial e apresentação do conceito.
-- Vitrine de projetos (Showcase).
-- Página individual de cada projeto, com descrição e créditos.
-- Interface responsiva, acessível e organizada.
-- Conteúdo demonstrativo revisado antes de aparecer publicamente.
-
-Funcionalidades maiores, como ranking, Memorial, oportunidades reais, integração com sistemas institucionais e diretório oficial, ficam fora do primeiro MVP.
+O Portal CPS é uma proposta de plataforma pública para apresentar projetos, portfólios, iniciativas e oportunidades ligadas ao ambiente de ensino técnico e inovação. O monorepo está sendo implementado com React + Vite + JavaScript + CSS no frontend e Python + FastAPI no backend. A primeira fatia funcional já inclui Home, Showcase, detalhe de projeto, unidades, eventos, oportunidades e páginas de orientação Conecta/Memorial, além de API pública de leitura e banco próprio do Portal. O conteúdo atual é demonstrativo. Ainda faltam painel editorial, autenticação, permissões, moderação, fluxos de submissão, segurança de produção e validação institucional.
 
 ## 2. Onde encontrar cada coisa
 
@@ -48,8 +40,10 @@ Todos podem sugerir melhorias e questionar decisões com argumentos. A votação
 2. Leia este manual e a [governança da equipe](https://github.com/Lab-Tecnico-Etec/lab-central/blob/main/projetos/portal-cps/governanca/equipe-e-permissoes.md).
 3. Leia o [fluxo operacional](https://github.com/Lab-Tecnico-Etec/lab-central/blob/main/projetos/portal-cps/governanca/fluxo-operacional.md) para entender o ciclo de tarefas.
 4. Confirme com Luca e a liderança da sua área quais tarefas estão prontas.
-5. Configure Git, Node.js e o editor conforme o README do repositório [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web).
-6. Não faça alterações diretamente na branch `main`.
+5. Instale Git, Node.js 20+ e Python 3.11+.
+6. Para o frontend: `cd frontend`, `npm install`, `npm run dev` (porta 5173). Para validar: `npm run lint` e `npm run build`.
+7. Para o backend: `cd backend`, crie e ative um ambiente virtual, `pip install -r requirements.txt`, `alembic upgrade head`, execute o seed demonstrativo conforme o README do backend e rode `uvicorn app.main:app --reload` (porta 8000).
+8. Não faça alterações diretamente na branch `main`.
 
 Se não conseguir acessar o repositório, abrir Issue ou executar o projeto, avise a coordenação com a mensagem de erro e o que já tentou. Não compartilhe senhas, tokens ou chaves.
 
@@ -71,12 +65,12 @@ Prioridades:
 
 ## 6. Como trabalhar com Git e GitHub
 
-O repositório possui as branches `main` e `desenvolvimento`. O fluxo padrão é:
+O repositório possui `main`, `desenvolvimento` e branches de trabalho iniciais `team/arthur-design`, `team/higor-backend` e `team/luca-integration`. Use branches curtas por tarefa, criadas a partir de `desenvolvimento`. O fluxo padrão é:
 
 1. Atualize sua cópia local da branch `desenvolvimento`.
 2. Crie uma branch curta para a tarefa.
 3. Faça alterações pequenas e relacionadas à Issue.
-4. Execute lint, testes e build aplicáveis (as verificações serão ativadas junto da fundação técnica).
+4. Execute lint/build no frontend e migrations/testes no backend; o GitHub Actions já executa essas verificações no PR.
 5. Envie a branch ao GitHub.
 6. Abra um Pull Request direcionado a `desenvolvimento` e vincule a Issue.
 7. Aguarde revisão, responda aos comentários e corrija o necessário.
