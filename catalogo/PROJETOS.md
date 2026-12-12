@@ -9,10 +9,10 @@ Este catálogo diferencia projetos técnicos em desenvolvimento, o tema proposto
 | Projeto | [Estufa Inteligente](../projetos/estufa-inteligente/README.md) |
 | Categoria | Projeto técnico |
 | Equipe | Luca, Fred, Bianca, Arthur e Higor |
-| Situação | **Pronta — falta apenas inserir/publicar os dados do projeto** |
+| Situação | **Projeto concluído; funcionamento confirmado pela equipe; documentação técnica em consolidação** |
 | Tecnologias/ferramentas informadas | Arduino e Proteus |
 
-**Sobre:** projeto de estufa inteligente concluído, desenvolvido com Arduino e Proteus. O firmware recebido já foi registrado e há um esquema lógico preliminar baseado no mapeamento de pinos do código. A validação elétrica, o circuito Proteus, as mídias e os resultados ainda serão incorporados. Consulte o [firmware](../projetos/estufa-inteligente/firmware/estufa_inteligente.ino), o [esquema-base](../projetos/estufa-inteligente/docs/hardware-base.md) e o [inventário de mídias](../projetos/estufa-inteligente/docs/inventario-midias.md).
+**Sobre:** projeto de estufa inteligente concluído, desenvolvido com Arduino e Proteus. A equipe confirmou que funcionou perfeitamente. O firmware, esquema lógico preliminar, inventário visual e relatório de validação estão registrados. A validação elétrica detalhada, o circuito Proteus e os dados quantitativos de ensaio ainda poderão ser incorporados. Consulte o [firmware](../projetos/estufa-inteligente/firmware/estufa_inteligente.ino), o [esquema-base](../projetos/estufa-inteligente/docs/hardware-base.md) e o [inventário de mídias](../projetos/estufa-inteligente/docs/inventario-midias.md).
 
 ## 2. TCC — Ecossistema Digital NSA 2.0 + Portal CPS
 
