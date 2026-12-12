@@ -9,6 +9,7 @@ Sistema automático de irrigação com Arduino UNO. Esta documentação registra
 - [Firmware Arduino](firmware/estufa_inteligente.ino)
 - [Esquema-base do hardware](docs/hardware-base.md)
 - [Inventário de fotos e vídeo](docs/inventario-midias.md)
+- [Relatório de validação funcional](docs/relatorio-validacao.md)
 
 ## Hardware identificado no firmware
 
