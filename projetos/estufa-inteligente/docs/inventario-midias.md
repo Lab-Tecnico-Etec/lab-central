@@ -1,8 +1,10 @@
-# Inventário inicial de mídias
+# Inventário de mídias — Estufa Inteligente
 
-As mídias abaixo foram recebidas em 12/12/2026 em um arquivo ZIP. Os nomes originais foram preservados nesta relação.
+## Pacote recebido
 
-## Fotografias
+O arquivo `estufa-fotos.zip` contém sete fotografias JPEG e o vídeo original MP4. Os nomes originais foram preservados no pacote. O conteúdo foi conferido: não falta nenhum dos oito registros listados abaixo.
+
+### Fotografias
 
 - `WhatsApp Image 2026-12-03 at 18.39.18 (1).jpeg`
 - `WhatsApp Image 2026-12-03 at 18.39.18.jpeg`
@@ -12,10 +14,11 @@ As mídias abaixo foram recebidas em 12/12/2026 em um arquivo ZIP. Os nomes orig
 - `WhatsApp Image 2026-12-03 at 21.48.04 (1).jpeg`
 - `WhatsApp Image 2026-12-03 at 21.48.04.jpeg`
 
-## Vídeo
+### Vídeo
 
-- `WhatsApp Video 2026-12-03 at 18.45.33.mp4`
-- Foi disponibilizada também uma cópia sem áudio, mantendo a imagem do vídeo.
+- Original: `WhatsApp Video 2026-12-03 at 18.45.33.mp4`
+- Cópia preparada para apresentação: `estufa_video_sem_audio.mp4`
+- A cópia foi verificada tecnicamente: duração aproximada de 5,99 segundos, resolução 478 × 850, vídeo H.264 e nenhuma faixa de áudio. O original foi preservado no ZIP.
 
 ## Leitura visual das fotografias
 
@@ -32,7 +35,15 @@ As fotografias não permitem seguir com segurança cada fio nem identificar com 
 
 ## Resultado funcional informado
 
-A equipe informou que o projeto funcionou perfeitamente. As fotos registram a montagem e a maquete, mas não substituem medições, logs ou um protocolo de testes. Esses dados poderão complementar o relatório quando forem enviados.
+A equipe informou que o projeto funcionou perfeitamente. As fotos e o vídeo documentam a montagem e a demonstração, mas não substituem medições, logs ou um protocolo quantitativo de testes.
+
+## Situação de publicação
+
+- [x] ZIP recebido e conferido (7 fotos + vídeo original).
+- [x] Cópia do vídeo sem áudio preparada e validada.
+- [ ] Arquivos de mídia binários publicados no repositório GitHub.
+
+A preparação local das mídias não significa que os binários já estejam publicados no GitHub. A publicação será marcada como concluída somente após confirmação do envio dos arquivos ao repositório.
 
 ## Legendas
 
