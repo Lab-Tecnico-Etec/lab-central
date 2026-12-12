@@ -2,7 +2,7 @@
 
 **Projeto técnico concluído e funcionamento confirmado pela equipe — documentação técnica em consolidação.**
 
-Sistema automático de irrigação com Arduino UNO. Esta documentação registra o firmware recebido, o mapeamento lógico de hardware e o inventário inicial de evidências.
+Sistema automático de irrigação com Arduino UNO. Esta documentação registra o firmware recebido, o mapeamento lógico de hardware e as evidências disponíveis.
 
 ## Estrutura
 
@@ -22,7 +22,7 @@ Sistema automático de irrigação com Arduino UNO. Esta documentação registra
 | LED vermelho | D6 |
 | Módulo relé | D7 |
 
-O esquema é **lógico e preliminar**. As fotografias recebidas mostram a montagem física com Arduino UNO, protoboard, jumpers, LEDs e um componente sonoro; a identificação de todos os módulos e a confirmação fio a fio ainda dependem do circuito do Proteus e de imagens/arquivos mais detalhados.
+O esquema é **lógico e preliminar**. As fotografias mostram a montagem física com Arduino UNO, protoboard, jumpers, LEDs e um componente sonoro; a identificação de todos os módulos e a confirmação fio a fio ainda dependem do circuito do Proteus e de imagens/arquivos mais detalhados.
 
 ## Funcionamento resumido
 
@@ -43,17 +43,18 @@ A biblioteca DHT e suas versões ainda precisam ser registradas em uma lista de 
 - [x] Código recebido e registrado sem alterações funcionais.
 - [x] Mapeamento de pinos extraído do código.
 - [x] Esquema funcional preliminar criado.
-- [x] Inventário das mídias recebido.
+- [x] Pacote original de mídias recebido e conferido (7 fotos + vídeo).
+- [x] Cópia do vídeo sem áudio preparada e validada.
 - [x] Fotografias inspecionadas: maquete da estufa e montagem eletrônica em protoboard.
 - [x] Funcionamento confirmado pela equipe como perfeito, conforme relato recebido.
+- [ ] Arquivos de mídia binários publicados neste repositório.
 - [ ] Circuito Proteus original anexado.
 - [ ] Pinagem física, alimentação e modelo de componentes confirmados.
-- [ ] Fotos e vídeo publicados neste repositório.
-- [ ] Resultados, médias e registros de testes documentados.
+- [ ] Resultados, médias e registros quantitativos de testes documentados.
 
 ## Validação de funcionamento
 
-A equipe informou que o projeto funcionou perfeitamente. Esse registro é um resultado declarado pela equipe; não foram fornecidos nesta etapa planilhas de medições, médias numéricas ou protocolo de ensaio. Portanto, o sucesso funcional fica registrado sem inventar métricas ou condições de teste.
+A equipe informou que o projeto funcionou perfeitamente. Esse registro é um resultado declarado pela equipe; não foram fornecidos nesta etapa uma planilha de medições, médias numéricas ou protocolo de ensaio. Fotos e vídeo não permitem calcular médias de umidade, temperatura ou duração dos ciclos. Esses valores só serão incluídos quando houver leituras ou registros numéricos de origem.
 
 ## Segurança e precisão
 
