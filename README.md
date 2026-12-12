@@ -18,7 +18,7 @@ O **Lab Técnico ETEC** reúne projetos, apresenta integrantes e organiza docume
 
 ## Projeto técnico — Estufa Inteligente
 
-A **Estufa Inteligente** está concluída. Falta apenas publicar/inserir os dados e materiais do projeto na documentação. Ela permanece documentada separadamente e não deve ser confundida com o TCC.
+A **Estufa Inteligente** está concluída e a equipe confirmou que funcionou perfeitamente. O firmware, esquema lógico preliminar e relatório de validação já estão documentados; a consolidação dos dados quantitativos e do circuito elétrico detalhado continua. Ela permanece documentada separadamente e não deve ser confundida com o TCC.
 
 [Consultar documentação da Estufa Inteligente](projetos/estufa-inteligente/README.md), [firmware Arduino](projetos/estufa-inteligente/firmware/estufa_inteligente.ino) e [esquema-base do hardware](projetos/estufa-inteligente/docs/hardware-base.md).
 
