@@ -17,9 +17,22 @@ As mídias abaixo foram recebidas em 12/12/2026 em um arquivo ZIP. Os nomes orig
 - `WhatsApp Video 2026-12-03 at 18.45.33.mp4`
 - Foi disponibilizada também uma cópia sem áudio, mantendo a imagem do vídeo.
 
-## Leitura visual preliminar
+## Leitura visual das fotografias
 
-As imagens mostram a maquete da estufa e uma montagem eletrônica em protoboard com Arduino UNO e jumpers. A identificação visual de componentes pequenos e conexões individuais não é suficientemente nítida para confirmar toda a pinagem ou a alimentação. O diagrama em `hardware-base.md` deriva do firmware, não de uma reconstrução presumida das fotos.
+A inspeção das sete fotografias permite registrar:
+
+- Maquete física da estufa, com estrutura em formato de abrigo e representação interna do cultivo.
+- Montagem eletrônica em protoboard.
+- Placa Arduino UNO conectada por USB.
+- Jumpers e componentes discretos na protoboard.
+- Dois LEDs visíveis (um verde e um vermelho) e um componente sonoro circular compatível visualmente com buzzer.
+- Uma pequena placa/módulo auxiliar aparece conectada por fios; o modelo e a função não podem ser confirmados apenas pela foto.
+
+As fotografias não permitem seguir com segurança cada fio nem identificar com certeza os modelos, tensões, alimentação e bornes do relé. O diagrama em `hardware-base.md` continua derivado do firmware, e não de uma reconstrução presumida das fotos.
+
+## Resultado funcional informado
+
+A equipe informou que o projeto funcionou perfeitamente. As fotos registram a montagem e a maquete, mas não substituem medições, logs ou um protocolo de testes. Esses dados poderão complementar o relatório quando forem enviados.
 
 ## Legendas
 
