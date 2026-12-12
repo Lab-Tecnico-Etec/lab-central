@@ -18,9 +18,9 @@ O **Lab Técnico ETEC** reúne projetos, apresenta integrantes e organiza docume
 
 ## Projeto técnico — Estufa Inteligente
 
-A **Estufa Inteligente** está concluída e a equipe confirmou que funcionou perfeitamente. O firmware, esquema lógico preliminar e relatório de validação já estão documentados; a consolidação dos dados quantitativos e do circuito elétrico detalhado continua. Ela permanece documentada separadamente e não deve ser confundida com o TCC.
+A **Estufa Inteligente** está concluída e a equipe confirmou que funcionou perfeitamente. Seu repositório independente e principal é **[Lab-Tecnico-Etec/Estufa-Inteligente](https://github.com/Lab-Tecnico-Etec/Estufa-Inteligente)**. O firmware, esquema lógico preliminar e relatório de validação foram migrados para lá. As mídias binárias ainda precisam ser publicadas e conferidas. O material histórico nesta central será mantido durante a migração, sem exclusão.
 
-[Consultar documentação da Estufa Inteligente](projetos/estufa-inteligente/README.md), [firmware Arduino](projetos/estufa-inteligente/firmware/estufa_inteligente.ino) e [esquema-base do hardware](projetos/estufa-inteligente/docs/hardware-base.md).
+[Consultar o repositório principal da Estufa Inteligente](https://github.com/Lab-Tecnico-Etec/Estufa-Inteligente).
 
 ## Tema proposto para o TCC
 
