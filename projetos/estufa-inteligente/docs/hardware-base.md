@@ -1,5 +1,7 @@
 # Esquema-base do hardware
 
+Diagrama visual: [abrir esquema lógico em SVG](esquema-logico-hardware.svg).
+
 > **Status:** esquema lógico preliminar derivado exclusivamente dos pinos e periféricos declarados no firmware. Ainda não é um diagrama elétrico validado da montagem física.
 
 ## 1. Mapeamento de sinais do Arduino UNO
