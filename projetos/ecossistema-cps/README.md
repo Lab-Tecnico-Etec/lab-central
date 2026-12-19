@@ -37,7 +37,7 @@ O Portal CPS também reúne descoberta de unidades e cursos, eventos, oportunida
 - A visão funcional está em elaboração.
 - A arquitetura descrita é uma proposta, não uma implementação.
 - O protótipo NSA existente em `Lvc4br/NSA-teste` é uma demonstração React/Vite em JavaScript, com dados simulados e sessão demonstrativa; não deve ser tratado como sistema de produção.
-- O Portal CPS ainda precisa de auditoria dos materiais e protótipos existentes antes de definir o escopo final.
+- O repositório próprio Portal-CPS-Web já existe e está em preparação do MVP; os materiais e protótipos devem ser auditados antes de definir o escopo final.
 - Não há parceria formal presumida com Instituto Criar, Maxi ou qualquer outra organização citada como exemplo.
 - Não há aprovação institucional, orçamento, cronograma oficial ou autorização para uso de dados reais confirmados neste documento.
 
