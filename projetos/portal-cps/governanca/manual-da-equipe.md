@@ -1,14 +1,14 @@
-# Manual de uso da equipe — Portal CPS
+# Manual de uso da equipe — Site Etec Itaquera
 
 **Versão:** 1.2  
-**Público:** integrantes da equipe Portal CPS  
+**Público:** integrantes da equipe do Site Etec Itaquera  
 **Objetivo:** explicar de forma prática como a equipe organiza tarefas, trabalha no GitHub, colabora no design e entrega funcionalidades.
 
 > Este é um projeto acadêmico/prototípico independente. O manual não representa aprovação, parceria ou autorização oficial do Centro Paula Souza ou de qualquer Etec/Fatec. Não publique marcas, informações institucionais, dados de estudantes ou trabalhos reais sem autorização.
 
-## 1. O que é o Portal CPS
+## 1. O que é o Site Etec Itaquera
 
-O Portal CPS é uma proposta de plataforma pública para apresentar projetos, portfólios, iniciativas e oportunidades ligadas ao ambiente de ensino técnico e inovação. O monorepo está sendo implementado com React + Vite + JavaScript + CSS no frontend e Python + FastAPI no backend. A primeira fatia funcional já inclui Home, Showcase, detalhe de projeto, unidades, eventos, oportunidades e páginas de orientação Conecta/Memorial, além de API pública de leitura e banco próprio do Portal. O conteúdo atual é demonstrativo. Ainda faltam painel editorial, autenticação, permissões, moderação, fluxos de submissão, segurança de produção e validação institucional.
+O Site Etec Itaquera é um site público de uma unidade específica, destinado a apresentar a escola, seus cursos, notícias, eventos, projetos, produções, história e comunidade. O monorepo está sendo implementado com React + Vite + JavaScript + CSS no frontend e Python + FastAPI no backend. A primeira fatia funcional já inclui Home, Showcase, detalhe de projeto, unidades, eventos, oportunidades e páginas de orientação Conecta/Memorial, além de API pública de leitura e banco próprio do Portal. O conteúdo atual é demonstrativo. Ainda faltam painel editorial, autenticação, permissões, moderação, fluxos de submissão, segurança de produção e validação institucional.
 
 ## 2. Onde encontrar cada coisa
 
@@ -208,3 +208,8 @@ Uma tarefa integrada não significa necessariamente que foi publicada. Publicaç
 Dúvidas operacionais devem ser registradas na Issue correspondente ou levadas à liderança da área. Sugestões de mudança no processo podem ser apresentadas por qualquer integrante; mudanças que afetem governança, escopo ou responsabilidades devem ser discutidas e registradas.
 
 **Mensagem central:** ninguém precisa saber tudo, mas todos precisam manter o trabalho visível, pedir ajuda cedo, respeitar as responsabilidades das áreas e entregar de forma que outra pessoa consiga revisar e continuar.
+
+
+## Correção de identidade e validade do snapshot — 23/12/2026
+
+Este projeto atende somente à Etec de Itaquera. Não é portal geral do CPS, diretório de Etecs/Fatecs ou catálogo de cursos da rede. Menções históricas a funcionalidades, branches, PRs, CI, API, banco e status de implementação precisam ser verificadas no GitHub antes de serem tratadas como atuais. Este manual não governa o NSA 2.0, que é um projeto separado.
