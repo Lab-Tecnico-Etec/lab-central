@@ -22,9 +22,14 @@ A arquitetura está em nível de proposta técnica para orientar implementação
 
 ## Regras invariáveis
 
-1. NSA e Portal CPS são aplicações distintas.
+1. NSA 2.0 e Site Etec Itaquera são aplicações distintas.
 2. O Portal não consulta diretamente o banco privado do NSA.
 3. Dados reais escolares não entram no protótipo sem autorização institucional, base legal e salvaguardas.
 4. Autorização é aplicada no backend; esconder botões no frontend não é segurança.
 5. Toda funcionalidade deve indicar se está implementada, simulada ou planejada.
 6. JavaScript no frontend; Python no backend. Não adotar TypeScript no escopo definido.
+
+
+## Correção de escopo — 23/12/2026
+
+O Site Etec Itaquera é uma aplicação pública de uma única unidade. Não modelar diretório de Etecs/Fatecs, catálogo da rede ou serviços centrais do CPS como requisitos do site. A arquitetura de ambos os produtos permanece proposta e deve seguir descoberta, requisitos e validação próprios.
