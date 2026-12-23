@@ -16,7 +16,7 @@ flowchart LR
     draft((Criar/editar projeto))
     submit((Enviar projeto para revisão))
   end
-  subgraph Portal["Portal CPS — público"]
+  subgraph Portal["Site Etec Itaquera — público"]
     browse((Explorar Showcase))
     detail((Consultar projeto publicado))
   end
