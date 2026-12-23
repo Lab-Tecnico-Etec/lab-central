@@ -4,7 +4,7 @@ Este documento separa decisões conceituais já expressas pelo proponente de rec
 
 ## Atualização de contexto acadêmico — 03/12/2026
 
-A equipe definiu o ecossistema NSA 2.0 + Portal CPS como **tema proposto para o TCC**: “Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS”. A proposta acadêmica está documentada em [projetos/tcc-etec/README.md](../tcc-etec/README.md).
+A equipe definiu o ecossistema NSA 2.0 + Site Etec Itaquera como **tema proposto para o TCC**: “Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Site Etec Itaquera”. A proposta acadêmica está documentada em [projetos/tcc-etec/README.md](../tcc-etec/README.md).
 
 Essa escolha da equipe não equivale à aprovação formal da ETEC. Orientador, calendário, requisitos institucionais e escopo final ainda dependem de validação. A entrega acadêmica deve ser delimitada a um protótipo viável; a visão completa permanece como roadmap.
 
@@ -17,7 +17,7 @@ Essa escolha da equipe não equivale à aprovação formal da ETEC. Orientador, 
 | NSA Web | React + Vite | Proposta técnica |
 | NSA Desktop | Tauri 2 + React | Proposta técnica |
 | NSA Mobile | PWA inicialmente | Proposta técnica |
-| Portal CPS | Next.js | Proposta técnica |
+| Site Etec Itaquera | Next.js | Proposta técnica |
 | Backend NSA | FastAPI/Python | Proposta técnica |
 | Banco | PostgreSQL | Proposta técnica |
 | Showcase | Portfólio acessível a participantes, com destaques como camada adicional | Direção conceitual |
@@ -54,3 +54,8 @@ Essa escolha da equipe não equivale à aprovação formal da ETEC. Orientador, 
 ## Registro de alterações
 
 Manter decisões relevantes com data, responsável, contexto, alternativas consideradas, consequências e status. Quando uma proposta for aprovada, registrar quem aprovou e o escopo da autorização.
+
+
+## Correção de escopo — 23/12/2026
+
+Foi corrigida a interpretação anterior: “CPS” era usado como se o site fosse um portal geral do Centro Paula Souza. O projeto público é o **site da Etec de Itaquera**. Não é diretório de Etecs/Fatecs nem catálogo da rede. NSA 2.0 e site são projetos separados. O NSA deve ser estudado a partir do NSA atual utilizado no contexto das Etecs, sem presumir adoção em Fatecs ou em toda a rede.
