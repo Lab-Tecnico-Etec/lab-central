@@ -10,7 +10,7 @@
 ## ADR-002 — JavaScript no frontend
 
 **Status:** Direção definida pela equipe.  
-**Decisão:** React/Vite para NSA; Next.js para Portal; JavaScript, sem TypeScript no escopo atual.  
+**Decisão:** JavaScript é a preferência atual para interfaces. Frameworks e arquitetura de cada produto permanecem pendentes de auditoria e comparação; não há decisão de Next.js para o Site Etec Itaquera.  
 **Consequência:** usar JSDoc para contratos complexos e validação runtime para entradas externas.
 
 ## ADR-003 — Backend monólito modular
