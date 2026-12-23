@@ -1,13 +1,13 @@
-# Fluxo operacional e gestão de entregas — Portal CPS
+# Fluxo operacional e gestão de entregas — Site Etec Itaquera
 
-**Projeto:** Portal CPS Web  
+**Projeto:** Site Etec Itaquera Web  
 **Documento:** Governança operacional  
 **Versão:** 1.2  
 **Estado:** Proposta inicial para validação da equipe e do orientador; repositório de implementação criado.
 
 ## 1. Objetivo e alcance
 
-Este documento transforma a governança da equipe em um processo repetível para planejar, executar, revisar e concluir entregas do Portal CPS. Aplica-se ao trabalho acadêmico no repositório [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web) e à documentação central em `lab-central`.
+Este documento transforma a governança da equipe em um processo repetível para planejar, executar, revisar e concluir entregas do Site Etec Itaquera. Aplica-se ao trabalho acadêmico no repositório [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web) e à documentação central em `lab-central`.
 
 O repositório de implementação existe e possui as branches `main`, `desenvolvimento` e branches de trabalho individuais para Arthur, Higor e Luca. O monorepo React + Vite + JavaScript + CSS / Python + FastAPI foi iniciado. A branch `feat/mvp-portal-publico-db` contém Home, Showcase, detalhe, unidades, eventos, oportunidades, áreas Conecta/Memorial, API de leitura, SQLAlchemy, Alembic, SQLite local/PostgreSQL configurável e CI. O PR #5 está aberto em rascunho e a última execução do CI passou. A equipe ainda precisa revisar, instalar e validar localmente. Regras de proteção de `main` e permissões individuais ainda não estão configuradas. Este documento não concede permissões no GitHub, não representa aprovação institucional e não autoriza uso de marcas, dados, sistemas ou trabalhos reais do Centro Paula Souza. Até que existam autorizações, demonstrações devem usar dados fictícios ou materiais expressamente autorizados.
 
@@ -226,3 +226,8 @@ Os marcos são uma sequência sugerida, não prazos prometidos. Estimar datas so
 Revisar o fluxo após o primeiro ciclo real de desenvolvimento. A equipe pode simplificar etapas que não agreguem valor e reforçar controles onde surgirem falhas. Alterações de governança devem ser registradas com versão, justificativa, responsável e data.
 
 **Próxima ação:** revisar o PR #5 com Arthur e Higor; validar a instalação local com toda a equipe; configurar permissões e proteção de main; dividir a Issue #6 (Roadmap) em tarefas menores e priorizar painel editorial, autenticação, RBAC, submissões e qualidade de produção.
+
+
+## Correção de identidade e validade do snapshot — 23/12/2026
+
+O produto é o site da Etec de Itaquera, não um portal geral do Centro Paula Souza. Menções históricas a branches, PRs, CI, funcionalidades, endpoints, banco ou status de implementação são snapshots e não comprovam o estado atual. Antes de executar tarefas, consulte diretamente o repositório. O NSA 2.0 é um projeto separado e não está coberto por este fluxo operacional.
