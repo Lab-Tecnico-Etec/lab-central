@@ -2,9 +2,9 @@
 
 ## Visão
 
-Criar condições para que Etecs e Fatecs sejam ambientes de experimentação e criação, onde estudantes possam desenvolver conhecimento e transformá-lo em soluções, obras, produtos, serviços e pesquisas aplicadas.
+Criar condições para que a comunidade da Etec de Itaquera valorize experimentação e criação, permitindo que estudantes desenvolvam conhecimento e o transformem em projetos, obras, protótipos e pesquisas aplicadas.
 
-A inspiração interdisciplinar associada à Bauhaus é um ponto de partida: integrar arte, tecnologia, design, ciência, arquitetura, indústria e sociedade. O projeto deve respeitar a identidade, a missão e as regras institucionais do CPS.
+A inspiração interdisciplinar associada à Bauhaus é um ponto de partida: integrar arte, tecnologia, design, ciência, arquitetura, indústria e sociedade. Qualquer iniciativa deve respeitar a identidade, missão e regras da Etec de Itaquera e do CPS.
 
 ## Práticas a incentivar
 
@@ -20,7 +20,7 @@ A inspiração interdisciplinar associada à Bauhaus é um ponto de partida: int
 
 ## Ambiente de participação
 
-Cada unidade poderá adaptar as iniciativas à sua infraestrutura, calendário, cursos e equipe. O programa central deve oferecer modelos, orientação, acesso remoto e oportunidades de colaboração para reduzir desigualdades regionais.
+As iniciativas devem considerar a infraestrutura, o calendário, os cursos e a equipe da Etec de Itaquera. Eventual expansão para outras unidades seria uma iniciativa separada, sujeita a validação.
 
 ## Papel dos professores
 
