@@ -16,7 +16,7 @@
 
 **Decisão de linguagem:** JavaScript para interfaces e aplicações web; não adotar TypeScript/TSX neste plano. Usar JSDoc quando contratos e funções precisarem de documentação adicional. Rust fica restrito à camada nativa necessária do Tauri.
 
-O backend do Site Etec Itaquera/CMS ainda não está definido. Preferir CMS existente e APIs bem documentadas se isso reduzir custo operacional e duplicação; não criar backend próprio antes de comprovar necessidade.
+A stack e a necessidade de backend/CMS do Site Etec Itaquera ainda devem ser confirmadas por auditoria do código e requisitos. Preferir solução simples e sustentável; não criar backend próprio antes de comprovar necessidade.
 
 ## Organização de código sugerida
 
@@ -37,7 +37,7 @@ NSA/
   .github/workflows/
 ```
 
-Site Etec Itaquera em repositório independente, com Next.js, JavaScript, componentes, conteúdo/CMS, testes e documentação.
+Site Etec Itaquera em repositório independente. A stack deve ser confirmada por auditoria da branch de implementação que será adotada; não assumir Next.js, CMS ou backend próprio sem evidência.
 
 ## Arquitetura de aplicação
 
