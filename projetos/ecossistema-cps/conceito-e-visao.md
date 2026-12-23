@@ -1,14 +1,16 @@
+> **Correção de escopo — 23/12/2026:** este documento nasceu como visão ampla de ecossistema do CPS. Essa formulação não corresponde aos produtos atuais. O NSA 2.0 é a evolução do NSA no contexto das Etecs; o site público relacionado é somente o da Etec de Itaquera. Não existe projeto aprovado de portal central de toda a rede. Use a documentação vigente do [NSA](https://github.com/Lab-Tecnico-Etec/NSA/tree/main/docs) e do [Site Etec Itaquera](../site-etec-itaquera/README.md) como fonte de escopo.
+
 # Conceito, propósito e visão
 
 ## Apresentação
 
-A proposta é ampliar a experiência educacional para que o conhecimento desenvolvido nas Etecs e Fatecs possa se transformar também em projetos, protótipos, obras, serviços, pesquisas aplicadas e soluções para problemas reais.
+A proposta a investigar é ampliar a experiência educacional da comunidade da Etec de Itaquera para que conhecimentos possam se transformar em projetos, protótipos, obras e pesquisas aplicadas. Qualquer expansão para outras unidades é uma iniciativa futura separada.
 
 A referência conceitual à Bauhaus está na aproximação entre arte, design, arquitetura, tecnologia, produção e sociedade. Não se propõe copiar sua estrutura histórica ou estética, mas adotar o princípio interdisciplinar: diferentes áreas colaboram para criar algo que não conseguiriam realizar isoladamente.
 
 ## Objetivo geral
 
-Fortalecer um ecossistema de formação, experimentação, inovação e oportunidades que conecte estudantes, professores, unidades, empresas, institutos, profissionais e sociedade.
+Fortalecer práticas de formação, experimentação, inovação e oportunidades na comunidade da Etec de Itaquera, com possíveis colaborações externas devidamente autorizadas.
 
 ## Objetivos específicos
 
@@ -19,7 +21,7 @@ Fortalecer um ecossistema de formação, experimentação, inovação e oportuni
 5. Ampliar a visibilidade de projetos e talentos, respeitando privacidade e autoria.
 6. Promover feiras, exposições, mostras, hackathons e encontros.
 7. Facilitar acesso a estágios, mentorias, bolsas, programas e parcerias.
-8. Preservar a memória de contribuições relevantes para a comunidade CPS.
+8. Preservar a memória de contribuições relevantes para a comunidade da Etec de Itaquera.
 9. Criar condições de participação para unidades com diferentes capacidades e recursos.
 10. Estimular uma cultura em que experimentar, errar, documentar e melhorar sejam partes reconhecidas da aprendizagem.
 
