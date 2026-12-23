@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Valorizar projetos e processos de criação sem transformar o reconhecimento em competição de popularidade ou medida do valor pessoal de alunos e professores.
+Valorizar projetos e processos de criação da comunidade da Etec de Itaquera sem transformar o reconhecimento em competição de popularidade ou medida do valor pessoal de alunos e professores.
 
 ## Princípio central
 
@@ -57,3 +57,8 @@ Avaliar contribuições educativas e de orientação com evidências e participa
 ## Limites
 
 Ranking é uma proposta ainda não aprovada. Recomenda-se começar com mostras curatoriais e categorias de reconhecimento em piloto antes de adotar classificação ordinal ou pontuação pública.
+
+
+## Limite de escopo — 23/12/2026
+
+Este documento descreve uma ideia de reconhecimento editorial para a comunidade da Etec de Itaquera. Não constitui ranking institucional do CPS nem deve ser aplicado automaticamente a outras unidades. Qualquer implementação depende de validação, critérios transparentes e governança.
