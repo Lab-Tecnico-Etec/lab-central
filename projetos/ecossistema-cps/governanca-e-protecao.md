@@ -7,7 +7,7 @@ Privacidade, segurança, transparência, acessibilidade, proteção de menores, 
 ## Separação entre público e interno
 
 - NSA: dados acadêmicos e administrativos autenticados, com permissões por papel, vínculo e unidade.
-- Portal CPS: conteúdo público aprovado e dados mínimos necessários para serviços públicos.
+- Site Etec Itaquera: conteúdo público aprovado sobre a Etec de Itaquera e dados mínimos necessários para o funcionamento do site.
 - Showcase: publicação voluntária, com revisão de direitos, autoria e privacidade.
 - Memorial: acervo curado, com fontes e autorizações.
 - Integrações: APIs explícitas, escopo mínimo, autenticação e auditoria.
@@ -55,3 +55,8 @@ Toda parceria precisa de responsável institucional, avaliação pedagógica, fo
 ## Governança de ranking e memorial
 
 Critérios públicos, comissão plural, declaração de conflitos, documentação das decisões, direito de recurso/correção e revisão periódica. Reconhecimento não deve ser automático nem determinado por popularidade.
+
+
+## Correção de escopo — 23/12/2026
+
+O Site Etec Itaquera atende uma unidade específica. Não publicar dados de outras Etecs/Fatecs como se houvesse diretório institucional. O NSA 2.0 tem escopo acadêmico separado. Integrações, autenticação compartilhada e acesso a sistemas oficiais não são presumidos.
