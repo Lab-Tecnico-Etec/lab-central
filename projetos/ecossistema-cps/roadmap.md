@@ -36,11 +36,11 @@
 
 Secretaria, coordenação, direção, responsáveis, relatórios, auditoria e laboratórios, priorizados por necessidade e viabilidade.
 
-## Fase 4 — Portal CPS institucional
+## Fase 4 — Site Etec Itaquera institucional
 
-- Home, institucional, diretório de unidades e catálogo de cursos.
-- Processos seletivos, notícias e eventos.
-- CMS, SEO, acessibilidade e responsividade.
+- Home e apresentação da Etec de Itaquera.
+- Cursos da própria unidade, notícias, eventos, projetos e contato validados.
+- Conteúdo editorial, SEO, acessibilidade e responsividade.
 
 **Saída:** portal público com conteúdo validado e responsáveis editoriais.
 
@@ -62,7 +62,9 @@ Secretaria, coordenação, direção, responsáveis, relatórios, auditoria e la
 
 Construir conforme governança, fontes, curadoria e capacidade operacional.
 
-## Fase 8 — Integração e expansão
+## Fase 8 — Integração autorizada (se houver necessidade)
+
+Integração entre NSA e Site Etec Itaquera somente após autorização institucional, finalidade, minimização de dados e contratos explícitos. Não presumir expansão para todas as unidades.
 
 Integrar NSA e Portal por contratos explícitos e consentimentos/permissões necessários. Ampliar gradualmente após evidências do piloto.
 
