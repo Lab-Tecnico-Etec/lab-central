@@ -1,53 +1,42 @@
 # Lab Técnico ETEC — Central de projetos
 
-> Portfólio coletivo, documentação técnica e espaço de planejamento de projetos relevantes da equipe.
+> Organização de projetos acadêmicos, documentação, decisões e entregas da equipe.
 
-O **Lab Técnico ETEC** reúne projetos, apresenta integrantes e organiza documentação, decisões e resultados. Esta central preserva trabalhos existentes e registra novas iniciativas sem confundir propostas com projetos já aprovados ou implementados.
+Esta organização reúne projetos independentes. Cada repositório e iniciativa deve ter escopo, estado, responsáveis e autorização claramente identificados. Propostas não devem ser apresentadas como sistemas oficiais, integrações aprovadas ou funcionalidades concluídas.
 
-## Navegação
+## Projetos principais
 
-| Seção | Conteúdo |
-|---|---|
-| [Catálogo de projetos](catalogo/PROJETOS.md) | Projetos técnicos, TCC e iniciativas de grande porte |
-| [Ecossistema NSA 2.0 + Portal CPS](projetos/ecossistema-cps/README.md) | Visão, objetivos, funcionalidades, arquitetura, governança e roadmap |
-| [TCC — NSA 2.0 + Portal CPS](projetos/tcc-etec/README.md) | Tema proposto, problema, objetivos, escopo e plano acadêmico |
-| [Painel tecnológico do TCC](projetos/tcc-etec/painel-tecnologias.md) | Linguagens, frameworks, ferramentas e maturidade dos dois projetos |
-| [Equipe](equipe/README.md) | Perfis individuais e contas GitHub |
-| [Modelo de projeto](templates/README-PROJETO.md) | Padrão de apresentação para cada trabalho |
-| [Modelo de TCC](templates/README-TCC.md) | Estrutura acadêmica e técnica |
+| Projeto | Finalidade | Repositório |
+|---|---|---|
+| **NSA 2.0** | Estudo e evolução da experiência e dos processos do NSA utilizado no contexto das Etecs. | [NSA](https://github.com/Lab-Tecnico-Etec/NSA) |
+| **Site da Etec de Itaquera** | Presença digital pública para apresentar especificamente a unidade, seus cursos, notícias, eventos, projetos e comunidade. | [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web) |
+| **Estufa Inteligente** | Projeto técnico concluído, com documentação e evidências em consolidação. | [Estufa-Inteligente](https://github.com/Lab-Tecnico-Etec/Estufa-Inteligente) |
 
-## Projeto técnico — Estufa Inteligente
+## NSA 2.0 e Site Etec Itaquera são projetos separados
 
-A **Estufa Inteligente** está concluída e a equipe confirmou que funcionou perfeitamente. Seu repositório independente e principal é **[Lab-Tecnico-Etec/Estufa-Inteligente](https://github.com/Lab-Tecnico-Etec/Estufa-Inteligente)**. O firmware, esquema lógico preliminar e relatório de validação foram migrados para lá. As mídias binárias ainda precisam ser publicadas e conferidas. O material histórico nesta central será mantido durante a migração, sem exclusão.
+- **NSA 2.0:** evolução planejada do NSA existente. Foco na experiência acadêmica e nos processos da comunidade escolar, incluindo estudantes, responsáveis autorizados, professores, secretaria, coordenação, direção e equipes de apoio. A descoberta deve partir do funcionamento real do NSA atual e validar diferenças entre unidades.
+- **Site Etec Itaquera:** site público de uma unidade específica. Não é portal geral do Centro Paula Souza, diretório de Etecs/Fatecs ou plataforma de gestão escolar.
 
-[Consultar o repositório principal da Estufa Inteligente](https://github.com/Lab-Tecnico-Etec/Estufa-Inteligente).
+Não presumir compartilhamento de banco, login, dados, APIs, marcas ou canais oficiais. Integrações futuras exigem autorização e contratos próprios.
 
-## Tema proposto para o TCC
+## Documentação
 
-**Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS.**
+- [Catálogo de projetos](catalogo/PROJETOS.md)
+- [NSA 2.0 — documentação e decisões](https://github.com/Lab-Tecnico-Etec/NSA/tree/main/docs)
+- [Site Etec Itaquera — novo índice de documentação](projetos/site-etec-itaquera/README.md)
+- [Documentação histórica do antigo conceito de ecossistema](projetos/ecossistema-cps/README.md)
+- [TCC — proposta e escopo em revisão](projetos/tcc-etec/README.md)
+- [Equipe](equipe/README.md)
+- [Modelos de documentação](templates/README-PROJETO.md)
 
-A proposta é conceber e desenvolver, dentro do escopo acadêmico viável, uma solução digital que una um ambiente de gestão e acompanhamento escolar (NSA 2.0) a um portal público de descoberta, divulgação e conexão (Portal CPS). O projeto também investiga como tecnologia, portfólios, eventos, oportunidades e colaboração podem fortalecer uma cultura de inovação nas Etecs e Fatecs.
+## TCC
 
-[Consultar a proposta acadêmica do TCC](projetos/tcc-etec/README.md).
+A proposta acadêmica deve refletir os dois projetos reais: a evolução do NSA e o site específico da Etec de Itaquera. O título, recorte, cronograma, orientador e entregas só serão considerados aprovados após validação formal com a escola e o orientador. Não tratar uma visão de longo prazo como compromisso de entrega.
 
-[Consultar arquitetura técnica e diagramas](projetos/tcc-etec/arquitetura/README.md) · [Blueprint técnico do Portal CPS](projetos/portal-cps/README.md).
+## Regras de publicação
 
-**Protótipo NSA existente:** [Lvc4br/NSA-teste](https://github.com/Lvc4br/NSA-teste). O Portal CPS já possui blueprint técnico nesta central; o repositório próprio de código ainda precisa ser criado.
-
-**Situação:** tema definido pela equipe como proposta de TCC; aprovação formal, orientação, calendário e escopo final dependem da ETEC e do orientador.
-
-## Ecossistema NSA 2.0 + Portal CPS
-
-[Explorar a documentação conceitual completa](projetos/ecossistema-cps/README.md).
-
-A documentação representa uma proposta em elaboração. Não significa aprovação do CPS, parceria formalizada, autorização de integração, implantação ou uso de dados reais.
-
-## Equipe
-
-Luca, Fred, Bianca, Arthur e Higor. Consulte os [perfis individuais e contas GitHub](equipe/README.md).
-
-## Preservação e autoria
-
-Os repositórios antigos de Sorveteria e Java permanecem preservados como trabalhos acadêmicos anteriores. Nenhum repositório ou histórico deve ser apagado apenas por estar fora do escopo atual.
-
-Só publique trabalhos e informações com autorização dos envolvidos e conforme as regras da escola. Registre contribuições reais, não inclua credenciais ou dados pessoais desnecessários e mantenha a documentação atualizada.
+- Distinguir implementado, em desenvolvimento, protótipo, planejado e não validado.
+- Usar dados sintéticos nos protótipos, salvo autorização formal e controles adequados.
+- Não alegar que qualquer projeto é oficial ou aprovado pelo CPS/ETEC sem comprovação.
+- Obter autorizações para marcas, imagens, trabalhos, depoimentos e dados pessoais.
+- Preservar histórico, autoria e contribuições reais.
