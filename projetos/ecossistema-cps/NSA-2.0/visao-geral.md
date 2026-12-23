@@ -1,87 +1,88 @@
 # NSA 2.0 — visão funcional
 
-## Propósito
+## Propósito e escopo
 
-O NSA 2.0 é concebido como uma plataforma de gestão e experiência escolar para apoiar a vida acadêmica e as operações de Etecs e Fatecs. Deve reduzir fricção em tarefas comuns, centralizar informações autorizadas e apoiar o trabalho de alunos, responsáveis, professores, coordenação, secretaria, direção, equipes técnicas e administração institucional.
+O NSA 2.0 é uma proposta de evolução do **NSA existente no contexto das Etecs**. O objetivo é melhorar a experiência e apoiar os processos acadêmicos, pedagógicos e administrativos da comunidade escolar, reduzindo retrabalho, fragmentação e dificuldade de acompanhamento.
 
-O NSA é o ambiente interno e autenticado. Não substitui o Portal CPS público.
+A descoberta deve começar pelo NSA atual: suas funcionalidades reais, fluxos, limitações, perfis, regras e responsabilidades. Não presumir que o NSA 2.0 será adotado por todas as unidades, Fatecs ou pelo Centro Paula Souza como um todo. Qualquer ampliação de escopo depende de validação própria.
 
-## Princípios de experiência
+O NSA 2.0 não é o site da Etec de Itaquera, não é o Portal CPS e não substitui a SED, os sistemas oficiais, professores, secretaria, coordenação ou gestão. Sistemas citados em comparações são referências de estudo, não alvos de substituição.
 
-- Página inicial orientada ao contexto do usuário: **Hoje**, com próximas atividades, pendências, avisos e ações rápidas.
-- Uma identidade por pessoa, com múltiplos vínculos e contextos quando necessário.
-- Troca de unidade, papel ou vínculo sem exigir novo login a cada vez, respeitando autorização.
-- Tarefas comuns em aproximadamente duas ou três ações quando viável.
-- Interface mobile-first, responsiva e acessível.
-- Evitar menus redundantes, telas duplicadas e notificações sem ação clara.
-- Mostrar apenas informações pertinentes ao papel e ao vínculo ativo.
+## Princípios
 
-## Públicos e capacidades
+- Auxiliar pessoas e processos; não substituir decisões institucionais humanas.
+- Não exigir que usuários repitam informações já disponíveis e autorizadas.
+- Não perder dados ao mudar de tela, etapa ou responsável.
+- Preservar autoria, histórico, versões e rastreabilidade.
+- Reduzir passos e retrabalho sem fundir registros que possuem finalidades distintas.
+- Adaptar permissões e fluxos à realidade validada de cada unidade.
+- Privacidade, segurança, acessibilidade e continuidade desde a concepção.
+- Não presumir integração, API, banco, credenciais ou autorização do CPS.
 
-### Aluno
-Notas, frequência, horários, disciplinas, materiais, documentos, solicitações, mensagens institucionais, calendário, carteira digital, projetos, TCC, portfólio e oportunidades.
+## Públicos e responsabilidades a investigar
 
-### Responsável
-Acompanhamento de dependentes, avisos, autorizações, reuniões e solicitações permitidas.
+- Estudantes.
+- Responsáveis autorizados.
+- Professores.
+- Secretaria.
+- Coordenação pedagógica e orientação educacional.
+- Direção e gestão.
+- Equipes técnicas, laboratório e manutenção.
+- Administração técnica da plataforma.
 
-### Professor
-Visão do dia, turmas, planejamento, plano de curso/ensino, PTD, plano de aula, diário, chamada, notas, materiais e comunicação institucional.
+Egressos, mentores e convidados poderão ser considerados em áreas externas e restritas, se houver necessidade demonstrada e governança adequada.
 
-### Coordenação
-Cursos, turmas, planejamento, aprovações, projetos, indicadores e acompanhamento pedagógico.
+## Domínios funcionais candidatos
 
-### Secretaria
-Matrículas, rematrículas, transferências, documentos, históricos, atestados e solicitações.
+1. Identidade, autenticação, vínculos, perfis e permissões.
+2. Painel pessoal e agenda acadêmica.
+3. Cursos, turmas, componentes, horários e calendário.
+4. Notas, menções, frequência e acompanhamento.
+5. Planejamento docente, PTD, diário, conteúdos e materiais.
+6. Documentos, atestados e solicitações com acesso restrito.
+7. Comunicação institucional e notificações.
+8. Processos de secretaria e atendimento.
+9. Projetos, TCCs, equipes e orientações.
+10. Portfólio e passaporte de competências, com publicação voluntária.
+11. Laboratórios, equipamentos, patrimônio e manutenção.
+12. Relatórios, auditoria e administração.
 
-### Direção e administração
-Gestão da unidade, setores, recursos, comunicação, relatórios, auditoria e políticas institucionais.
+A lista é um mapa de investigação, não uma declaração de funcionalidades existentes ou aprovadas.
 
-### Técnico e laboratório
-Inventário, patrimônio, reservas, empréstimos, manutenção, softwares, equipamentos e consumíveis.
+## Área docente
 
-### Administração central
-Visão da rede, unidades, políticas e indicadores agregados, com segregação e permissões adequadas.
+Investigar uma experiência organizada em quatro contextos:
 
-## Módulos e capacidades propostas
+- **Meu dia:** agenda, aulas, turmas e pendências.
+- **Ensino:** diário, frequência, conteúdos, materiais e atividades.
+- **Planejamento:** PTD, avaliações, recuperação e acompanhamento.
+- **Gestão pedagógica:** comunicação, ocorrências, relatórios e encaminhamentos.
 
-1. Identidade, vínculos, perfis e permissões.
-2. Painel Hoje e notificações.
-3. Vida acadêmica: notas, frequência, disciplinas e horários.
-4. Planejamento docente: plano de curso → plano de ensino → PTD → plano de aula → diário.
-5. Documentos e solicitações com fluxo de análise.
-6. Comunicação institucional e confirmações de leitura.
-7. Calendário, eventos internos e atividades.
-8. Projetos, TCCs, portfólios e competências.
-9. Carteirinha digital e validação de acesso, se autorizada.
-10. Oportunidades e programas.
-11. Laboratórios, patrimônio e manutenção.
-12. Relatórios e indicadores institucionais.
-13. Integrações externas autorizadas, por exemplo Microsoft 365/Teams.
+Atribuições devem respeitar responsabilidades reais: professor não deve receber tarefas administrativas ou técnicas que pertençam à secretaria, coordenação, direção ou manutenção.
 
-## Fluxos que merecem atenção
+## Fluxos críticos
 
-- Atestados: envio pelo estudante/responsável, análise restrita pela secretaria e exposição ao professor apenas do status de justificativa quando permitido; evitar divulgar diagnóstico ou documento médico.
-- Planejamento docente: reutilização de informações e modelos oficiais, versões e aprovação; IA, se adotada, apenas como apoio e com revisão humana.
-- Carteirinha: QR dinâmico como possibilidade inicial; Wallet, NFC e catracas dependem de viabilidade, integração, homologação e política institucional. Entrada na unidade não equivale automaticamente à presença em aula.
-- Comunicação: canais institucionais rastreáveis, proteção de menores e regras de horário; evitar comunicação privada irrestrita entre adultos e estudantes menores.
-- Alertas de risco acadêmico: apoio à identificação e intervenção humana; nunca decisão automática de reprovação, punição ou exclusão.
+- Atestados e documentos: acesso restrito; professores recebem apenas informação necessária e permitida, sem exposição de diagnóstico.
+- Planejamento docente: estudar relação entre PTD, planos, aulas previstas e ministradas, materiais e avaliações; não presumir campos ou procedimentos oficiais sem validação.
+- Solicitações: protocolo, responsável, status, histórico, prazos e encaminhamento.
+- Identidade digital: estudar passkeys/WebAuthn, recuperação segura, múltiplos dispositivos e revogação.
+- NFC/Wallet/catracas: hipótese exploratória dependente de hardware, fornecedor, autorização e homologação.
+- Inteligência acadêmica: apoio preventivo e encaminhamento humano, sem decisões automáticas de nota, reprovação, punição ou exclusão.
+- Offline: preservar rascunhos e sincronizar com segurança; nunca indicar como concluída uma operação oficial não confirmada.
 
-## Arquitetura funcional
+## Relação com o Site Etec Itaquera
 
-Começar como monólito modular, com API central e fronteiras de domínio claras. Evitar microsserviços prematuros. O desktop deve compartilhar a interface web e acessar a mesma API; não manter banco acadêmico local independente. Mobile começa como PWA, salvo necessidade comprovada de aplicativo nativo.
+O site da Etec de Itaquera é um projeto separado, público e específico da unidade. O NSA é ambiente de apoio à vida acadêmica e aos processos internos. Não compartilhar diretamente bancos, sessões ou permissões. Qualquer integração futura exige autorização e contrato explícito.
 
-## Situação do protótipo conhecido
+## Situação do protótipo de referência
 
-O repositório de referência informado é https://github.com/Lvc4br/NSA-teste. A análise anterior identificou React/Vite com JavaScript/JSX, dados simulados, sessão demonstrativa em sessionStorage e ausência de backend, banco, autenticação e autorização reais. Portanto, trata-se de protótipo demonstrativo, não de sistema pronto para dados escolares reais.
+A cópia de referência encontra-se em pasta prototipo/NSA-teste neste repositório. A análise anterior identificou uma SPA React/Vite em JavaScript com dados simulados e sessão demonstrativa, sem backend, banco acadêmico, autenticação ou autorização reais. É referência para inspeção, não base pronta para produção.
 
-Antes de evoluir, realizar auditoria de telas, acessibilidade, rotas, componentes, testes e dependências. Preservar o que for útil, corrigir inconsistências e documentar as decisões. Não inserir dados reais de estudantes durante a fase de prototipação.
+## Critérios de sucesso a validar
 
-## Critérios de sucesso
-
-- Tarefas comuns concluídas com menos etapas e menos erros.
-- Redução de retrabalho administrativo.
-- Satisfação e acessibilidade validadas com usuários reais.
-- Permissões testadas por papel, vínculo e unidade.
-- Trilha de auditoria para operações sensíveis.
-- Disponibilidade, backups e recuperação testados antes de produção.
-- Integrações homologadas e com consentimento/permissões mínimas.
+- Menor tempo e menos etapas em tarefas reais.
+- Menos repetição evitável e menor retrabalho.
+- Registros íntegros, rastreáveis e recuperáveis.
+- Permissões testadas por papel e vínculo.
+- Acessibilidade e usabilidade verificadas com usuários.
+- Operação, backup, restauração e atualização testados antes de qualquer produção.
