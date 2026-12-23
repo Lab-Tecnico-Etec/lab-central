@@ -54,6 +54,13 @@ Cada conteúdo deve ter origem, responsável, data de atualização, revisão e 
 
 Preservar a identidade visual de referência já presente no protótipo, sem alegar endosso oficial. Melhorar hierarquia, legibilidade, navegação e consistência. Adotar WCAG 2.2 AA como referência, com teclado, foco visível, contraste, semântica, texto alternativo, responsividade e respeito a movimento reduzido.
 
+## Governança da equipe
+
+- [Equipe e permissões](governanca/equipe-e-permissoes.md)
+- [Fluxo operacional](governanca/fluxo-operacional.md)
+- [Manual da equipe](governanca/manual-da-equipe.md)
+- [Manual rápido](governanca/manual-de-uso.md)
+
 ## Estado técnico
 
 O estado atual de código, branches, PRs, CI, testes, API, banco e deploy deve ser verificado diretamente no repositório antes de qualquer relatório. Não usar status antigos como comprovação de funcionamento atual. Distinguir claramente protótipo, implementação parcial, homologação e produção.
