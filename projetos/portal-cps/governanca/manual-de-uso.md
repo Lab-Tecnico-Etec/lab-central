@@ -1,78 +1,48 @@
-# Manual rápido de uso — Portal CPS
+# Manual rápido — Site Etec Itaquera
 
-Este documento é um guia resumido. Para o procedimento completo, consulte o [Manual da equipe](./manual-da-equipe.md).
+Este documento orienta a equipe que trabalha no repositório [Portal-CPS-Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web), cujo objetivo correto é o site público da **Etec de Itaquera**.
 
-> O Portal CPS é um projeto acadêmico independente. Não representa produto oficial, parceria ou autorização do Centro Paula Souza. Use dados fictícios até obter as autorizações necessárias.
+## Identidade e limites
 
-## Repositório e arquitetura
+- Nome de trabalho: Site Etec Itaquera.
+- O produto atende uma unidade específica.
+- Não é portal geral do Centro Paula Souza, diretório de Etecs/Fatecs ou catálogo da rede.
+- Não substitui NSA, SED ou outros sistemas oficiais.
+- Não afirmar que é site oficial aprovado sem autorização formal.
+- Usar conteúdo fictício até que fontes, direitos e autorizações sejam confirmados.
+
+## Repositório e documentação
 
 - Código: https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web
-- Monorepo: frontend React + Vite + JavaScript + CSS; backend Python + FastAPI; SQLAlchemy + Alembic.
-- Branch principal estável: main.
-- Branch de integração: desenvolvimento.
-- Branches iniciais: team/arthur-design, team/higor-backend e team/luca-integration.
-- PR #5: https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/pull/5
-- Roadmap de funcionalidades completas: https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web/issues/6
+- Escopo e governança: https://github.com/Lab-Tecnico-Etec/lab-central/tree/main/projetos/site-etec-itaquera
+- Issues e PRs: consultar o estado atual no GitHub; links e números antigos não comprovam que itens continuam abertos.
 
-## Responsabilidades
+## Escopo funcional em estudo
 
-- Luca: coordenação geral, arquitetura transversal, integração e banco.
-- Arthur: UI/UX, design e revisão visual.
-- Higor: backend, APIs e regras de negócio.
-- Bianca: implementação multidisciplinar conforme atribuição.
-- Fred: pesquisa, requisitos e documentação.
+Apresentação da escola, história, cursos da unidade, notícias, eventos, projetos e TCCs, memorial, contato e informações públicas validadas. Publicações de estudantes exigem créditos, análise de direitos e autorizações.
 
-## Instalação
+## Relação com NSA 2.0
 
-Requisitos: Git, Node.js 20+, Python 3.11+.
-
-Frontend:
-
-```bash
-cd frontend
-npm install
-npm run dev
-npm run lint
-npm run build
-```
-
-Backend (Windows PowerShell):
-
-```powershell
-cd backend
-py -3 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-alembic upgrade head
-python -c "from app.database import SessionLocal; from app.seed import seed_demo_data; db=SessionLocal(); seed_demo_data(db); db.close()"
-uvicorn app.main:app --reload
-```
-
-Backend (Linux/macOS): use python3 -m venv .venv e source .venv/bin/activate, depois repita pip install, alembic upgrade head, seed e uvicorn.
+O site é público e voltado à apresentação da Etec de Itaquera. O NSA é uma proposta de evolução do sistema acadêmico utilizado no contexto das Etecs. São produtos separados, sem banco, sessão ou permissões compartilhados por padrão. Integração futura depende de autorização explícita.
 
 ## Fluxo de trabalho
 
 1. Leia a Issue e os critérios de aceite.
-2. Crie uma branch curta por tarefa a partir de desenvolvimento.
-3. Implemente e execute os testes aplicáveis.
-4. Abra PR para desenvolvimento, vinculando a Issue.
-5. Aguarde revisão e CI.
-6. Integre somente após aprovação.
+2. Confirme escopo, responsável e dependências.
+3. Crie branch por tarefa e não trabalhe diretamente em main.
+4. Execute testes e verificações aplicáveis.
+5. Abra PR para revisão.
+6. Integre somente após aprovação e CI.
+7. Atualize documentação e evidências.
 
-Não faça push direto em main. Até a proteção do GitHub ser ativada, isso é uma regra de processo, não um bloqueio técnico.
-
-## Estado da implementação
-
-A primeira fatia pública inclui Home, Showcase, detalhes, unidades, eventos, oportunidades, páginas informativas Conecta/Memorial, API de leitura, banco próprio e CI. Ainda faltam autenticação, RBAC, painel editorial, submissões, moderação, testes de interface, implantação e validação institucional. A Issue #6 acompanha o roadmap.
-
-## Segurança e autorização
+## Segurança, privacidade e conteúdo
 
 - Não comite segredos, tokens ou arquivos .env com credenciais.
-- Não use nomes, imagens, projetos ou dados reais sem autorização.
-- Não use marcas institucionais nem alegue integração oficial sem aprovação.
-- Não exponha rascunhos ou dados pessoais em endpoints públicos.
-- Memorial requer consentimento, curadoria, correção e retirada; não deve ranquear pessoas.
+- Não publique nomes, imagens, projetos ou dados reais sem autorização.
+- Não exponha rascunhos, dados pessoais ou informações acadêmicas em endpoints públicos.
+- Conteúdo editorial deve ter fonte, responsável, revisão e data de atualização.
+- Memorial e reconhecimento exigem critérios transparentes, direito de correção e retirada; não ranquear o valor pessoal de estudantes ou professores.
 
-## Ajuda
+## Estado de implementação
 
-Dúvidas de design: Arthur. Backend/API: Higor. Banco e integração: Luca. Pesquisa/documentação: Fred. Escopo, prioridade ou conflito transversal: Luca.
+O status de frontend, backend, banco, autenticação, branches, PRs, CI, testes e deploy deve ser verificado diretamente no repositório. Não reutilizar snapshots históricos como estado atual.
