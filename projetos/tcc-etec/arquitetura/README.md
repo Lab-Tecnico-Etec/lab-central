@@ -18,7 +18,7 @@
 
 ## Estado da arquitetura
 
-A arquitetura está em nível de proposta técnica para orientar implementação e avaliação. Os modelos são iniciais, sujeitos a revisão após requisitos aprovados e protótipos. O primeiro incremento deve ser um monólito modular no backend, evitando microsserviços prematuros.
+A arquitetura está em nível de rascunho acadêmico, não baseline aprovado. Os modelos são iniciais e podem estar desatualizados; revisar após descoberta, requisitos, auditoria dos dois repositórios e decisões aprovadas. Não adotar monólito, backend, API, banco ou stack por herança deste documento.
 
 ## Regras invariáveis
 
