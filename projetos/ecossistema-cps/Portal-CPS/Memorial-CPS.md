@@ -1,56 +1,22 @@
-# Memorial CPS — Criadores, Educadores e Transformadores
+# Memorial da Etec de Itaquera — proposta editorial
 
-## Conceito
+> Ideia anteriormente denominada “Memorial CPS”. O acervo proposto é da comunidade e da história da Etec de Itaquera, não do Centro Paula Souza inteiro.
 
-Memorial físico e digital para preservar histórias de pessoas, projetos e contribuições relevantes para a comunidade CPS. A proposta reconhece alunos, ex-alunos, professores, orientadores, técnicos e colaboradores que tenham criado, transformado, inspirado ou deixado contribuição duradoura.
+## Objetivo
 
-O Memorial não é uma lista automática dos primeiros colocados de um ranking. É uma iniciativa histórica e curatorial, com critérios próprios e documentação.
+Preservar e apresentar, de forma plural e contextualizada, a história da unidade, suas iniciativas, projetos, transformações e contribuições de estudantes, egressos, professores, funcionários e colaboradores.
 
-## Categorias conceituais
+## Conteúdo possível
 
-- **Alunos que transformam:** projetos e contribuições relevantes.
-- **Professores que inspiram:** práticas educativas, orientação e formação de gerações.
-- **Criadores e inventores:** criações, pesquisa aplicada e soluções.
-- **Mentores de gerações:** apoio contínuo a novos talentos.
-- **Legado CPS:** contribuição duradoura para a instituição ou sociedade.
-- **Memória das unidades:** histórias coletivas, laboratórios, projetos e iniciativas.
-
-Os nomes e categorias são propostas e devem ser validados.
-
-## Critérios possíveis
-
-- contribuição comprovada;
-- originalidade e qualidade da criação;
-- impacto educacional, científico, cultural ou social;
-- colaboração e compartilhamento de conhecimento;
-- trajetória de evolução;
-- relevância histórica e durabilidade;
-- integridade, documentação e reconhecimento de autoria.
-
-Não usar notas, popularidade ou posição em competição como critério único. Permitir indicações por pares, unidades e comunidade, com avaliação independente e justificativa documentada.
-
-## Perfil memorial
-
-Biografia aprovada, unidade e período, área, trajetória, projetos, contribuição, registros históricos, entrevistas/depoimentos autorizados, documentos, imagens e fontes. Corrigir erros históricos por processo editorial.
-
-## Memorial local e central
-
-Cada unidade poderá organizar uma memória local conectada ao acervo central. Uma contribuição regional pode ser preservada localmente e, quando houver relevância e curadoria, integrar a seleção central. Isso evita que apenas unidades maiores tenham visibilidade.
-
-## Experiência física e digital
-
-Possibilidades: galeria, painéis, exposições temporárias, QR codes, linha do tempo e acervo digital pesquisável. A implantação física depende de espaço, orçamento, conservação e autorização da unidade.
+- linha do tempo da unidade;
+- registros históricos e fontes;
+- projetos e realizações relevantes;
+- relatos e entrevistas autorizadas;
+- reconhecimento de contribuições individuais e coletivas;
+- acervo de eventos e produções com direitos verificados.
 
 ## Governança
 
-- Comissão curatorial com representação plural.
-- Critérios e processo de indicação públicos.
-- Verificação documental e direito de resposta.
-- Consentimento para depoimentos e imagem.
-- Respeito a direitos autorais e dados pessoais.
-- Processo de correção e revisão.
-- Registro de quem aprovou cada homenagem.
+Definir curadoria, critérios editoriais, fontes, revisão factual, consentimento, créditos, direito de correção e retirada. Proteger menores e evitar publicar informações pessoais desnecessárias.
 
-## Indicadores
-
-Diversidade de unidades e gerações representadas, histórias documentadas, fontes verificadas, participação comunitária e uso educativo do acervo.
+O memorial não deve se transformar em ranking de popularidade ou em julgamento do valor de pessoas. Reconhecimento precisa ser plural, contextualizado e revisável.
