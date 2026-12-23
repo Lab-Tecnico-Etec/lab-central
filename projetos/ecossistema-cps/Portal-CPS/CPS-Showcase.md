@@ -1,59 +1,33 @@
-# CPS Showcase — portfólios, projetos e produções
+# Projetos e produções — Site Etec Itaquera
 
-## Conceito
+> Ideia anteriormente denominada “CPS Showcase”. Aqui é tratada como possível seção editorial do site da Etec de Itaquera, não como plataforma pública da rede.
 
-O CPS Showcase é uma vitrine para estudantes e equipes apresentarem projetos, processos de criação e resultados. Deve permitir que qualquer participante elegível construa portfólio; destaques e premiações são camadas adicionais, não requisito para ter visibilidade.
+## Objetivo
 
-## Perfil de projeto
+Apresentar projetos, TCCs, pesquisas, protótipos, obras e produções desenvolvidos pela comunidade da Etec de Itaquera, valorizando processo, autoria, colaboração e aprendizagem.
 
-Campos sugeridos:
-- título, resumo, categoria e situação;
-- problema ou oportunidade abordada;
-- objetivos, pesquisa e processo;
-- participantes, funções e contribuições acordadas;
-- curso(s), unidade(s) e orientadores;
-- tecnologias, ferramentas e materiais;
-- imagens, vídeos, demonstrações, código ou modelos 3D;
-- protótipos, testes, resultados, limitações e aprendizados;
-- eventos, reconhecimentos e parceiros;
-- créditos, licença, direitos e autorizações;
-- contato ou chamada para colaboração, se apropriado.
+## Ficha de projeto candidata
 
-O registro deve distinguir projeto em ideia, em desenvolvimento, protótipo, concluído, publicado e mantido. Não apresentar planos como resultados realizados.
+- título, resumo, categoria e estado;
+- problema, objetivos e contexto;
+- pesquisa, processo e aprendizados;
+- participantes, funções e contribuições confirmadas;
+- curso e orientação, quando apropriado e autorizado;
+- tecnologias e ferramentas;
+- imagens, vídeos, demonstrações, código ou modelos;
+- resultados, limitações e próximos passos;
+- créditos, licença, direitos e autorizações.
 
-## Portfólio individual e coletivo
+Distinguir ideia, desenvolvimento, protótipo, concluído e publicado. Não apresentar plano como resultado realizado.
 
-O estudante poderá organizar projetos em um perfil público opcional, com controle sobre o que exibir. Projetos de equipe terão créditos individuais acordados, sem atribuir a uma pessoa o trabalho de outra. O perfil não deve revelar dados acadêmicos sensíveis.
+## Publicação e curadoria
 
-## Curadoria e destaques
+Publicação voluntária, com revisão editorial, autorização dos participantes, verificação de direitos e proteção de dados. Para menores, aplicar salvaguardas adequadas. Deve existir canal de correção e retirada.
 
-Categorias possíveis: inovação, criatividade, excelência técnica, impacto social, empreendedorismo, colaboração multidisciplinar, evolução do projeto e escolha do público.
+## Reconhecimento
 
-A curadoria deve publicar critérios, composição de banca, período, elegibilidade, processo de recurso e conflitos de interesse. Votação popular é separada da avaliação técnica. Popularidade, seguidores ou curtidas não devem determinar sozinhos a premiação.
-
-## Inclusão e equidade
-
-- Permitir projetos iniciantes, experimentais e de diferentes áreas.
-- Oferecer categorias por estágio ou contexto quando fizer sentido.
-- Apoiar unidades com menor infraestrutura.
-- Reconhecer evolução e documentação, não apenas acabamento caro.
-- Permitir participação individual e em grupo.
-- Não transformar posição no ranking em avaliação do valor do estudante.
-
-## Fluxo proposto
-
-1. Participante cria rascunho e registra autoria/contribuições.
-2. Orientador ou responsável revisa quando exigido pelo contexto escolar.
-3. Participantes autorizam a publicação e o uso dos materiais.
-4. Curadoria verifica conteúdo, direitos, segurança e dados pessoais.
-5. Projeto é publicado com status, créditos e data.
-6. Eventos ou bancas podem selecioná-lo para destaque.
-7. Atualizações e resultados são registrados no histórico.
+Destaques editoriais podem valorizar diversidade de áreas e contribuições, sem criar ranking de valor pessoal, expor dados acadêmicos ou confundir popularidade com qualidade.
 
 ## Relação com NSA
 
-O NSA pode apoiar registro interno de projetos e experiências. A publicação no Portal deve ser uma ação separada, voluntária e autorizada. Nenhuma nota, frequência ou dado interno é necessário para exibir um projeto.
-
-## Indicadores
-
-Projetos publicados, variedade de cursos e unidades, participação de iniciantes, colaborações, projetos atualizados, apresentações públicas e oportunidades geradas. Não medir sucesso apenas por visualizações ou curtidas.
+O NSA pode futuramente apoiar registros internos de projetos se isso for validado. A publicação no site é ação separada e autorizada; o site não consulta dados acadêmicos privados.
