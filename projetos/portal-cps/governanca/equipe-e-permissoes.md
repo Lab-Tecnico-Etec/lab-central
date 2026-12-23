@@ -1,13 +1,13 @@
-# Governança da equipe — Portal CPS
+# Governança da equipe — Site Etec Itaquera
 
-**Projeto:** Portal CPS Web  
+**Projeto:** Site Etec Itaquera  
 **Organização:** Lab-Tecnico-Etec  
 **Versão:** 1.7  
 **Estado:** Proposta operacional inicial — depende da confirmação dos integrantes e da configuração efetiva das permissões.
 
 ## 1. Objetivo e limites
 
-Este documento define responsabilidades, decisões, revisão e permissões recomendadas para a equipe inicial do Portal CPS. Ele organiza o trabalho acadêmico e não concede permissões automaticamente no GitHub. Também não representa aprovação da ETEC, parceria ou autorização institucional do Centro Paula Souza.
+Este documento define responsabilidades, decisões, revisão e permissões recomendadas para a equipe inicial do Site Etec Itaquera. Ele organiza o trabalho acadêmico e não concede permissões automaticamente no GitHub. Também não representa aprovação da ETEC, parceria ou autorização institucional do Centro Paula Souza.
 
 ## 2. Estrutura hierárquica e composição da equipe
 
@@ -356,3 +356,8 @@ Todo Pull Request deve registrar:
 Antes de considerar esta governança ratificada, cada integrante deve confirmar sua função, disponibilidade, entregáveis e acessos necessários. A equipe deve revisar a distribuição após o primeiro ciclo de trabalho e ajustar responsabilidades se houver sobrecarga ou mudança de disponibilidade.
 
 **Estado atual:** modelo de liderança estratégica central, liderança técnica distribuída e deliberação colaborativa registrado conforme orientação do responsável pelo projeto. Estrutura hierárquica consolidada: Luca na liderança geral; Arthur como chefe de Design e Higor como chefe de Backend/API; Bianca e Fred no nível de execução e apoio, com colaboração cruzada conforme as tarefas. Luca lidera o banco de dados, Bianca colabora tecnicamente nessa frente e Higor coordena as dependências do backend em relação ao banco. As permissões efetivas ainda precisam ser configuradas no GitHub; a concordância dos integrantes ainda precisa ser registrada.
+
+
+## Correção de identidade e escopo — 23/12/2026
+
+O produto desta equipe é o site público da Etec de Itaquera, uma unidade específica. Não é portal geral do CPS nem representa todas as Etecs/Fatecs. A governança desta equipe não se aplica ao NSA 2.0, que possui repositório, escopo e documentação próprios. As permissões descritas são recomendações; só as configurações efetivas do GitHub concedem acesso.
