@@ -52,8 +52,8 @@ backend/
 ## Estrutura sugerida do Site Etec Itaquera
 
 ```text
-portal-cps/
-  app/              # rotas e layouts Next.js
+site-etec-itaquera/
+  frontend/         # estrutura a confirmar após auditoria
   components/
   features/
     discovery/
