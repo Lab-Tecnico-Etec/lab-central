@@ -16,7 +16,7 @@
 | Repositories | Persistência e consultas | Não expõem ORM ao frontend |
 | Audit | Registro de ações sensíveis | Sem segredos ou conteúdo médico |
 
-## Portal CPS
+## Site Etec Itaquera
 
 | Componente | Responsabilidade | Estado |
 |---|---|---|
@@ -49,7 +49,7 @@ backend/
     integration/
 ```
 
-## Estrutura sugerida do Portal CPS
+## Estrutura sugerida do Site Etec Itaquera
 
 ```text
 portal-cps/
