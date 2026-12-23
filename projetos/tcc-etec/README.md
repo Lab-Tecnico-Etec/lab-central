@@ -1,168 +1,78 @@
-# Trabalho de Conclusão de Curso — proposta NSA 2.0 + Portal CPS
+# Trabalho de Conclusão de Curso — proposta em revisão
 
-> **Proposta de tema da equipe — aprovação acadêmica pendente.**
+> **Tema de trabalho:** evolução da experiência acadêmica do NSA 2.0 e presença digital da Etec de Itaquera. A aprovação formal do tema, do recorte, da orientação e do cronograma deve ser confirmada com a escola e o orientador.
 
-## Documentos de planejamento
+## 1. Produtos relacionados, mas independentes
 
-- [Arquitetura técnica completa e diagramas](arquitetura/README.md)
+- **NSA 2.0:** proposta de evolução do NSA existente no contexto das Etecs, voltada à experiência acadêmica e aos processos da comunidade escolar.
+- **Site Etec Itaquera:** site público destinado especificamente à apresentação da Etec de Itaquera.
 
-- [Requisitos iniciais e critérios de aceitação](requisitos-iniciais.md)
-- [Blueprint técnico do Portal CPS](../portal-cps/README.md)
-- [Visão completa do ecossistema](../ecossistema-cps/README.md)
-- [Catálogo de projetos da equipe](../../catalogo/PROJETOS.md)
+O site não é um portal geral do Centro Paula Souza, não representa todas as Etecs/Fatecs e não substitui o NSA. Os projetos têm dados, autenticação, permissões, operação e responsabilidades separados.
 
-## 1. Título de trabalho
+## 2. Título de trabalho
 
-**Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS.**
+**Experiência Digital e Apoio à Comunidade Escolar: evolução do NSA 2.0 e site da Etec de Itaquera.**
 
-Título provisório, sujeito a ajuste com o orientador e às normas da ETEC.
+Título provisório, sujeito à orientação e às normas da Etec.
 
-## 2. Tema
+## 3. Problema de pesquisa
 
-Concepção, especificação e desenvolvimento de um ecossistema digital para apoiar a gestão e a experiência escolar, valorizar projetos educacionais e aproximar estudantes, unidades de ensino, comunidade e organizações.
+Como projetar e avaliar melhorias digitais que reduzam dificuldades e retrabalho em tarefas acadêmicas da comunidade escolar e, separadamente, melhorem a comunicação e a apresentação pública de uma unidade escolar específica?
 
-- **NSA 2.0:** plataforma autenticada de gestão e acompanhamento acadêmico, pedagógico e administrativo.
-- **Portal CPS:** portal público de descoberta de cursos e unidades, divulgação de projetos e portfólios, eventos, oportunidades e iniciativas de inovação.
+A existência, dimensão e causas dos problemas deverão ser investigadas por análise documental, inspeção do NSA atual, estudo do site e pesquisa autorizada com usuários. Não presumir falhas institucionais sem evidências.
 
-## 3. Contextualização e problema
+## 4. Objetivo geral
 
-Informações e serviços escolares podem estar distribuídos em diferentes canais e interfaces, enquanto projetos desenvolvidos por estudantes nem sempre encontram meios consistentes de documentação, apresentação e conexão com outras pessoas ou organizações. Isso pode dificultar a experiência dos usuários, a visibilidade das produções e a continuidade de iniciativas interdisciplinares.
+Investigar, especificar e desenvolver um recorte demonstrável de melhoria da experiência do NSA 2.0 e/ou do site da Etec de Itaquera, com escopo viável e avaliação verificável.
 
-**Problema de pesquisa proposto:** como projetar uma solução digital integrada em conceito, mas separada em responsabilidades e permissões, que melhore a organização da experiência escolar e amplie a visibilidade e as oportunidades de conexão para projetos educacionais?
+## 5. Objetivos específicos
 
-A existência, dimensão e causas desses problemas deverão ser verificadas por pesquisa documental, análise de sistemas disponíveis e levantamento autorizado com usuários. Não presumir falhas institucionais sem evidências.
+1. Auditar o funcionamento e os fluxos relevantes do NSA atual.
+2. Identificar necessidades de alunos, responsáveis, professores e equipes escolares.
+3. Investigar necessidades de comunicação pública da Etec de Itaquera.
+4. Consolidar requisitos, critérios de aceitação e limites institucionais.
+5. Prototipar e validar jornadas prioritárias.
+6. Implementar apenas o recorte aprovado e viável no prazo.
+7. Aplicar segurança, privacidade, acessibilidade e testes.
+8. Documentar limitações e trabalhos futuros.
 
-## 4. Justificativa
+## 6. Escopo acadêmico
 
-O tema permite aplicar conhecimentos de Desenvolvimento de Sistemas em análise de requisitos, experiência do usuário, arquitetura web, banco de dados, APIs, segurança, acessibilidade, testes e gestão de projetos. Também explora o potencial de plataformas digitais para valorizar a produção estudantil e apoiar práticas de inovação e colaboração.
+O recorte final será escolhido com orientador e equipe. Não assumir que ambos os produtos terão implementação completa. É válido aprofundar um produto e apresentar o outro como estudo/protótipo, desde que isso seja acordado e justificado.
 
-## 5. Objetivo geral
+A visão ampliada do NSA e do site é roadmap, não compromisso automático de entrega do TCC.
 
-Projetar e desenvolver um protótipo funcional e documentado de um ecossistema digital composto por uma plataforma de acompanhamento escolar (NSA 2.0) e um portal público de descoberta e divulgação (Portal CPS), demonstrando como os dois produtos podem cooperar sem misturar dados privados e conteúdo público.
+## 7. Fora do compromisso sem autorização e validação
 
-## 6. Objetivos específicos
+- Integração oficial com sistemas do CPS ou da Etec.
+- Acesso a dados acadêmicos reais.
+- Substituição do NSA atual, SED ou outros sistemas.
+- Expansão para todas as Etecs/Fatecs.
+- NFC, Wallet, catracas e biometria em produção.
+- Operação institucional em produção.
+- Publicação de conteúdo real sem autorização.
+- Construção de portal geral de cursos, unidades e oportunidades da rede.
 
-1. Investigar o contexto, os usuários e os problemas que justificam a solução.
-2. Levantar requisitos funcionais e não funcionais e definir critérios de aceitação.
-3. Projetar a experiência dos usuários e a arquitetura modular do ecossistema.
-4. Implementar um recorte funcional do NSA 2.0 adequado ao tempo e à avaliação do TCC.
-5. Projetar ou implementar um recorte público do Portal CPS para apresentar unidades, projetos ou portfólios demonstrativos.
-6. Definir contratos de integração explícitos entre os produtos, sem compartilhar dados pessoais indevidos.
-7. Aplicar princípios de segurança, privacidade, acessibilidade e proteção de dados desde a concepção.
-8. Testar os fluxos implementados e avaliar os resultados com critérios verificáveis.
-9. Documentar limitações, decisões técnicas e possibilidades de evolução.
+## 8. Repositórios e documentação
 
-## 7. Escopo proposto
+- [NSA 2.0](https://github.com/Lab-Tecnico-Etec/NSA)
+- [Site Etec Itaquera — código](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web)
+- [Site Etec Itaquera — documentação](../site-etec-itaquera/README.md)
+- [Catálogo da equipe](../../catalogo/PROJETOS.md)
 
-### Núcleo a priorizar para a entrega acadêmica
+## 9. Método
 
-O recorte final deverá ser acordado com o orientador. Como ponto de partida:
+Pesquisa documental e bibliográfica; análise de sistemas e fluxos existentes; levantamento de requisitos; prototipação; validação autorizada; implementação incremental; testes funcionais, acessibilidade, segurança e usabilidade; avaliação e documentação.
 
-- interface web responsiva do NSA 2.0;
-- autenticação demonstrativa ou real em ambiente de teste, conforme capacidade e autorização;
-- perfis e permissões demonstrativos claramente delimitados;
-- painel inicial e um conjunto pequeno de fluxos escolares demonstráveis;
-- Portal CPS com páginas públicas demonstrativas;
-- Showcase demonstrativo para projetos e portfólios;
-- integração por API ou contrato documentado, usando somente dados fictícios ou autorizados;
-- documentação, testes e apresentação técnica.
+## 10. Ética, privacidade e limites
 
-### Visão ampliada — fora do compromisso de entrega até validação
+Usar dados sintéticos durante prototipação. Pesquisa com estudantes, especialmente menores, depende de orientação e autorizações adequadas. Não publicar dados acadêmicos, documentos, fotos ou trabalhos sem base legal, consentimento quando aplicável e validação.
 
-- gestão completa de todas as Etecs e Fatecs;
-- integração oficial com sistemas do Centro Paula Souza;
-- importação de dados escolares reais;
-- carteira digital institucional, NFC ou catracas;
-- integração corporativa com Microsoft 365;
-- CMS institucional em produção;
-- ranking público de estudantes ou projetos;
-- CPS Conecta com empresas e organizações;
-- CPS Eventos e CPS Oportunidades em escala institucional;
-- Memorial CPS;
-- aplicações mobile nativas e infraestrutura de produção institucional.
+## 11. Decisões pendentes
 
-Esses itens são ideias de evolução, não funcionalidades prometidas para a entrega do TCC.
-
-## 8. Repositórios e organização do código
-
-- **NSA 2.0 — protótipo existente:** [Lvc4br/NSA-teste](https://github.com/Lvc4br/NSA-teste). É uma base demonstrativa de interface; não é produção e ainda não representa o escopo completo descrito neste documento.
-- **Portal CPS:** [blueprint técnico documentado](../portal-cps/README.md); repositório de implementação ainda não criado. Sua criação e estrutura deverão ocorrer quando o recorte funcional e as responsabilidades do grupo forem definidos.
-- **Documentação central:** este repositório `Lab-Tecnico-Etec/lab-central` mantém o tema, decisões, catálogo, requisitos e registros do TCC.
-
-O código de cada produto deverá permanecer separado quando isso facilitar o desenvolvimento, os testes e a manutenção. A documentação acadêmica e as decisões transversais permanecem centralizadas.
-
-## 9. Arquitetura e tecnologias de referência
-
-A arquitetura será validada durante o projeto e poderá ser simplificada para caber no prazo acadêmico.
-
-| Camada | Tecnologia de referência | Observação |
-|---|---|---|
-| NSA Web | React + JavaScript + Vite | Interface responsiva |
-| NSA Desktop (futuro) | Tauri 2 + React + JavaScript | Não obrigatório para o TCC |
-| Portal CPS | Next.js + JavaScript | Portal público; avaliar necessidade real |
-| Backend | Python + FastAPI | API modular |
-| Banco de dados | PostgreSQL | Dados fictícios no protótipo |
-| Estilos | CSS | Componentes reutilizáveis |
-| Testes | Vitest, Playwright e Pytest | Conforme módulos implementados |
-| Versionamento e CI | GitHub e GitHub Actions | Revisões e automação |
-
-**Decisão de linguagem:** JavaScript no frontend e Python no backend. Não adotar TypeScript no escopo atual. Rust pode aparecer apenas na camada nativa do Tauri se essa etapa futura for implementada.
-
-## 10. Método de desenvolvimento e pesquisa
-
-1. Pesquisa bibliográfica e documental sobre sistemas escolares, UX, acessibilidade, privacidade e inovação educacional.
-2. Levantamento de requisitos com fontes autorizadas e identificação dos perfis de usuário.
-3. Priorização do escopo e elaboração de histórias de usuário e critérios de aceitação.
-4. Modelagem de processos, dados, permissões e arquitetura.
-5. Prototipação de interface e validação inicial.
-6. Desenvolvimento incremental com versionamento e revisões.
-7. Testes funcionais, de integração, responsividade, acessibilidade e segurança aplicáveis.
-8. Avaliação dos resultados e registro das limitações.
-9. Elaboração da documentação e apresentação final.
-
-## 11. Critérios de avaliação propostos
-
-- requisitos e fluxos prioritários demonstrados;
-- navegação e responsividade nos cenários definidos;
-- separação entre conteúdo público e dados privados;
-- permissões aplicadas no servidor quando houver backend;
-- ausência de dados reais não autorizados;
-- testes reproduzíveis e resultados registrados;
-- documentação de instalação, arquitetura e decisões;
-- clareza sobre o que está implementado, simulado e planejado;
-- avaliação de usabilidade com participantes autorizados, se aprovada pelo orientador.
-
-## 12. Governança, ética e proteção de dados
-
-O protótipo deverá utilizar dados fictícios ou anonimizados. Não publicar notas, frequência, documentos, contatos ou identificadores de estudantes. Qualquer pesquisa com alunos, especialmente menores de idade, deverá seguir as orientações da ETEC e do orientador, com autorizações e salvaguardas adequadas.
-
-A proposta não presume autorização do Centro Paula Souza para integrar sistemas, usar marcas institucionalmente ou operar serviços oficiais. Parcerias mencionadas em documentos conceituais não são consideradas formalizadas.
-
-## 13. Entregáveis acadêmicos previstos
-
-- documento de proposta e requisitos;
-- diagramas de arquitetura, casos de uso e dados;
-- protótipos de interface;
-- código-fonte do recorte implementado;
-- testes e evidências de validação;
-- manual de execução e documentação técnica;
-- relatório final conforme as normas da ETEC;
-- apresentação e demonstração.
-
-## 14. Equipe e orientação
-
-Equipe de trabalho prevista: Luca, Fred, Bianca, Arthur e Higor. A divisão de responsabilidades deverá ser acordada pelo grupo e registrada com base nas contribuições reais. Orientador, calendário e regras específicas dependem da definição oficial da ETEC.
-
-## 15. Situação e decisões pendentes
-
-- [x] Tema escolhido pela equipe como proposta de TCC.
-- [ ] Validar o tema com o orientador e a ETEC.
-- [ ] Confirmar integrantes e responsabilidades oficiais.
-- [ ] Definir problema de pesquisa com evidências.
-- [ ] Fechar o recorte implementável e os critérios de aceitação.
-- [ ] Confirmar metodologia, cronograma e formato de entrega.
-- [ ] Validar tecnologias e infraestrutura.
-- [ ] Executar implementação, testes e avaliação.
-- [ ] Finalizar relatório e apresentação.
-
-**Status atual:** planejamento da proposta. A escolha do tema pela equipe não equivale à aprovação formal do TCC pela ETEC.
+- Tema e título aprovados pelo orientador.
+- Produto principal e recorte implementável.
+- Cronograma e entregáveis acadêmicos.
+- Participantes formais e contribuições.
+- Método de avaliação e autorizações necessárias.
+- Tecnologias justificadas pelo recorte escolhido.
