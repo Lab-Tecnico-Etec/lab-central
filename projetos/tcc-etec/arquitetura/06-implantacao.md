@@ -12,7 +12,7 @@ flowchart TB
     webNSA[NSA Web]
     api[FastAPI]
     pg[(PostgreSQL)]
-    webPortal[Portal CPS]
+    webPortal[Site Etec Itaquera]
   end
   webNSA --> api --> pg
   webPortal -->|conteúdo público| publicData[(CMS ou conteúdo público)]
