@@ -9,14 +9,14 @@
 | NSA Web | React + Vite | JavaScript/JSX |
 | NSA Desktop | Tauri 2 + React | JavaScript/JSX e Rust na camada nativa |
 | NSA Mobile inicial | PWA responsiva | JavaScript/JSX |
-| Portal CPS | Next.js | JavaScript/JSX |
+| Site Etec Itaquera | A definir após auditoria e requisitos | JavaScript conforme preferência atual |
 | API do NSA | FastAPI | Python |
 | Dados | PostgreSQL | SQL |
 | Estilos | CSS | CSS |
 
 **Decisão de linguagem:** JavaScript para interfaces e aplicações web; não adotar TypeScript/TSX neste plano. Usar JSDoc quando contratos e funções precisarem de documentação adicional. Rust fica restrito à camada nativa necessária do Tauri.
 
-O backend do Portal CPS/CMS ainda não está definido. Preferir CMS existente e APIs bem documentadas se isso reduzir custo operacional e duplicação; não criar backend próprio antes de comprovar necessidade.
+O backend do Site Etec Itaquera/CMS ainda não está definido. Preferir CMS existente e APIs bem documentadas se isso reduzir custo operacional e duplicação; não criar backend próprio antes de comprovar necessidade.
 
 ## Organização de código sugerida
 
@@ -37,7 +37,7 @@ NSA/
   .github/workflows/
 ```
 
-Portal CPS em repositório independente, com Next.js, JavaScript, componentes, conteúdo/CMS, testes e documentação.
+Site Etec Itaquera em repositório independente, com Next.js, JavaScript, componentes, conteúdo/CMS, testes e documentação.
 
 ## Arquitetura de aplicação
 
@@ -71,3 +71,8 @@ Proposta anterior: GitHub para código, documentação, CI/CD e releases; Vercel
 ## Requisitos de operação
 
 Definir responsáveis técnicos, suporte, monitoramento, gestão de incidentes, atualização, custos, continuidade, SLA e plano de saída do provedor. Não utilizar dados reais antes de autorização e controles aprovados.
+
+
+## Correção de escopo — 23/12/2026
+
+A aplicação pública é o site da Etec de Itaquera, não portal geral do CPS. Não dimensionar arquitetura para diretório de unidades, catálogo de cursos da rede ou descoberta nacional. NSA e site permanecem independentes; integração é hipótese condicionada à autorização.
