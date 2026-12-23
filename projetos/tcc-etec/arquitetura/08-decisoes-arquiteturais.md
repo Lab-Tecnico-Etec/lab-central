@@ -1,10 +1,10 @@
 # 08 — Registros de decisões arquiteturais (ADR)
 
-## ADR-001 — Separação NSA e Portal CPS
+## ADR-001 — Separação NSA e Site Etec Itaquera
 
 **Status:** Proposto / adotado como princípio do projeto.  
 **Decisão:** aplicações e responsabilidades separadas, com contratos explícitos.  
-**Motivo:** proteger dados privados e manter o Portal público desacoplado.  
+**Motivo:** proteger dados privados e manter o Site público desacoplado.  
 **Consequência:** autenticação, deploy e persistência podem ser independentes; integração exige API controlada.
 
 ## ADR-002 — JavaScript no frontend
