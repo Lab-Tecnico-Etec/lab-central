@@ -1,60 +1,32 @@
-# Ecossistema CPS — NSA 2.0 + Portal CPS
+# Documentação histórica — conceito anterior de ecossistema
 
-> **Status geral: concepção e planejamento.** Este conjunto de documentos registra uma visão em desenvolvimento. Não representa projeto aprovado, parceria formalizada, integração institucional autorizada ou implantação em produção.
+> **Aviso de correção de escopo — 23/12/2026.** Esta pasta foi criada sob a interpretação incorreta de que existiria um “Portal CPS” de alcance geral. O projeto público relacionado é, na realidade, o **site da Etec de Itaquera**, uma unidade específica. Não é um portal central do Centro Paula Souza, não representa todas as Etecs/Fatecs e não deve ser descrito como diretório geral da rede.
 
-## Visão em uma frase
+## Estrutura correta dos projetos
 
-Construir um ecossistema em que o **NSA 2.0 desenvolva e acompanhe a trajetória educacional**, enquanto o **Portal CPS descubra, conecte e apresente projetos, pessoas, eventos e oportunidades ao mundo**, fortalecendo uma cultura de criação, inovação e colaboração nas Etecs e Fatecs.
+1. **NSA 2.0:** evolução do NSA existente, com foco inicial no contexto das Etecs e nos processos da comunidade escolar. O NSA não é o site público da unidade.
+2. **Site Etec Itaquera:** presença digital pública específica da Etec de Itaquera, com apresentação da escola, cursos, notícias, eventos, projetos, produções, história e informações validadas.
 
-## Navegação da documentação
+São produtos independentes. Compartilhamento de componentes, dados ou serviços não é presumido; qualquer integração futura depende de autorização, finalidade e contratos definidos.
 
-- [Conceito, propósito e princípios](conceito-e-visao.md)
-- [NSA 2.0 — visão funcional](NSA-2.0/visao-geral.md)
-- [Portal CPS — visão funcional](Portal-CPS/visao-geral.md)
-- [CPS Showcase — portfólios e projetos](Portal-CPS/CPS-Showcase.md)
-- [CPS Conecta — parcerias e desafios](Portal-CPS/CPS-Conecta.md)
-- [CPS Eventos — feiras e exposições](Portal-CPS/CPS-Eventos.md)
-- [CPS Oportunidades e CPS Descubra](Portal-CPS/CPS-Oportunidades-e-Descubra.md)
-- [Memorial CPS](Portal-CPS/Memorial-CPS.md)
-- [Cultura de inovação e reconhecimento](inovacao-e-educacao/cultura-de-inovacao.md)
-- [Ranking, avaliação e reconhecimento](inovacao-e-educacao/ranking-e-reconhecimento.md)
-- [Parcerias reais e colaboração](inovacao-e-educacao/parcerias-reais.md)
-- [Arquitetura e tecnologias propostas](arquitetura-e-tecnologia.md)
-- [Governança, segurança e privacidade](governanca-e-protecao.md)
-- [Roadmap e critérios de validação](roadmap.md)
-- [Registro de decisões e pendências](decisoes-e-pendencias.md)
+## Documentação vigente
 
-## Os três níveis do ecossistema
+- [NSA 2.0 — visão funcional corrigida](https://github.com/Lab-Tecnico-Etec/NSA/blob/main/docs/VISAO-DO-PROJETO.md)
+- [NSA 2.0 — documentação completa](https://github.com/Lab-Tecnico-Etec/NSA/tree/main/docs)
+- [Site Etec Itaquera — escopo e governança](../site-etec-itaquera/README.md)
+- [Repositório de código do site](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web)
+- [TCC — proposta em revisão](../tcc-etec/README.md)
 
-1. **Desenvolvimento — NSA 2.0:** ambiente de gestão e acompanhamento acadêmico, pedagógico e institucional, com registros de projetos e competências conforme permissões.
-2. **Reconhecimento — CPS Showcase:** espaço de portfólios e projetos que os estudantes e equipes escolhem apresentar, com curadoria, categorias e oportunidades de visibilidade.
-3. **Legado — Memorial CPS:** preservação de histórias e contribuições relevantes de alunos, ex-alunos, professores e colaboradores.
+## Como interpretar os documentos antigos desta pasta
 
-O Portal CPS também reúne descoberta de unidades e cursos, eventos, oportunidades e conexões com organizações.
+Os arquivos abaixo preservam ideias anteriores, mas devem ser lidos com estas correções:
 
-## Estado atual e limites
+- Toda referência a “Portal CPS” como portal da rede deve ser substituída conceitualmente por “Site Etec Itaquera”, apenas quando a ideia fizer sentido para uma única unidade.
+- Diretório de Etecs/Fatecs, descoberta de unidades, catálogo de cursos da rede, processos seletivos gerais e oportunidades de toda a rede **não fazem parte do escopo do site da Etec de Itaquera**.
+- Showcase, eventos, memorial e divulgação de projetos podem ser estudados como seções do site da própria Etec, sujeitos a validação editorial, autorização e viabilidade.
+- CPS Conecta e oportunidades com empresas não são funcionalidades presumidas do site. Podem ser iniciativas da comunidade ou propostas separadas, caso tenham justificativa e governança.
+- “Ecossistema CPS” não deve ser usado como nome de produto nem como indicação de vínculo oficial.
 
-- A visão funcional está em elaboração.
-- A arquitetura descrita é uma proposta, não uma implementação.
-- O protótipo NSA existente em `Lvc4br/NSA-teste` é uma demonstração React/Vite em JavaScript, com dados simulados e sessão demonstrativa; não deve ser tratado como sistema de produção.
-- O Portal CPS ainda precisa de auditoria dos materiais e protótipos existentes antes de definir o escopo final.
-- Não há parceria formal presumida com Instituto Criar, Maxi ou qualquer outra organização citada como exemplo.
-- Não há aprovação institucional, orçamento, cronograma oficial ou autorização para uso de dados reais confirmados neste documento.
+## Limites institucionais
 
-## Princípios
-
-- Aprendizagem e criação complementam, não substituem, a formação curricular.
-- Projetos podem ser individuais ou multidisciplinares e devem reconhecer contribuições reais.
-- Participação e publicação pública devem ser voluntárias e autorizadas.
-- Avaliação técnica não se confunde com popularidade.
-- Nenhum ranking público deve expor notas, frequência ou dados acadêmicos pessoais.
-- A rede inteira deve ter condições de participar; não concentrar oportunidades nas unidades com mais recursos.
-- Parcerias devem oferecer valor educativo e não substituir mão de obra profissional por trabalho estudantil gratuito.
-- Propostas devem ser testadas em piloto, avaliadas e ajustadas antes de expansão.
-
-## Terminologia
-
-- **NSA 2.0:** nome de trabalho para a plataforma de gestão e acompanhamento escolar.
-- **Portal CPS:** nome de trabalho para a plataforma pública de descoberta e conexão.
-- **CPS Showcase, Conecta, Eventos, Oportunidades, Descubra e Memorial:** nomes conceituais de áreas, sujeitos a validação institucional e de marca.
-- **CPS:** referência ao Centro Paula Souza; a documentação não presume endosso institucional.
+A documentação é de uma proposta independente. Não comprova aprovação, parceria, autorização para usar marcas ou conteúdo institucional, acesso a sistemas ou integração com serviços do CPS. Dados de estudantes, imagens, trabalhos e depoimentos exigem análise e autorização apropriadas.
