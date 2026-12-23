@@ -1,55 +1,40 @@
-# Portal CPS — visão funcional
+# Site Etec Itaquera — visão funcional
+
+> Documento anteriormente chamado “Portal CPS”. Escopo corrigido: site público de uma única unidade, a Etec de Itaquera.
 
 ## Propósito
 
-O Portal CPS é concebido como plataforma pública de descoberta, divulgação e conexão. Deve ajudar visitantes a conhecer o Centro Paula Souza, encontrar Etecs, Fatecs e cursos, acompanhar processos seletivos, descobrir projetos e eventos e acessar oportunidades.
+Apresentar a Etec de Itaquera à comunidade, estudantes atuais e futuros, responsáveis, visitantes e parceiros autorizados. O site deve tornar informações da própria unidade mais fáceis de encontrar e valorizar seus cursos, pessoas, projetos, atividades e história.
 
-O Portal é distinto do NSA: navegação pública não exige login; serviços restritos podem encaminhar para sistemas autenticados oficiais.
+Não é portal geral do Centro Paula Souza, diretório de Etecs/Fatecs, catálogo da rede, portal de processos seletivos ou sistema acadêmico.
 
 ## Públicos
 
-Futuros estudantes, estudantes atuais, responsáveis, ex-alunos, professores, profissionais, empresas, institutos, organizações sociais, imprensa e sociedade.
+Comunidade escolar da Etec de Itaquera, futuros estudantes, responsáveis, egressos, visitantes e parceiros da unidade.
 
-## Áreas propostas
+## Áreas candidatas
 
-- **Início:** destaques, busca, notícias, eventos e chamadas de ação.
-- **Institucional:** apresentação, estrutura e informações oficiais.
-- **Descubra:** diretório de Etecs/Fatecs, cursos, filtros, localização e orientação de carreira.
-- **Processos seletivos:** editais, calendários, inscrições e links oficiais.
-- **Showcase:** portfólios, projetos e produções selecionadas ou publicadas voluntariamente.
-- **Eventos:** feiras, mostras, exposições, palestras, hackathons e inscrições.
-- **Conecta:** desafios e colaborações com empresas, institutos e profissionais.
-- **Oportunidades:** estágios, empregos, bolsas, programas e editais.
-- **Global:** intercâmbio e cooperação internacional.
-- **Memorial:** história e contribuições de pessoas e projetos.
-- **Notícias e serviços:** conteúdo institucional e canais oficiais.
+- **Início:** apresentação da Etec, destaques e atalhos.
+- **A escola:** história, identidade, espaços e informações institucionais validadas.
+- **Cursos:** cursos efetivamente oferecidos pela unidade e orientações com fontes oficiais.
+- **Notícias:** comunicados e conteúdo editorial da própria escola.
+- **Eventos:** feiras, mostras, palestras, oficinas e atividades locais.
+- **Projetos e produções:** trabalhos, TCCs, pesquisas e iniciativas com créditos e autorização.
+- **Memorial:** histórias e contribuições da comunidade, com curadoria e consentimento.
+- **Contato:** localização, canais e links oficiais validados.
 
-## Páginas de unidade
+## Fora do escopo
 
-Cada Etec/Fatec poderá ter página pública estruturada com apresentação, localização, contatos, cursos, infraestrutura, laboratórios, projetos, eventos, notícias e orientações de ingresso. Conteúdo deve ter responsáveis editoriais e fonte identificada.
+Diretório de todas as unidades, catálogo de cursos de toda a rede, oportunidades gerais, processos seletivos centralizados, gestão acadêmica, notas, frequência, matrículas ou substituição de sistemas oficiais.
 
-## Experiência de descoberta
+## Conteúdo e administração
 
-- Busca por curso, área, unidade, cidade e modalidade.
-- Comparação informativa de cursos e unidades, sem declarar um curso como universalmente melhor.
-- Mapa e dados de localização com fonte e atualização.
-- Guia de interesses como orientação, não diagnóstico ou decisão vocacional.
-- Links oficiais e indicação clara de datas e prazos.
-- Conteúdo acessível, responsivo, com boa performance e SEO.
+Todo conteúdo deve ter origem, responsável, data de revisão, status editorial e autorizações necessárias. O CMS ou processo editorial será escolhido após requisitos. Não assumir que uma integração ou fonte de dados institucional esteja disponível.
 
-## Administração editorial
+## Relação com NSA 2.0
 
-CMS ou painel administrativo a escolher após requisitos. Deve permitir papéis editoriais, revisão e aprovação, agendamento, histórico, mídia com direitos verificados, acessibilidade e atualização de dados. Evitar conteúdo institucional hardcoded.
+O NSA 2.0 é projeto separado, voltado à vida acadêmica e aos processos da comunidade escolar. O site é público. Não compartilhar diretamente banco, sessão ou permissões. Qualquer integração depende de autorização e contrato explícitos.
 
-## Relação com o NSA
+## Qualidade
 
-O Portal pode receber, por integração autorizada ou fluxo editorial, projetos cuja publicação tenha sido aprovada pelo estudante/equipe e pela instituição quando necessário. Não deve expor notas, frequência, dados pessoais internos ou documentos acadêmicos. O visitante não deve obter acesso ao NSA por estar navegando no Portal.
-
-## Requisitos de qualidade
-
-- WCAG 2.2 AA como meta de acessibilidade.
-- SEO para cursos, unidades e conteúdo público.
-- Performance mobile e baixo consumo de dados.
-- Segurança de painel, uploads e formulários.
-- Transparência de autoria, direitos de imagem e fontes.
-- Conteúdo atualizado, com data e responsável editorial.
+WCAG 2.2 AA como referência; SEO local; boa performance mobile; conteúdo atualizado; navegação clara; segurança de painel, uploads e formulários; direitos de imagem, autoria e privacidade.
