@@ -1,40 +1,24 @@
-# CPS Eventos — feiras, mostras e encontros
+# Eventos da Etec de Itaquera — seção do site
+
+> Ideia anteriormente chamada “CPS Eventos”. O escopo é a programação da própria Etec de Itaquera.
 
 ## Objetivo
 
-Organizar em um calendário público as oportunidades de apresentar trabalhos, compartilhar conhecimento, conhecer profissionais e aproximar unidades e comunidade.
-
-## Tipos de evento
-
-- Feiras de ciência, tecnologia e inovação.
-- Mostras de projetos e protótipos.
-- Exposições de design, arquitetura e artes.
-- Mostras audiovisuais e festivais.
-- Competições de robótica e desenvolvimento.
-- Hackathons e desafios.
-- Workshops, palestras e oficinas.
-- Encontros com empresas e profissionais.
-- Apresentações de programas internacionais.
-- Cerimônias de reconhecimento e memória institucional.
+Apresentar feiras, mostras, exposições, palestras, oficinas, apresentações, encontros e atividades organizadas ou validadas pela unidade.
 
 ## Página de evento
 
-Deve conter nome, objetivo, organizador, unidade/local, datas, programação, público, acessibilidade, regras, inscrição, prazos, projetos participantes, parceiros autorizados e resultados. Informar se é presencial, remoto ou híbrido.
+Nome, objetivo, organização responsável, local, data, programação, público, acessibilidade, regras, inscrição ou canal oficial, prazo, contatos e atualizações.
 
-## Funcionalidades propostas
+## Funcionalidades candidatas
 
-- Calendário com filtros por região, área, público e modalidade.
-- Inscrição e confirmação, se houver sistema autorizado.
-- Submissão de projetos e chamada de trabalhos.
-- Programação e mapa do local.
-- Lista de selecionados conforme consentimento.
-- Resultados, fotos e registros pós-evento.
-- Integração com Showcase e Memorial quando houver autorização.
+- calendário da unidade;
+- filtros por período e tipo de atividade;
+- página detalhada de cada evento;
+- chamada de trabalhos ou inscrições quando houver processo autorizado;
+- informações de acessibilidade e orientações;
+- registro pós-evento e galeria com direitos verificados.
 
 ## Princípios
 
-Eventos não devem exigir exposição pública de estudantes. Para menores, obter autorizações adequadas. Fotografias e vídeos precisam de direitos e consentimentos aplicáveis. Informações de acessibilidade e segurança devem ser publicadas antes das inscrições.
-
-## Indicadores
-
-Eventos publicados, unidades representadas, participação, diversidade de áreas, projetos apresentados, satisfação, acessibilidade e continuidade das conexões após o evento.
+Não publicar evento sem confirmação do responsável. Não expor dados pessoais de participantes. Fotos e vídeos dependem de direitos e autorizações. Informações de segurança e acessibilidade devem ser claras.
