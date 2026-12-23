@@ -35,7 +35,7 @@ flowchart TB
     db[("PostgreSQL — schema privado")]
   end
   subgraph portal["Site Etec Itaquera — aplicação pública"]
-    web["Next.js + JavaScript"]
+    web["Frontend do Site Etec Itaquera — stack a confirmar"]
     cms["CMS / conteúdo editorial<br/>a definir"]
     pubstore[("Conteúdo publicado")]
   end
