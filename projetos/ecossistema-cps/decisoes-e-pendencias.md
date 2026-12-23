@@ -17,7 +17,7 @@ Essa escolha da equipe não equivale à aprovação formal da ETEC. Orientador, 
 | NSA Web | React + Vite | Proposta técnica |
 | NSA Desktop | Tauri 2 + React | Proposta técnica |
 | NSA Mobile | PWA inicialmente | Proposta técnica |
-| Site Etec Itaquera | Next.js | Proposta técnica |
+| Site Etec Itaquera | Stack a confirmar por auditoria do repositório e requisitos | Pendente |
 | Backend NSA | FastAPI/Python | Proposta técnica |
 | Banco | PostgreSQL | Proposta técnica |
 | Showcase | Portfólio acessível a participantes, com destaques como camada adicional | Direção conceitual |
