@@ -30,7 +30,7 @@ sequenceDiagram
   actor R as Revisor
   participant NSA as NSA
   participant API as Serviço de Projetos
-  participant PUB as Portal CPS
+  participant PUB as Site Etec Itaquera
   A->>NSA: Salva projeto como rascunho
   NSA->>API: POST /projects
   API-->>NSA: ID e status draft
