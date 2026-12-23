@@ -11,7 +11,7 @@ flowchart LR
   equipe[Equipe editorial]
   subgraph eco["Ecossistema proposto"]
     nsa["NSA 2.0<br/>área autenticada"]
-    portal["Portal CPS<br/>área pública"]
+    portal["Site Etec Itaquera<br/>área pública"]
   end
   estudante --> nsa
   docente --> nsa
@@ -34,7 +34,7 @@ flowchart TB
     api["FastAPI — monólito modular"]
     db[("PostgreSQL — schema privado")]
   end
-  subgraph portal["Portal CPS — aplicação pública"]
+  subgraph portal["Site Etec Itaquera — aplicação pública"]
     web["Next.js + JavaScript"]
     cms["CMS / conteúdo editorial<br/>a definir"]
     pubstore[("Conteúdo publicado")]
