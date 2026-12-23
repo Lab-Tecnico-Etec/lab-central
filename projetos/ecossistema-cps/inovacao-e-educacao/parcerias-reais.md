@@ -2,11 +2,11 @@
 
 ## Objetivo
 
-Transformar a relação entre unidades e organizações externas em oportunidades educativas supervisionadas, com objetivos claros, entregas e benefícios mútuos.
+Investigar oportunidades educativas supervisionadas entre a Etec de Itaquera e organizações externas, com objetivos claros, entregas e benefícios mútuos.
 
 ## Parceiros possíveis
 
-Empresas, institutos, universidades, organizações sociais, órgãos públicos, estúdios, indústrias, profissionais e ex-alunos. Nenhuma organização está comprometida por aparecer como exemplo nesta documentação.
+Empresas, institutos, universidades, organizações sociais, órgãos públicos, estúdios, indústrias, profissionais e ex-alunos, desde que a relação seja pertinente à unidade e formalmente autorizada quando necessário. Nenhuma organização está comprometida por aparecer como exemplo nesta documentação.
 
 ## Tipos de colaboração
 
@@ -43,3 +43,8 @@ Prospecção → verificação do parceiro → análise pedagógica/instituciona
 ## Avaliação
 
 Registrar participação, aprendizagem, qualidade das entregas, satisfação, custos, segurança, continuidade e oportunidades resultantes.
+
+
+## Limite de escopo — 23/12/2026
+
+Este material não descreve um programa central de parcerias para todas as Etecs/Fatecs nem uma funcionalidade já aprovada do site. Qualquer parceria da Etec de Itaquera exige validação e formalização próprias.
